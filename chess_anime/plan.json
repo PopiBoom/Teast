@@ -92,6 +92,12 @@
         "scale lock"
       ],
       "preflight": "PASS"
+    },
+    {
+      "file": "prompt.txt",
+      "prev": "prompt_v2.txt",
+      "change": "matte hand-painted look, on twos",
+      "preflight": "PASS"
     }
   ],
   "jobs": [
@@ -144,6 +150,14 @@
       "step": "4 sheets redrawn from text, matte",
       "model": "nano_banana_3",
       "credits": 3.0
+    },
+    {
+      "step": "draft 480p v3 matte",
+      "model": "kling_4_5_preview",
+      "prompt_mode": "director",
+      "seconds": 45,
+      "credits": 45,
+      "job_id": "6191e29d-92c8-45d3-9ec3-714d3e7db39e"
     }
   ],
   "references": [
