@@ -133,6 +133,12 @@
       "file": "drafts/draft_v2.mp4",
       "real_seconds": 44.4,
       "review": "queen now colossal and grows; opening strike shown only as aftermath; impact frame at 16 s weak; static background pieces; audio not checked"
+    },
+    {
+      "step": "matte restyle of 8 refs",
+      "model": "nano_banana_3",
+      "credits": 6.0,
+      "review": "impact, scale, place improved; 4 sheets almost unchanged (edit kept old rendering)"
     }
   ],
   "references": [
@@ -183,6 +189,48 @@
       "name": "keyframe_scale",
       "file": "keyframes/8_scale.png",
       "job_id": "074e500c-51ce-4c2b-bcaa-5de4a56240aa"
+    }
+  ],
+  "references_matte": [
+    {
+      "tag": 1,
+      "file": "matte/1_knight_piece.png",
+      "job_id": "9786c737-5dce-44e2-bf2d-c4df7fc0656d"
+    },
+    {
+      "tag": 2,
+      "file": "matte/2_knight_monster.png",
+      "job_id": "a83d2919-cf4d-442f-b19b-edc09a907016"
+    },
+    {
+      "tag": 3,
+      "file": "matte/3_queen_piece.png",
+      "job_id": "557424f5-2bdb-4333-a8f7-c84367d8e565"
+    },
+    {
+      "tag": 4,
+      "file": "matte/4_queen_monster.png",
+      "job_id": "44226606-33c8-4749-ac01-c9a2f35f3d0c"
+    },
+    {
+      "tag": 5,
+      "file": "matte/5_place.png",
+      "job_id": "52214ffd-74d6-4d0d-9c50-8f423850fe67"
+    },
+    {
+      "tag": 6,
+      "file": "matte/6_transform.png",
+      "job_id": "2a7f847c-efee-4ff7-9a5b-da17178aeb64"
+    },
+    {
+      "tag": 7,
+      "file": "matte/7_impact.png",
+      "job_id": "8132cf36-e7ae-4694-9841-2672cffcf8d1"
+    },
+    {
+      "tag": 8,
+      "file": "matte/8_scale.png",
+      "job_id": "555d1d1f-9189-494e-ae4a-e89e3663e762"
     }
   ]
 }
