@@ -267,5 +267,20 @@
       "file": "matte/8_scale.png",
       "job_id": "555d1d1f-9189-494e-ae4a-e89e3663e762"
     }
-  ]
+  ],
+  "user_reference_v2": {
+    "file": "uploaded mp4 (not stored in repo)",
+    "strip": "reference/user_ref_strip.jpg",
+    "format": "9:16 vertical, 40 s, ~22 cuts",
+    "what_makes_it_good": [
+      "one-colour grade: red-orange light on crushed black, teal-black shadows",
+      "modern digital anime finish: bloom, glow, haze, embers, shallow depth of field",
+      "extreme close-ups: hands clenching, fingers in a sign, eyes, a face lit from below",
+      "camera rolled 90 degrees and top-down shots, disorienting",
+      "mirrored kaleidoscope symmetry frames",
+      "full-frame fire explosions and spark streaks as transitions",
+      "scale cue: satellite-like view of a burning glowing map",
+      "rhythm: slow 7.5 s opening, then a cut every 1-2 s on the beat"
+    ]
+  }
 }
