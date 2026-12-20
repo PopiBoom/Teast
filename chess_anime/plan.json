@@ -6,43 +6,83 @@
     "aspect": "16:9",
     "shape": "one long take"
   },
-  "look": "detailed hand-drawn 2D anime, sakuga battle animation",
+  "look": "dark retro sci-fi anime, late-1980s hand-painted cel OVA look, dense ink line with cross-hatching, hard contrast, 70% shadow, film grain",
   "cast": [
     "White Knight: ivory chess knight -> ivory horse-dragon with gold flame mane",
     "Black Queen: obsidian chess queen -> colossal black-glass serpent queen with violet light"
   ],
-  "place": "giant chessboard arena",
+  "place": "giant chessboard on the deck of a ruined orbital station, broken dome ribs, dark planet rim",
   "sheets": [
     {
       "name": "knight_piece",
+      "file": "sheets/v1_bright/1_knight_piece.png",
+      "job_id": "eb1e6a8a-cfe2-4f41-bd65-3f8350e1deaf",
+      "version": "v1_bright"
+    },
+    {
+      "name": "knight_monster",
+      "file": "sheets/v1_bright/2_knight_monster.png",
+      "job_id": "7f76bbf4-6db3-49bf-a499-72acf0608df3",
+      "version": "v1_bright"
+    },
+    {
+      "name": "queen_piece",
+      "file": "sheets/v1_bright/3_queen_piece.png",
+      "job_id": "b4059371-3a53-4ede-a5db-d1c73918b0a6",
+      "version": "v1_bright"
+    },
+    {
+      "name": "queen_monster",
+      "file": "sheets/v1_bright/4_queen_monster.png",
+      "job_id": "097ec7d9-33cf-4c44-bc2c-303586bafa2a",
+      "version": "v1_bright"
+    },
+    {
+      "name": "place",
+      "file": "sheets/v1_bright/5_place.png",
+      "job_id": "7cbdbaf2-9480-4411-865c-d46bad5ab6a7",
+      "version": "v1_bright"
+    },
+    {
+      "name": "knight_piece",
       "file": "sheets/1_knight_piece.png",
-      "job_id": "eb1e6a8a-cfe2-4f41-bd65-3f8350e1deaf"
+      "job_id": "af65b091-bb8a-4e09-adb2-5027ac7ae685",
+      "version": "v2_dark_retro"
     },
     {
       "name": "knight_monster",
       "file": "sheets/2_knight_monster.png",
-      "job_id": "7f76bbf4-6db3-49bf-a499-72acf0608df3"
+      "job_id": "6bf98e51-2158-459c-98eb-055c578b5cb0",
+      "version": "v2_dark_retro"
     },
     {
       "name": "queen_piece",
       "file": "sheets/3_queen_piece.png",
-      "job_id": "b4059371-3a53-4ede-a5db-d1c73918b0a6"
+      "job_id": "0145ec09-7ea3-48a2-b876-9f20fa140de2",
+      "version": "v2_dark_retro"
     },
     {
       "name": "queen_monster",
       "file": "sheets/4_queen_monster.png",
-      "job_id": "097ec7d9-33cf-4c44-bc2c-303586bafa2a"
+      "job_id": "03095b0e-c1c7-4214-94dc-432c5f8b3f62",
+      "version": "v2_dark_retro"
     },
     {
       "name": "place",
       "file": "sheets/5_place.png",
-      "job_id": "7cbdbaf2-9480-4411-865c-d46bad5ab6a7"
+      "job_id": "9e2ba418-42df-4f05-9821-baf60de0b9cb",
+      "version": "v2_dark_retro"
     }
   ],
   "prompts": [],
   "jobs": [
     {
       "step": "sheets",
+      "model": "nano_banana_3",
+      "credits": 3.75
+    },
+    {
+      "step": "sheets v2 dark retro",
       "model": "nano_banana_3",
       "credits": 3.75
     }
