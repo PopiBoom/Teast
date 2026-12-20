@@ -2,9 +2,9 @@
   "title": "Checkmate",
   "story": "A chess game as an epic anime battle",
   "defaults": {
-    "seconds": 30,
+    "seconds": 45,
     "aspect": "16:9",
-    "shape": "one long take"
+    "shape": "14 shots, 13 hard cuts"
   },
   "look": "dark retro sci-fi anime, late-1980s hand-painted cel OVA look, dense ink line with cross-hatching, hard contrast, 70% shadow, film grain",
   "cast": [
@@ -74,7 +74,16 @@
       "version": "v2_dark_retro"
     }
   ],
-  "prompts": [],
+  "prompts": [
+    {
+      "file": "prompt.txt",
+      "seconds": 45,
+      "refs": 8,
+      "preflight": "PASS",
+      "quote_draft_480p": 45,
+      "quote_final_1080p_approx": 112.5
+    }
+  ],
   "jobs": [
     {
       "step": "sheets",
