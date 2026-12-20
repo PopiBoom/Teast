@@ -98,6 +98,10 @@
       "prev": "prompt_v2.txt",
       "change": "matte hand-painted look, on twos",
       "preflight": "PASS"
+    },
+    {
+      "name": "red_v1",
+      "file": "prompt_red.txt"
     }
   ],
   "jobs": [
@@ -158,6 +162,14 @@
       "seconds": 45,
       "credits": 45,
       "job_id": "6191e29d-92c8-45d3-9ec3-714d3e7db39e"
+    },
+    {
+      "name": "draft_v3",
+      "job_id": "6191e29d-92c8-45d3-9ec3-714d3e7db39e",
+      "file": "drafts/draft_v3.mp4",
+      "seconds": 44.4,
+      "credits": 45,
+      "review": "matte drawn look, less plastic; Queen not colossal; ~6 s static hold 24-30 s; purple not crimson"
     }
   ],
   "references": [
@@ -294,16 +306,22 @@
     ]
   },
   "references_red": {
-    "01_knight_piece": "fe3fd5c9-9ab1-4bc9-b4e3-0db59f7d60bf",
+    "01_knight_piece": "5f3f3889-f6e8-4509-b2df-4b5efed0b167",
     "02_knight_monster": "58d8efc7-6af6-4d1c-95ac-bfb1a75cafa9",
     "03_queen_piece": "0980dd0f-7522-43fe-ba0e-965624bb88cd",
     "04_queen_monster": "d3dff27e-f446-4ce2-8c39-9d2349aa2161",
     "05_hands": "87949ba5-14ef-4bc0-be7a-1098c6c070aa",
     "06_place": "7a2c9d9a-b54b-4900-ae3c-4e5138c0d486",
     "07_topdown": "970d9f9e-4040-4fed-9323-dff07d721eef",
-    "08_hand_knight": "b4a0239d-7be3-4093-9f77-c6ca3f1316c9",
+    "08_hand_knight": "84e4581e-0914-4e59-8aaf-c360cfb6a7b4",
     "09_eye": "0fbe6e95-ce01-4144-b90e-87d2a85a0c5f",
-    "10_mirror_impact": "deb2c5b1-4817-4490-b9ef-e2cf93450229",
-    "credits": 7.5
+    "10_mirror_impact": "3f3a4d0d-f8ae-404f-be88-3bd2511b7e87",
+    "credits": 9.75,
+    "replaced_v1": {
+      "01": "fe3fd5c9-9ab1-4bc9-b4e3-0db59f7d60bf",
+      "08": "b4a0239d-7be3-4093-9f77-c6ca3f1316c9",
+      "10": "deb2c5b1-4817-4490-b9ef-e2cf93450229"
+    },
+    "review_fix": "01 bone in every panel; 08 ring still not on index finger; 10 two mirrored knights, clean"
   }
 }
