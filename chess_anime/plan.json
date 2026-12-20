@@ -1,0 +1,11 @@
+{
+  "title": "Checkmate",
+  "story": "A chess game as an epic anime battle",
+  "defaults": {"seconds": 30, "aspect": "16:9", "shape": "one long take"},
+  "look": "detailed hand-drawn 2D anime, sakuga battle animation",
+  "cast": ["White Knight (hero)", "Black Queen (giant villain)"],
+  "place": "giant chessboard arena",
+  "sheets": [],
+  "prompts": [],
+  "jobs": []
+}
