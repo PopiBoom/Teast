@@ -170,6 +170,17 @@
       "seconds": 44.4,
       "credits": 45,
       "review": "matte drawn look, less plastic; Queen not colossal; ~6 s static hold 24-30 s; purple not crimson"
+    },
+    {
+      "name": "draft_red_1",
+      "job_id": "966ba4a9-e46f-4c17-b271-c5505fe1b783",
+      "prompt": "prompt_red.txt",
+      "seconds": 40,
+      "aspect": "16:9",
+      "resolution": "480p",
+      "prompt_mode": "director",
+      "credits": 40,
+      "refs": "references_red 01-10"
     }
   ],
   "references": [
