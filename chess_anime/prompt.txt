@@ -27,11 +27,20 @@ Scale after the transformations: BLACK QUEEN is ten times taller than WHITE KNIG
 The camera is a drone in every fight shot: it flies close and low and never stands still, it pushes in with the attack, whips after the arm, drops with the fall. Moves start half a beat late and overshoot. Each impact jolts the frame.
 Each strike: a clear wind-up, then the hit, then a new situation.
 
+THE OPENING STRIKE (2.5 to 5.0 s)
+BLACK QUEEN does not stand still. In order: it tilts back as a wind-up, then shoots forward across the board on a straight diagonal, a long violet light streak behind it, crosses the whole frame from RIGHT to LEFT in under one second, and its crown hits WHITE KNIGHT with a flash of violet. WHITE KNIGHT is thrown back and slides across two squares. Must not happen: BLACK QUEEN standing still, or the two pieces only facing each other.
+
+THE GROWTH (8.5 to 12.0 s)
+BLACK QUEEN grows from the size of WHITE KNIGHT into a colossal tower ten times taller. In order: the black glass body stretches upward, plate after plate sliding out, the crown rises far above the frame, the camera tilts up and up to follow it and still cannot fit it, the six blade arms unfold. At the end of the shot WHITE KNIGHT is a tiny figure near the bottom LEFT, no taller than one tenth of BLACK QUEEN. Must not happen: BLACK QUEEN staying the same size and only opening its arms.
+
+SCALE IN EVERY SHOT AFTER 12.0 s
+BLACK QUEEN is a colossus: in every wide shot it fills the whole height of the frame from the board to the top edge, and WHITE KNIGHT is smaller than one of its blade fingers.
+
 SHOTS (times are absolute, counted from the first frame)
 0.0 to 2.5 s. Extreme close-up on the ivory head of WHITE KNIGHT in the dark, low angle. The camera creeps in. A thin amber slit of light opens in its eye socket. Low hum like a power cable waking.
-2.5 to 5.0 s. Wide low shot across the board. BLACK QUEEN glides from the RIGHT on a long straight diagonal at great speed, a violet light streak behind it, and strikes WHITE KNIGHT. WHITE KNIGHT is knocked back and slides across two squares, ivory chips flying. The camera whips after the slide.
+2.5 to 5.0 s. Wide low shot across the board. BLACK QUEEN tilts back, then shoots from the RIGHT on a long straight diagonal at great speed, a violet light streak behind it, and its crown strikes WHITE KNIGHT with a violet flash. WHITE KNIGHT is knocked back and slides across two squares, ivory chips flying. The camera whips after the slide.
 5.0 to 8.5 s. Medium low shot, WHITE KNIGHT on the LEFT. Cracks run over its ivory shell, amber light pours out of them, the shell bursts into big floating shards and the monster form unfolds upward out of it: wedge skull, brass pistons, blade crest. The three base rings lift and spin around its neck. The camera pulls back fast as it grows.
-8.5 to 12.0 s. The camera tilts up from the board. On the RIGHT, BLACK QUEEN stretches upward into a colossal black glass tower, six long jointed blade arms unfold from its sides like the legs of a giant insect, the sphere inside its crown cracks open into a violet reactor. Its visor eyes look down. WHITE KNIGHT is tiny at the bottom LEFT of frame.
+8.5 to 12.0 s. The camera tilts up from the board. On the RIGHT, BLACK QUEEN grows from the size of WHITE KNIGHT into a colossal black glass tower ten times taller, its crown rising out of the top of the frame, six long jointed blade arms unfold from its sides like the legs of a giant insect, the sphere inside its crown cracks open into a violet reactor. Its visor eyes look down. WHITE KNIGHT is tiny at the bottom LEFT of frame.
 12.0 to 15.0 s. Drone shot low behind WHITE KNIGHT. It charges at full speed toward the RIGHT, two strides, then a sharp right-angle turn. Three blade arms of BLACK QUEEN stab down and miss, each one splits a square of the board into flying slabs.
 15.0 to 18.0 s. WHITE KNIGHT leaps from the LEFT and drives its skull into a blade arm of BLACK QUEEN coming down from the RIGHT. At 16.0 s, one impact frame: two frames of flat black and white with brush lines, only the amber and violet light in colour at the contact point. Then full colour: the blade arm shatters into black glass fragments.
 18.0 to 21.0 s. Medium wide. BLACK QUEEN recoils on the RIGHT. WHITE KNIGHT lands on the LEFT and slides back, its claws scraping long sparks across the metal squares.
@@ -53,6 +62,6 @@ LOCKS
 Exactly two characters in the whole film: WHITE KNIGHT and BLACK QUEEN. No people. No other moving pieces.
 WHITE KNIGHT always on the LEFT, BLACK QUEEN always on the RIGHT.
 WHITE KNIGHT: ivory, wedge-shaped skull, amber light only. In monster form: blade crest, three amber rings around the neck, four legs.
-BLACK QUEEN: black glass, razor crown, violet light only. In monster form: a tall tower, exactly six jointed blade arms, a violet reactor sphere inside the crown, ten times taller than WHITE KNIGHT.
+BLACK QUEEN: black glass, razor crown, violet light only. In monster form: a tall tower, exactly six jointed blade arms, a violet reactor sphere inside the crown. After 12.0 s it is ten times taller than WHITE KNIGHT in every shot.
 Fourteen shots, thirteen hard cuts.
 No text on screen. No subtitles. No sheets, panels or labels. No extra characters. Only two impact frames, at 16.0 s and at 35.5 s. Real speed, no slow motion, no freeze frame. 2D hand-drawn, never 3D.

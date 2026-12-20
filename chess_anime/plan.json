@@ -82,6 +82,16 @@
       "preflight": "PASS",
       "quote_draft_480p": 45,
       "quote_final_1080p_approx": 112.5
+    },
+    {
+      "file": "prompt.txt",
+      "prev": "prompt_v1.txt",
+      "fixes": [
+        "opening strike",
+        "queen growth",
+        "scale lock"
+      ],
+      "preflight": "PASS"
     }
   ],
   "jobs": [
@@ -111,6 +121,14 @@
       "file": "drafts/draft_v1.mp4",
       "real_seconds": 43.6,
       "review": "story order held; queen not colossal; queen opening strike unclear; cuts ~1 s off plan; audio not checked"
+    },
+    {
+      "step": "draft 480p v2",
+      "model": "kling_4_5_preview",
+      "prompt_mode": "director",
+      "seconds": 45,
+      "credits": 45,
+      "job_id": "87b839da-5227-4588-ba31-d1d1faebd80d"
     }
   ],
   "references": [
