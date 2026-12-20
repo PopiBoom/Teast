@@ -128,7 +128,11 @@
       "prompt_mode": "director",
       "seconds": 45,
       "credits": 45,
-      "job_id": "87b839da-5227-4588-ba31-d1d1faebd80d"
+      "job_id": "87b839da-5227-4588-ba31-d1d1faebd80d",
+      "status": "completed",
+      "file": "drafts/draft_v2.mp4",
+      "real_seconds": 44.4,
+      "review": "queen now colossal and grows; opening strike shown only as aftermath; impact frame at 16 s weak; static background pieces; audio not checked"
     }
   ],
   "references": [
