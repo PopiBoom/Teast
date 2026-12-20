@@ -106,7 +106,11 @@
       "prompt_mode": "director",
       "seconds": 45,
       "credits": 45,
-      "job_id": "550cc4b3-15dd-4f77-b6c5-dbedf00bf142"
+      "job_id": "550cc4b3-15dd-4f77-b6c5-dbedf00bf142",
+      "status": "completed",
+      "file": "drafts/draft_v1.mp4",
+      "real_seconds": 43.6,
+      "review": "story order held; queen not colossal; queen opening strike unclear; cuts ~1 s off plan; audio not checked"
     }
   ],
   "references": [
