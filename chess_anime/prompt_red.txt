@@ -1,0 +1,73 @@
+REFERENCES
+<<<image_1>>> is the reference sheet of WHITE KNIGHT in its chess form: a pale bone chess knight piece.
+<<<image_2>>> is the reference sheet of WHITE KNIGHT in its monster form: a bone war-beast shaped like a war horse, a crest of bone blades, three rings of white-orange fire around its neck.
+<<<image_3>>> is the reference sheet of BLACK QUEEN in its chess form: a black stone chess queen piece with a crown of blade spires and crimson veins.
+<<<image_4>>> is the reference sheet of BLACK QUEEN in its monster form: a colossal black stone tower with six long jointed iron arms and a red-sun sphere inside its open crown.
+<<<image_5>>> is the reference sheet of the hands of the two players. WHITE PLAYER: pale slender hands, black coat sleeve, white shirt cuff, a thin bone ring. BLACK PLAYER: black leather gloves, an iron cuff bracelet.
+<<<image_6>>> is the place: a colossal chessboard of black and dark-red stone squares inside a ruined black hall with broken pillars and a wall of fire far behind.
+<<<image_7>>> is a key frame for the look of a top-down shot of the board.
+<<<image_8>>> is a key frame for the look of a close-up of WHITE PLAYER's hand lifting WHITE KNIGHT.
+<<<image_9>>> is a key frame for the look of an extreme close-up of an eye.
+<<<image_10>>> is a key frame for the look of a mirrored impact frame.
+The sheets are design reference only. They are never shown in the film: no panels, no labels, no grey background, no human silhouette. The characters, the hands and the place look exactly like their pictures. Poses, framing and action come only from this text.
+
+LOOK
+A modern high-budget dark action anime film, 2D. Crisp clean line art, digital cel shading with hard shadow shapes, matte surfaces with no specular shine and no plastic look. Cinematic compositing: strong bloom and glow around every light, heavy atmospheric haze, floating embers and ash in every shot, shallow depth of field with out-of-focus embers in the foreground. Colour grade almost monochrome: red-orange light on crushed black, shadows cold teal-black. About eighty percent of every frame is deep shadow. Light comes from below and behind, like firelight. WHITE KNIGHT's energy is white-orange fire. BLACK QUEEN's energy is deep crimson. Effects are bright hand-drawn shapes: fire bursts, long thin spark streaks, cracks of light, black stone shards. Extreme close-ups, extreme foreshortening, top-down shots. 2D from the first frame to the last. Not a 3D render. Not a game cutscene. Not CGI.
+
+STORY RULES
+1. Two unseen players play a chess game. We see only their hands, and one eye. Each move they make on the board wakes the pieces into monsters that fight on the giant board.
+2. The film starts slow and dark, then cuts faster and faster on the beat of the music.
+3. Every blow costs something: what is hit is thrown, what breaks stays broken, the board burns and cracks and stays damaged.
+4. WHITE KNIGHT always moves like a chess knight: two strides forward, then a sharp right-angle turn.
+
+STATE NOW
+WHITE KNIGHT: a small pale bone chess knight piece on the board, not yet a monster.
+BLACK QUEEN: a small black stone chess queen piece on the board, not yet a monster.
+WHITE PLAYER: only the right hand, bone ring on the index finger. BLACK PLAYER: only the right hand, black leather glove, iron cuff.
+
+STAGING
+In the fight, WHITE KNIGHT stays on the LEFT of frame and BLACK QUEEN on the RIGHT. The camera never crosses the line between them.
+After it grows, BLACK QUEEN is ten times taller than WHITE KNIGHT: in wide shots it fills the full height of the frame and WHITE KNIGHT is smaller than one of its blade fingers.
+WHITE PLAYER's hand always comes in from the LEFT edge of frame. BLACK PLAYER's hand always comes in from the RIGHT edge.
+In the fight shots the camera flies low and close and never stands still; each impact jolts the frame.
+
+THE WAKING (9.0 to 12.5 s)
+In order: WHITE PLAYER sets WHITE KNIGHT down on a square with a click. A ring of white-orange fire runs out across the board from the base. Hard cut to board level: the piece is now huge, its eye slit opens white-orange, cracks run over the bone, fire pours out, the shell bursts into floating shards and the bone war-beast unfolds out of it. Must not happen: the hand appearing in the giant scale shots.
+
+THE GROWTH (16.0 to 18.5 s)
+BLACK QUEEN grows from a chess piece into a colossal tower. In order: the black stone body stretches upward, the crown opens into a ring of blade spires, the red-sun sphere ignites inside it, six long jointed iron arms unfold like the legs of a giant insect, the camera tilts up and cannot fit it. WHITE KNIGHT is tiny at the bottom LEFT.
+
+SHOTS (times are absolute, counted from the first frame)
+0.0 to 3.0 s. Top-down shot straight above the dark chessboard. One hard circle of red light on the centre. The camera turns very slowly. Embers rise. Low drone.
+3.0 to 5.5 s. Extreme close-up from the side, board level. WHITE PLAYER's hand reaches in slowly from the LEFT over the pieces, red rim light from below on the knuckles and the bone ring. Shallow focus.
+5.5 to 7.5 s. Extreme close-up of one wide-open eye of WHITE PLAYER filling the frame, the rest of the face in black. A tiny burning chessboard is reflected in the eye. A slow push in.
+7.5 to 9.0 s. Hard cut on the beat. Close-up: BLACK PLAYER's gloved fingers push BLACK QUEEN one square forward from the RIGHT. Crimson light flares under the base.
+9.0 to 10.5 s. Close-up: WHITE PLAYER's hand lifts WHITE KNIGHT by its head and sets it down with a click. A ring of white-orange fire runs out across the board from its base.
+10.5 to 12.5 s. Board level, giant scale, low angle. WHITE KNIGHT's eye slit opens white-orange, cracks run over its bone, fire pours out, the shell bursts into shards and the bone war-beast unfolds upward out of it.
+12.5 to 14.0 s. A full-frame white-orange fire explosion fills the screen as a transition, sparks streaking outward.
+14.0 to 16.0 s. Low angle on the LEFT. WHITE KNIGHT rears up, its crest blades blazing, the three rings of fire igniting around its neck one after another.
+16.0 to 18.5 s. The camera tilts up on the RIGHT. BLACK QUEEN grows into the colossal tower, crown opening, red sun igniting, six arms unfolding. WHITE KNIGHT is tiny at the bottom LEFT.
+18.5 to 19.5 s. Extreme close-up: BLACK PLAYER's gloved fist clenches and crushes a black stone shard, crimson light bursting between the fingers.
+19.5 to 21.0 s. Low drone shot. Three iron arms of BLACK QUEEN stab down from the RIGHT, each one splits a square into flying slabs. WHITE KNIGHT dodges: two strides, then a sharp right-angle turn.
+21.0 to 22.0 s. Mirrored impact frame: a symmetrical composition mirrored down the centre line, WHITE KNIGHT's skull meeting a blade finger of BLACK QUEEN, one blinding white-orange burst at the centre, spark streaks radiating out.
+22.0 to 23.5 s. Long spark streaks cross the frame. WHITE KNIGHT lands on the LEFT and slides back, its claws scraping sparks across the cracked squares.
+23.5 to 25.5 s. Top-down shot from very high above, like a view from orbit. The whole giant board burns. A crimson beam from the red-sun sphere sweeps across it, and a line of squares explodes one after another. Tiny glowing figures below.
+25.5 to 27.0 s. An iron arm of BLACK QUEEN swats WHITE KNIGHT. It is thrown to the LEFT and slams into a broken stone pillar, which crumbles over it. The frame jolts.
+27.0 to 30.0 s. The quiet before the peak. Extreme close-up of WHITE PLAYER's hand above the board, trembling, then slowly closing into a tight fist, the knuckles lit red from below. Silence, then one heartbeat.
+30.0 to 31.5 s. WHITE KNIGHT rises out of the rubble, the three rings around its neck spinning faster and faster, the whole frame flooding with white-orange light.
+31.5 to 33.0 s. Extreme close-up of WHITE PLAYER's eye. The pupil contracts. White-orange fire is reflected in it.
+33.0 to 35.0 s. The peak. WHITE KNIGHT strikes: two strides and a sharp right-angle turn in one smear, a white-orange fire trail bending at a right angle, through the arms of BLACK QUEEN and into its visor. At 34.0 s, one impact frame: two frames of flat black and white, only the fire at the contact point in colour.
+35.0 to 37.0 s. Wide low shot on the RIGHT. The tower of BLACK QUEEN splits along its crimson veins from the crown down, the red-sun sphere shatters, and a full-frame explosion of fire and black shards fills the screen.
+37.0 to 40.0 s. Top-down shot of the small real chessboard, smoke and embers settling. BLACK PLAYER's gloved finger tips the small BLACK QUEEN piece over onto its side. WHITE KNIGHT, a small bone chess piece again, stands beside it. The ring of red light dies out. Checkmate.
+
+LIGHT
+Red-orange firelight from below and behind in every shot, teal-black shadows. The only bright things are fire, the white-orange energy of WHITE KNIGHT and the crimson of BLACK QUEEN. From 30.0 to 35.0 s the frame is flooded white-orange. At the end, only the fading red circle and embers.
+
+SOUND
+A low drone like wind in a deep shaft. The click of a chess piece on stone, very loud. Fire roaring like a furnace door opening. Bone cracking like thick ice. Each hit a deep boom with a ring after it. Stone slabs falling like thunder. Music: one continuous dark epic score with heavy drums, slow at the start, the cuts falling on the beat from 7.5 s, silence from 27.0 to 30.0 s except one heartbeat, then full power from 30.0 s, ending on one long low note. No voices. No speech.
+
+LOCKS
+Exactly two fighters in the whole film: WHITE KNIGHT and BLACK QUEEN. Exactly two players, seen only as hands and one eye: WHITE PLAYER and BLACK PLAYER. No full person, no face but the one eye.
+WHITE KNIGHT: pale bone, white-orange eye slit, three rings of fire in monster form. BLACK QUEEN: black stone, crimson veins, red-sun sphere in monster form. WHITE PLAYER: pale hand, bone ring on the index finger, white cuff. BLACK PLAYER: black leather glove, iron cuff.
+Twenty-one shots, twenty hard cuts. In the fight, WHITE KNIGHT always on the LEFT, BLACK QUEEN always on the RIGHT.
+No text on screen. No extra characters. No other chess pieces come alive. Only two impact frames, at 21.0 s and 34.0 s. Real speed, no slow motion except the opening.
