@@ -1,11 +1,50 @@
 {
   "title": "Checkmate",
   "story": "A chess game as an epic anime battle",
-  "defaults": {"seconds": 30, "aspect": "16:9", "shape": "one long take"},
+  "defaults": {
+    "seconds": 30,
+    "aspect": "16:9",
+    "shape": "one long take"
+  },
   "look": "detailed hand-drawn 2D anime, sakuga battle animation",
-  "cast": ["White Knight (hero)", "Black Queen (giant villain)"],
+  "cast": [
+    "White Knight: ivory chess knight -> ivory horse-dragon with gold flame mane",
+    "Black Queen: obsidian chess queen -> colossal black-glass serpent queen with violet light"
+  ],
   "place": "giant chessboard arena",
-  "sheets": [],
+  "sheets": [
+    {
+      "name": "knight_piece",
+      "file": "sheets/1_knight_piece.png",
+      "job_id": "eb1e6a8a-cfe2-4f41-bd65-3f8350e1deaf"
+    },
+    {
+      "name": "knight_monster",
+      "file": "sheets/2_knight_monster.png",
+      "job_id": "7f76bbf4-6db3-49bf-a499-72acf0608df3"
+    },
+    {
+      "name": "queen_piece",
+      "file": "sheets/3_queen_piece.png",
+      "job_id": "b4059371-3a53-4ede-a5db-d1c73918b0a6"
+    },
+    {
+      "name": "queen_monster",
+      "file": "sheets/4_queen_monster.png",
+      "job_id": "097ec7d9-33cf-4c44-bc2c-303586bafa2a"
+    },
+    {
+      "name": "place",
+      "file": "sheets/5_place.png",
+      "job_id": "7cbdbaf2-9480-4411-865c-d46bad5ab6a7"
+    }
+  ],
   "prompts": [],
-  "jobs": []
+  "jobs": [
+    {
+      "step": "sheets",
+      "model": "nano_banana_3",
+      "credits": 3.75
+    }
+  ]
 }
