@@ -139,6 +139,11 @@
       "model": "nano_banana_3",
       "credits": 6.0,
       "review": "impact, scale, place improved; 4 sheets almost unchanged (edit kept old rendering)"
+    },
+    {
+      "step": "4 sheets redrawn from text, matte",
+      "model": "nano_banana_3",
+      "credits": 3.0
     }
   ],
   "references": [
@@ -195,22 +200,38 @@
     {
       "tag": 1,
       "file": "matte/1_knight_piece.png",
-      "job_id": "9786c737-5dce-44e2-bf2d-c4df7fc0656d"
+      "job_id": "cda9eb44-eb82-4445-a26c-3b29b2c73650",
+      "edit_try": {
+        "file": "matte/edit_try/1_knight_piece.png",
+        "job_id": "9786c737-5dce-44e2-bf2d-c4df7fc0656d"
+      }
     },
     {
       "tag": 2,
       "file": "matte/2_knight_monster.png",
-      "job_id": "a83d2919-cf4d-442f-b19b-edc09a907016"
+      "job_id": "bd43aa00-192c-40ab-b40d-60eed663cf36",
+      "edit_try": {
+        "file": "matte/edit_try/2_knight_monster.png",
+        "job_id": "a83d2919-cf4d-442f-b19b-edc09a907016"
+      }
     },
     {
       "tag": 3,
       "file": "matte/3_queen_piece.png",
-      "job_id": "557424f5-2bdb-4333-a8f7-c84367d8e565"
+      "job_id": "225d39d5-d295-450b-b2f6-9097fb905fd0",
+      "edit_try": {
+        "file": "matte/edit_try/3_queen_piece.png",
+        "job_id": "557424f5-2bdb-4333-a8f7-c84367d8e565"
+      }
     },
     {
       "tag": 4,
       "file": "matte/4_queen_monster.png",
-      "job_id": "44226606-33c8-4749-ac01-c9a2f35f3d0c"
+      "job_id": "e0935d01-30ca-4167-b364-582044cce9a2",
+      "edit_try": {
+        "file": "matte/edit_try/4_queen_monster.png",
+        "job_id": "44226606-33c8-4749-ac01-c9a2f35f3d0c"
+      }
     },
     {
       "tag": 5,
