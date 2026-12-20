@@ -99,6 +99,14 @@
       "step": "sheets v3 + queen monster redo + 3 keyframes",
       "model": "nano_banana_3",
       "credits": 6.0
+    },
+    {
+      "step": "draft 480p v1",
+      "model": "kling_4_5_preview",
+      "prompt_mode": "director",
+      "seconds": 45,
+      "credits": 45,
+      "job_id": "550cc4b3-15dd-4f77-b6c5-dbedf00bf142"
     }
   ],
   "references": [
