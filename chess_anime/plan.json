@@ -175,12 +175,15 @@
       "name": "draft_red_1",
       "job_id": "966ba4a9-e46f-4c17-b271-c5505fe1b783",
       "prompt": "prompt_red.txt",
-      "seconds": 40,
+      "seconds": 39.8,
       "aspect": "16:9",
       "resolution": "480p",
       "prompt_mode": "director",
       "credits": 40,
-      "refs": "references_red 01-10"
+      "refs": "references_red 01-10",
+      "file": "drafts/draft_red_1.mp4",
+      "strip": "drafts/strip_red_1.jpg",
+      "review": "best so far: red-orange grade matches the reference, hands/eye/top-down shots all present, story order holds, ~20 cuts, b/w impact frame at 33 s, queen tipped over at end. Wrong: queen growth reads as a dark pillar, arms faint, not colossal; 21 s impact not mirrored; ring on ring finger; knight monster small in 12-13 s."
     }
   ],
   "references": [
