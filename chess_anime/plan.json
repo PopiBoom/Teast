@@ -271,16 +271,39 @@
   "user_reference_v2": {
     "file": "uploaded mp4 (not stored in repo)",
     "strip": "reference/user_ref_strip.jpg",
-    "format": "9:16 vertical, 40 s, ~22 cuts",
+    "format": "16:9 landscape, 40 s, ~22 cuts (the upload was rotated by accident)",
     "what_makes_it_good": [
       "one-colour grade: red-orange light on crushed black, teal-black shadows",
       "modern digital anime finish: bloom, glow, haze, embers, shallow depth of field",
       "extreme close-ups: hands clenching, fingers in a sign, eyes, a face lit from below",
-      "camera rolled 90 degrees and top-down shots, disorienting",
       "mirrored kaleidoscope symmetry frames",
       "full-frame fire explosions and spark streaks as transitions",
       "scale cue: satellite-like view of a burning glowing map",
-      "rhythm: slow 7.5 s opening, then a cut every 1-2 s on the beat"
+      "rhythm: slow 7.5 s opening, then a cut every 1-2 s on the beat",
+      "top-down shots"
     ]
+  },
+  "redo_v2": {
+    "seconds": 40,
+    "aspect": "16:9",
+    "cast": [
+      "White Knight",
+      "Black Queen",
+      "hands of the White player",
+      "hands of the Black player"
+    ]
+  },
+  "references_red": {
+    "01_knight_piece": "fe3fd5c9-9ab1-4bc9-b4e3-0db59f7d60bf",
+    "02_knight_monster": "58d8efc7-6af6-4d1c-95ac-bfb1a75cafa9",
+    "03_queen_piece": "0980dd0f-7522-43fe-ba0e-965624bb88cd",
+    "04_queen_monster": "d3dff27e-f446-4ce2-8c39-9d2349aa2161",
+    "05_hands": "87949ba5-14ef-4bc0-be7a-1098c6c070aa",
+    "06_place": "7a2c9d9a-b54b-4900-ae3c-4e5138c0d486",
+    "07_topdown": "970d9f9e-4040-4fed-9323-dff07d721eef",
+    "08_hand_knight": "b4a0239d-7be3-4093-9f77-c6ca3f1316c9",
+    "09_eye": "0fbe6e95-ce01-4144-b90e-87d2a85a0c5f",
+    "10_mirror_impact": "deb2c5b1-4817-4490-b9ef-e2cf93450229",
+    "credits": 7.5
   }
 }
