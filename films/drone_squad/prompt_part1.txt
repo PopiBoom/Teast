@@ -4,11 +4,11 @@ REFERENCES
 <<<image_5>>> is the dugout with the three of them: the look, light and camera of the scenes inside.
 <<<image_6>>> is storyboard page 1: follow its panels for framing and angle only. Its speech bubbles and text are never shown.
 <<<image_7>>> is the acid-green colour-slam frame of the bullet hit. <<<image_8>>> is the wounded soldier in the crater seen straight from above.
-<<<image_9>>> is the burnt village. <<<image_10>>> is the battlefield seen from high above.
+<<<image_9>>> is the burnt village with the huge tank. <<<image_10>>> is the close firefight in the ruined street.
 The sheets are design reference only. They are never shown in the film. KAI, REN, GORO, the quadcopter and the places look exactly like their pictures.
 
 LOOK
-Dark gritty seinen anime, exactly the drawing of <<<image_7>>>, <<<image_8>>> and <<<image_9>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, ink splatter, halftone dots and film grain over every frame, worn paper texture. Stay 2D hand-drawn, never a 3D or CG look.
+Dark gritty seinen anime, exactly the drawing of <<<image_7>>>, <<<image_8>>>, <<<image_9>>> and <<<image_10>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, ink splatter, halftone dots and film grain over every frame, worn paper texture. Stay 2D hand-drawn, never a 3D or CG look.
 COLOUR CODE: dirty mud brown and ash grey for the war outside; warm dim amber only inside the dugout; bright yellow only for the quadcopter, the brightest colour in every shot it is in; acid green only for the colour slams of combat.
 COLOUR SLAMS: for a few frames the whole background becomes one flat dirty acid-green colour and the people turn into black ink silhouettes, as in <<<image_7>>>.
 DRONE CAMERA: shots seen through the quadcopter's camera look straight down or steeply down, with a slightly bent wide lens, fine digital noise and a faint red and cyan fringe at the edges. Natural colours, no green tint. No numbers, no interface, no text.
@@ -18,6 +18,7 @@ STORY RULES
 1. War drama seen through a small flying camera. Soldiers on the battlefield are wounded; blood is shown only as dark red stains and splashes on mud, uniforms and bandages. No open wounds, no gore, no body parts. KAI, REN and GORO are never hurt.
 2. The quadcopter always flies HIGH above the battle, never low, never next to a shooter, never on the ground after takeoff.
 3. Only KAI, REN and GORO speak, short lines in Japanese.
+4. All soldiers use modern gear: modern combat helmets, plate carriers, modern assault rifles with optics. Nothing from the Second World War: no old helmets, no wooden rifles, no drum submachine guns.
 
 STATE NOW
 KAI: young, messy black hair, olive-green mask over nose and mouth, camouflage, tan plate carrier, holds the grey controller with a screen in both hands.
@@ -31,17 +32,17 @@ SHOTS (times are absolute, counted from the first frame)
 0.0 to 4.0 s. Black, a distant boom, then a slow handheld reveal of the cramped dugout under one bare amber bulb, as in <<<image_5>>>; earth trickles from the ceiling. REN sits on the LEFT with his mug, KAI in the middle bends over the yellow quadcopter on an ammo crate, GORO on the RIGHT looks out of the doorway. GORO says, low and stern, to the others: "始めるぞ。"
 4.0 to 8.0 s. Quick close shots: KAI's gloved hand on the yellow quadcopter, its camera lens, small status lights turning on, the glow of the screen in KAI's eyes. REN, still seated on the LEFT, mug in his RIGHT hand, with a crooked smile, says, teasing and warm, to KAI: "今度はちゃんと帰ってこいよ。"
 8.0 to 14.0 s. Outside under a grey sky: KAI crouches on the LEFT with the controller; the yellow quadcopter on the ground, its four propellers spin up, dust and dry grass blow away. KAI says, focused, to the quadcopter: "マビック、行け。" It lifts off to the RIGHT and the camera rushes up after it, high into the grey sky.
-14.0 to 20.0 s. Drone camera, slow glide high over the burnt village, as in <<<image_9>>>: ruined houses, ash, a child's bicycle lying in the ash, a row of bodies under grey tarps with only the soles of boots showing, a burnt-out truck. Silence except wind. KAI says, quietly, to himself: "……地獄だな。"
-20.0 to 25.0 s. A huge wide view from high above, as in <<<image_10>>>: craters and trench lines; shells land in a row and throw up fountains of earth; a line of small soldiers advances; one falls; two others carry a wounded man on a stretcher toward a trench; a tank fires with a flash and a ring of dust. The yellow quadcopter is small and HIGH in the foreground sky, far above all of it.
-25.0 to 33.0 s. Fast hard cuts of close combat on the ground, the quadcopter not in these shots: a soldier fires over a broken wall, casings flying; two soldiers sprint through ruins; one is hit by a bullet in the shoulder: an acid-green colour slam as in <<<image_7>>>, he twists, drops to one knee, his rifle falls, a spray of dark red; back to colour: his comrade drags him by the vest into a crater; a medic presses a bandage to the shoulder and it turns dark red. REN, on the radio in the dugout, says, worried, to KAI: "おい、聞こえるか？"
-33.0 to 40.0 s. Drone camera looking STRAIGHT DOWN from high above, as in <<<image_8>>>: one lone wounded soldier lies on his back in a crater, dark red stains on his thigh, and slowly raises one hand toward the camera. Cut to KAI's eyes widening above his mask. KAI says, breathless, to the others: "生きてる……！"
+14.0 to 20.0 s. Drone camera, slow glide high over the burnt village, as in <<<image_9>>>: ruined houses, ash, a child's bicycle lying in the ash, a burnt-out truck; a HUGE tank stands in the middle of the street and slowly turns its long gun barrel toward the sky. No bodies, no tarps. Wind and the grinding of the tank tracks. KAI says, quietly, to himself: "……地獄だな。"
+20.0 to 25.0 s. Low angle from the street: the huge tank fires its main gun with a blinding flash and a ring of dust, and a ruined house across the street collapses. Then a wide view from far above: craters and trench lines, shells land in a row and throw up fountains of earth, small soldiers advance and two of them fall. The yellow quadcopter is a small yellow dot HIGH in the grey sky, far above all of it, never close to the ground.
+25.0 to 33.0 s. Fast hard cuts of a close firefight in the ruined street, as in <<<image_10>>>, the quadcopter not in these shots: soldiers on the LEFT crouch behind a broken wall and fire across the street, muzzle flashes, casings flying; enemy muzzle flashes blink in dark windows on the RIGHT; bullets kick dust and chips off the wall; a soldier running across the street is hit and falls face first; another one is hit by a bullet in the shoulder: an acid-green colour slam as in <<<image_7>>>, he twists, drops to one knee, his rifle falls, a spray of dark red; back to colour: his comrade drags him by the vest into a crater; a medic presses a bandage to the shoulder and it turns dark red. REN, on the radio in the dugout, says, worried, to KAI: "おい、聞こえるか？"
+33.0 to 40.0 s. Drone camera looking STRAIGHT DOWN from high above, as in <<<image_8>>>, close enough that he fills half the frame: one lone wounded soldier lies on his back in a crater, dark red stains on his thigh, and slowly raises one open hand up toward the camera. Cut to KAI's eyes widening above his mask. KAI says, breathless, to the others: "生きてる……！"
 40.0 to 45.0 s. Inside the dugout: GORO on the RIGHT grabs the radio handset from his chest and says, hard and urgent, into it: "座標を送れ。今すぐだ。" Drone camera: the view dives down toward the crater into thick black smoke. Hard cut to black at 44.0 s, silence.
 
 LIGHT
 Inside: one warm dim amber bulb, deep shadows, cold grey light from the doorway. Outside: flat cold overcast daylight, grey smoke, no sun. The green slam replaces all light with one flat colour for a few frames.
 
 SOUND
-Distant booms and trickling earth in the dugout. Propellers spinning up like an angry wasp. Wind over the burnt village. The roar of battle from 20 to 33 s: shell blasts, gunfire crackle, a tank cannon boom. Radio static on REN's line. Japanese voices, natural and close to the microphone. No music.
+Distant booms and trickling earth in the dugout. Propellers spinning up like an angry wasp. Wind over the burnt village. The roar of battle from 14 to 33 s: tank tracks grinding, a huge tank cannon boom, shell blasts, rifle fire crackling from both sides, bullets smacking into walls. Radio static on REN's line. Japanese voices, natural and close to the microphone. No music.
 
 LOCKS
 Exactly three main people: KAI, REN and GORO. Soldiers on the battlefield are strangers; their faces are never clear; the wounded soldier in the crater is a young stranger without a beard or scarf, not GORO.

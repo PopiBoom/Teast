@@ -169,7 +169,7 @@
     "part2_title": "Возвращение",
     "part1": "0-8 dugout (Goro 始めるぞ, Ren 今度は…); 8-14 takeoff (Kai マビック、行け); 14-25 horrors flyover (burnt village, child bike in ash, wrecked convoy, helmet in crater, bodies under tarp) Kai 地獄だな; 25-35 combat with wounded, green slams, Ren おい、聞こえるか; 35-41 drone spots lone wounded in crater, Kai 生きてる……！; 41-45 Goro 座標を送れ。今すぐだ。 drone dives into smoke. Cliffhanger.",
     "part2": "0-8 evacuation from above, Ren 右だ、右へ行け！; 8-11 shell whistle, shell in sky; 11-14 impact freeze, flat red, black silhouettes, blood splashes frozen; 14-19 smoke clears, wounded reaches trench, one rescuer lies still, helmet beside him, Kai ……嘘だろ。; 19-24 drone turns home, Kai ……帰ってこい。; 24-31 drone blast in negative + glitch, static, Kai くそっ……！; 31-36 black, silence, Ren ……もう戻らないか。; 36-40 battered drone returns, Kai takes it, no smile, ……おかえり。; 40-45 radio ……一名、戦死。 Goro takes off helmet, Ren lowers mug, fade, title.",
-    "ending": "dark",
+    "ending": "all three evac soldiers killed by the shell; bodies never move; radio: 全員、戦死; drone destroyed; pure black",
     "keyframes": {
       "p1_crater_topdown": "311ad1b2-ae9c-4a80-bab8-c13fc1c14f64",
       "p2_evac_topdown": "4d561d3b-babf-4ab0-a832-122d29f5bcec",
@@ -196,7 +196,9 @@
         "evac": "77bed74b-1535-411d-977b-728cc724458d",
         "wound_flying": "d169229a-a06d-427a-aebd-195c2c809b2c"
       },
-      "p1_wound_note": "bullet hit, not a shell: twists, drops to one knee, rifle falls; shell is only in part 2"
+      "p1_wound_note": "bullet hit, not a shell: twists, drops to one knee, rifle falls; shell is only in part 2",
+      "p1_village_tank": "aeb2281a-589c-42a7-903e-29041cd7f6d3",
+      "p1_firefight_modern": "790448b5-3368-46cb-9b9a-4448d1dc8b9f"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -211,8 +213,8 @@
         "storyboard_p1",
         "p1_wound_green_slam",
         "p1_crater_v5_dark_topdown",
-        "p1_horrors_village",
-        "battlefield"
+        "p1_village_tank",
+        "p1_firefight_modern"
       ],
       "part2": [
         "KAI",
@@ -259,6 +261,18 @@
         "res": "480p",
         "price": 45,
         "review": "good: evac from above with red smear, Ren shouting seated, blood-red freeze with silhouettes, Kai eyes, Goro takes helmet off, Ren lowers mug, drone flies home, Kai sweating, dugout entrance from above. wrong: 8-11 s shell is a tiny dot in an empty sky; 14-17 s dead rescuer not readable; 40-43 s destruction is tiny and grey, no yellow shards, no glitch; 44-45 s stays grey, not black. not checked: sound, voices, motion."
+      },
+      "part1_v2": {
+        "job": "42d3750a-b3c7-4527-ab4d-0ec2d16adbcd",
+        "mode": "precision",
+        "price": 45,
+        "changes": "no tarp bodies, huge tank in village + tank shot, more firefight with hits, modern gear, drone high, bigger crater wounded"
+      },
+      "part2_v2": {
+        "job": "c4c1a2d2-4a3c-4bbb-b3fc-75266376f023",
+        "mode": "precision",
+        "price": 45,
+        "changes": "shell close-up, all three dead and still, radio 全員、戦死, big destruction framed like blast ref, pure black end"
       }
     }
   }
