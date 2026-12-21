@@ -228,7 +228,7 @@
         "p2_shell_flight",
         "p2_red_freeze_v2",
         "p2_drone_blast",
-        "p2_fpv_strike"
+        "p2_fpv_chase"
       ],
       "part2_note": "storyboard_p2 dropped: its last panels show the old ending (drone returns)"
     },
@@ -283,6 +283,12 @@
         "mode": "precision",
         "price": 45,
         "changes": "no helmet removal; Goro orders 砲を潰せ; Ren flies FPV into enemy howitzer (speed); shell blast 10-17 s with 4 s silent red freeze; home flight cut to 33-40"
+      },
+      "part2_v4": {
+        "job": "046d898b-c199-4a9b-8839-87d7fecd6ba2",
+        "mode": "precision",
+        "price": 45,
+        "changes": "v3 + FPV chase ref (drone visible) instead of FPV POV ref; chase shot then POV"
       }
     }
   }
