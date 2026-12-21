@@ -185,7 +185,10 @@
         "v1_5_props_near_ground": "c5cd57e9-f0a9-49f3-a89d-6ac7290dfdad",
         "v2_sky_5_props": "779662f1-3c3b-426f-8e11-922fbf13d43e",
         "v3_edit_4_props": "a41113f7-9dcc-4b3f-8c66-9efaaa66fb0a"
-      }
+      },
+      "p1_wound_green_slam": "36c3aefb-0a83-4451-a9f1-77c8eef236ba",
+      "p1_crater_v4_strict_topdown": "4aacef9c-9b50-4e10-9917-8509cccc5cab",
+      "p2_evac_three_soldiers": "77bed74b-1535-411d-977b-728cc724458d"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -198,10 +201,10 @@
         "drone_yellow",
         "dugout_key",
         "storyboard_p1",
-        "green_slam",
-        "p1_crater_v3_topdown",
+        "p1_wound_green_slam",
+        "p1_crater_v4_strict_topdown",
         "p1_horrors_village",
-        "battlefield (optional)"
+        "battlefield"
       ],
       "part2": [
         "KAI",
@@ -209,7 +212,7 @@
         "GORO",
         "drone_yellow",
         "storyboard_p2",
-        "p2_evac_topdown",
+        "p2_evac_three_soldiers",
         "p2_shell_flight",
         "p2_red_freeze_v2",
         "p2_drone_blast",
@@ -221,6 +224,15 @@
       "p2_red_freeze",
       "p1_crater_v2",
       "p2_final_dugout (drone does not return)"
-    ]
+    ],
+    "colour_code": {
+      "dirty brown": "everyday war",
+      "warm amber": "dugout, safety",
+      "yellow": "only the drone",
+      "acid green": "chaos of combat",
+      "blood red": "death (shell freeze)",
+      "black-and-white negative": "drone destruction"
+    },
+    "notes_v4": "crater v4 wounded looks like GORO (beard, red scarf) - prompt must say the wounded is an unknown soldier, not GORO; red negative 2955a31f not used"
   }
 }
