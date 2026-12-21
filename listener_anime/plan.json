@@ -59,7 +59,7 @@
       "job_id": "312bbccb-f7fd-49bd-b821-fa6562bbdae9"
     }
   ],
-  "credits_images": 7.5,
+  "credits_images": 9.75,
   "keyframes": [
     {
       "name": "impact_bw",
@@ -81,6 +81,24 @@
       "name": "army",
       "file": "keyframes/7_army.png",
       "job_id": "2fbdf8fa-e567-46c6-98c1-e8a6117b3051"
+    },
+    {
+      "name": "scale",
+      "file": "keyframes/8_scale.png",
+      "job_id": "4c1bd8ec-5b74-4c29-9da2-a10482c8b197",
+      "note": "first try 155426ce failed"
+    },
+    {
+      "name": "sound_ring",
+      "file": "keyframes/9_sound_ring.png",
+      "job_id": "ab1c4894-6e4b-44e8-94a0-d33e72d74a3a",
+      "note": "first try 23200389 failed; Kai wears a hard hat here"
+    },
+    {
+      "name": "listening",
+      "file": "keyframes/10_listening.png",
+      "job_id": "eb5acf46-d8de-49c1-8f1f-702dd9a5b977",
+      "note": "head drawn with a jaw, looks like a well-known film alien; not used"
     }
   ]
 }
