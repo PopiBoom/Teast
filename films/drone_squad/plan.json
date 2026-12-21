@@ -131,5 +131,11 @@
       "red_negative": "2955a31f-9c08-456d-ae17-35925dc07612"
     },
     "keyframes_price": 2
+  },
+  "step4_drafts": {
+    "precision": "cf21ac5f-63fe-48d0-bb0b-82e277f3937e",
+    "director": "8d61bd35-659f-4380-8ca8-a3a098113a7d",
+    "resolution": "480p",
+    "price_each": 45
   }
 }
