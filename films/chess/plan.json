@@ -55,5 +55,14 @@
   },
   "step2_review": "species sheets strong, silhouettes read as chess pieces; board good; park good; REN and IRIS sheets cleaner and flatter than the reference look",
   "step3_wishes": "blood splashes (stylized, on creatures); cuts where the background turns flat red and figures become black silhouettes; very high-budget look",
-  "step2_v2_plan": "redraw WHITE and BLACK species sheets from v1 (keep outlines, make matte, dirty, horrifying) + one HANDS sheet; 3 pictures, 1.5 credits"
+  "step2_v2_plan": "redraw in this style: WHITE sheet, BLACK sheet, HANDS sheet, living board, park; 5 pictures, 2.5 credits; v1 sheets as outline reference, user pictures as style reference",
+  "step2_style_v2": {
+    "source": "2 user pictures (horror anime illustrations, not stored in repo)",
+    "notes": [
+      "almost monochrome: blood-red and vermilion background, black and charred-brown creatures, pale bone only as accent",
+      "creatures as dark masses and silhouettes with many teeth and glowing red eyes, dripping",
+      "grainy print texture: risograph / screen-print feel, ink grain, washed-out red haze, embers",
+      "matte, no gloss, heavy dread; figures loom over the frame"
+    ]
+  }
 }
