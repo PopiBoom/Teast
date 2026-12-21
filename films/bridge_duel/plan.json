@@ -34,5 +34,27 @@
       "finale: THORNE pulled into a black hole, wide, small figures"
     ],
     "price": "4 x 0.5 = 2 credits"
+  },
+  "step3_keyframes": {
+    "zero_second": "1bf945da-3f6c-4fbd-805d-38f6ff5815b8",
+    "last_eclipse": "d82b6970-9f0e-4f9c-a735-809d7bc368f1",
+    "impact": "70dd0e55-0117-4c5c-8c4a-8b4e8e885c95",
+    "finale_black_hole": "99daf118-caac-4b36-ace5-21da0daa7abc",
+    "cost": 2,
+    "review": "zero second strong (grey world, cracks, afterimages); eclipse wide but lensing mild and centred; impact frame strong; finale clear"
+  },
+  "step3": {
+    "prompt_file": "prompt.txt",
+    "refs": [
+      "b33182d3-c603-42dc-bc7a-5d095b1ca755",
+      "d9e83dfd-859e-4bf9-86cf-01c3e46395ba",
+      "4fb7f3ba-7784-4bc7-9cba-e9bf19a95d9e",
+      "9b14222c-b910-475c-9f4c-d4ff91670188",
+      "09af8820-b5b2-487d-a48d-e165aef35cbb",
+      "1bf945da-3f6c-4fbd-805d-38f6ff5815b8",
+      "d82b6970-9f0e-4f9c-a735-809d7bc368f1",
+      "70dd0e55-0117-4c5c-8c4a-8b4e8e885c95",
+      "99daf118-caac-4b36-ace5-21da0daa7abc"
+    ]
   }
 }
