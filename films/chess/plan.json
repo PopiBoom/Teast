@@ -174,7 +174,9 @@
       "job_id": "85b03317-7678-4081-97dd-9bfe6d974af4",
       "params": "kling_4_5_preview 480p draft 45s 16:9 precision, 9 refs (park dropped)",
       "cost": 45,
-      "changes": "no park, no opening hand; crisp straight lines on creatures; faster battle music; 3 red impact frames 8/21/37 s; bigger shock waves; restless camera; gloved hand moves the queen; king seen in the jaws; new ending on the board"
+      "changes": "no park, no opening hand; crisp straight lines on creatures; faster battle music; 3 red impact frames 8/21/37 s; bigger shock waves; restless camera; gloved hand moves the queen; king seen in the jaws; new ending on the board",
+      "review": "fixed: no park/hand at start, opens on the board; cleaner straight lines; many ring shock waves; more motion; gloved hand moves the black queen; king pulse rings; hatch; heart burst; jaws close over the king; ending on the board. issues: red silhouette frames at 7 s and 36 s only (21 s stayed in colour); black queen turns humanoid after growing (~23 s); final white queen looks humanoid; 30-32 s three near-identical wide frames (intended silence).",
+      "quote_1080p": 112.5
     }
   }
 }
