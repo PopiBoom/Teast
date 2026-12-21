@@ -64,6 +64,7 @@
   "step4": {
     "draft_1_job": "2256a7cf-74dd-47eb-8b17-159f7a4b4864",
     "params": "480p, draft, 45 s, 16:9, director, refs_v3_serious 1-10",
-    "price_credits": 45
+    "price_credits": 45,
+    "draft_1_status": "done, 44.5 s, 848x480, with audio; reviewed by frames only"
   }
 }
