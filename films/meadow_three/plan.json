@@ -1,6 +1,10 @@
 {
   "title": "Meadow - three-way duel",
-  "format": {"aspect_ratio": "16:9", "seconds": 45, "shape": "cuts, many short shots"},
+  "format": {
+    "aspect_ratio": "16:9",
+    "seconds": 45,
+    "shape": "cuts, many short shots"
+  },
   "story": "Three rivals fight each other on a green meadow, epic detailed fights, no winner decided by the user yet",
   "characters": {
     "BRAMBLE": "magenta spiky hair, glasses, freckles, burgundy jacket, olive scarf, cargo pants, boots; power: neon-pink crystal needles",
@@ -8,5 +12,19 @@
     "VERSE": "lavender curly hair, long plum coat, lilac turtleneck, boots; a poet; power: a quill that writes glowing ink lines in the air that become blades, chains and walls (never readable letters)"
   },
   "style_ref": "user sheet: ink with hatching, low angle, tall lean figures, sharp freckled faces, muted burgundy/navy/plum with one neon power colour, dotted paper with grain",
-  "user_ref_file": "uploaded sheet image (not committed)"
+  "user_ref_file": "uploaded sheet image (not committed)",
+  "media": {
+    "style_sheet_upload": "dd269b90-d72d-4e00-b7bd-ba451cfc8678"
+  },
+  "step2_jobs": {
+    "sheet_bramble": "69d33ca0-08ac-4a8c-b42f-bb7066e1950a",
+    "sheet_kestrel": "2ea573d4-a5f3-4df0-8bfa-17860e6d0c8f",
+    "sheet_verse": "71e986e5-676e-484a-8a1a-c5213c4441fa",
+    "place_meadow": "d463c89b-8b05-4f1a-bc51-6dbde349d742"
+  },
+  "failed_jobs_retried": [
+    "6f66dd9a-bae8-42f3-80b7-8c637d5437ad",
+    "8cabdb18-73f8-4198-8182-d315b8f4dddc",
+    "6948c939-4ed5-4e5e-bcf0-218be81e5009"
+  ]
 }
