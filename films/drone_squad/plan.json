@@ -78,7 +78,9 @@
     "price": 3
   },
   "uploads": {
-    "soldiers_ref": "64e114c9-c6da-4990-8251-931efae5df89"
+    "soldiers_ref": "64e114c9-c6da-4990-8251-931efae5df89",
+    "storyboard_p1": "e69866be-12f0-4875-a142-96e9fbd114fb",
+    "storyboard_p2": "6aa54650-c358-4e06-aa05-2410dbc0b340"
   },
   "step2_jobs": {
     "KAI": "3adc08de-b053-4ac7-b2f0-9d58f0266139",
@@ -95,5 +97,18 @@
     "GORO": "40104082-dec2-4048-a388-38fe4b6405fa",
     "quadcopter": "8d53513d-c262-4972-b923-d9e66d5c8fce"
   },
-  "step2_v2_review": "grittier: dirt, scratches, tired faces, rougher hatching; layout same. Damaged drone now smoking, scorched, broken parts, but still a small panel."
+  "step2_v2_review": "grittier: dirt, scratches, tired faces, rougher hatching; layout same. Damaged drone now smoking, scorched, broken parts, but still a small panel.",
+  "effects_chosen": [
+    "2 flat one-colour background slams with black silhouettes, drone stays yellow",
+    "3 negative impact frames on blasts",
+    "5 drone camera POV: wide lens, noise, RGB split on signal loss",
+    "6 handheld camera in dugout, lens dirt, rack focus",
+    "7 hard pauses: silence, black, rotor sound before picture",
+    "8 halftone dots and film grain, hard ink shadows"
+  ],
+  "effects_skipped": [
+    "1 whole film grey with only the drone in colour",
+    "4 warm finale"
+  ],
+  "drone_colour": "yellow body (from user storyboard)"
 }
