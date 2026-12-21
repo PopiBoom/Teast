@@ -411,6 +411,13 @@
         "status": "completed",
         "cost": 45,
         "review": "best so far. good: evac close, exactly 3 (two carry one on stretcher); shell falls vertically from above, nose down, no arc, no gun; KAI eyes without glasses; REN pulls on and later lifts a boxy FPV headset; FPV flight in third person, drone big, strong speed lines, ducks under wire; head-on with muzzle flash at the drone; orbit around wheel to the rear, crew of three at the breech seen close; red strike with crew silhouettes; big explosion from above, gun burning; black only in last ~0.2 s. wrong: Mavic view 16-19 s again shows only a crater with streaks, no readable bodies (3rd time); red freeze 9-13 s redrawn small, not like the ref; crew not seen in head-on shot; KAI in dugout still looks like dark eyewear at small size; end black too short (53 at 44.6 s). not checked: sound, voices, motion."
+      },
+      "part2_v8": {
+        "job_id": "aef08c46-b105-4d4e-be46-17f55d12246a",
+        "prompt": "prompt_part2.txt",
+        "refs": "refs_plan.part2_v7",
+        "status": "submitted",
+        "cost": 45
       }
     }
   }
