@@ -171,8 +171,12 @@
     "keyframes": {
       "p1_crater_topdown": "311ad1b2-ae9c-4a80-bab8-c13fc1c14f64",
       "p2_evac_topdown": "4d561d3b-babf-4ab0-a832-122d29f5bcec",
-      "p2_red_freeze": "113b7105-9b38-461d-abf1-29772dab0671"
+      "p2_red_freeze": "113b7105-9b38-461d-abf1-29772dab0671",
+      "p1_crater_v2": "8f856272-5e79-4a7c-8211-9ae47358c5ae",
+      "p2_shell_flight": "6451f67d-b845-46b9-8208-0b8a669163c2",
+      "p2_red_freeze_v2": "cd4ff671-0093-41f7-9318-b714438a2b59"
     },
-    "keyframes_price": 1.5
+    "keyframes_price": 1.5,
+    "keyframes_v2_price": 1.5
   }
 }
