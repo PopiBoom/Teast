@@ -29,7 +29,7 @@
     "KNIGHT": "recognisable horse head, no torso, one giant leg with two knees bent at right angles; clicks its joints; folds like a spring and fires itself in an L; looks the opposite way before it jumps.",
     "PAWN": "small round head on two legs, no arms, one huge blinking eye, a zip of tiny bone teeth down its back; hatches into a grown piece on the last rank.",
     "BOARD": "a huge sleeping creature with 64 square patches of skin; squares flinch; a captured piece leaves a slowly healing scar; giant eyeballs roll under it; at mate all 64 squares open into teeth.",
-    "PLAYERS": "REN (white) and IRIS (black) at a stone table in an autumn park, kept as frame of the story",
+    "PLAYERS": "removed by the user: no people. Only hands that touch and move the pieces.",
     "colours": "no gold. White side: milk-white bone, pale pink translucent muscle. Black side: glossy black, cyan glints. Autumn park: red and orange.",
     "safety": "creepy biology, never blood or gore; creatures, not people",
     "planned_pictures": [
@@ -40,7 +40,9 @@
       "REN sheet",
       "IRIS sheet"
     ],
-    "price": "nano_banana_3, 6 pictures x 0.5 = 3 credits"
+    "price": "nano_banana_3, 6 pictures x 0.5 = 3 credits",
+    "HANDS": "two hands only, never a face or body: WHITE side a pale thin bony hand with long fingers; BLACK side a hand in a worn black leather glove",
+    "mood": "darker, matte, no gloss; the creatures must inspire fear"
   },
   "step2_jobs": {
     "sheet_white": "249235a2-d759-4c54-a6ef-81b830a7418f",
@@ -52,5 +54,6 @@
     "cost": 3
   },
   "step2_review": "species sheets strong, silhouettes read as chess pieces; board good; park good; REN and IRIS sheets cleaner and flatter than the reference look",
-  "step3_wishes": "blood splashes (stylized, on creatures); cuts where the background turns flat red and figures become black silhouettes; very high-budget look"
+  "step3_wishes": "blood splashes (stylized, on creatures); cuts where the background turns flat red and figures become black silhouettes; very high-budget look",
+  "step2_v2_plan": "redraw WHITE and BLACK species sheets from v1 (keep outlines, make matte, dirty, horrifying) + one HANDS sheet; 3 pictures, 1.5 credits"
 }
