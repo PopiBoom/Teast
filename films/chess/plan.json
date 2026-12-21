@@ -19,10 +19,11 @@
     "duration": "45 s, 16:9"
   },
   "step2_design": {
-    "REN": "white side, gold light. Young man about 20, sharp black hair over the eyes, pale, calm cold face, cream turtleneck, long camel coat, black trousers, a thin red string on his wrist.",
+    "REN": "white side, cold white light. Young man about 20, sharp black hair over the eyes, pale, calm cold face, cream turtleneck, long charcoal coat, black trousers, a thin red string on his wrist.",
     "IRIS": "black side, cyan lightning. Woman about 30, short silver-white hair, grey eyes, navy three-piece suit, long navy coat, black leather gloves.",
-    "ARMIES": "giant living statues: white marble pieces with glowing gold veins (knight on a horse, queen with a spear, rooks as towers) vs black obsidian pieces with glowing cyan cracks. Statues, not people.",
-    "PLACE": "autumn park at sunset: old stone chess table under a red maple, falling leaves, red gates in the distance, golden haze, no people.",
-    "model": "nano_banana_3, 4 pictures, 2 credits (quote)"
+    "ARMIES": "giant chess pieces with the exact classic Staunton silhouettes: pawn, knight (horse head), bishop (mitre with a slit), rook (tower with battlements), queen (crown), king (cross). No arms, no legs, no faces. They slide, jump and crash like pieces. White side: white marble lit by cold white light. Black side: polished black obsidian with glowing cyan cracks and cyan lightning.",
+    "PLACE": "autumn park at sunset: old stone chess table under a red maple, falling red and orange leaves, red gates in the distance, warm orange-red haze, no people.",
+    "model": "nano_banana_3, 4 pictures, 2 credits (quote)",
+    "rules_from_user": "pieces keep real chess-piece outlines; no gold anywhere"
   }
 }
