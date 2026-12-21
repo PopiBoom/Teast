@@ -155,7 +155,9 @@
     "draft_1": {
       "job_id": "e04715ea-4725-4c58-aeb3-852801d1e3c8",
       "params": "kling_4_5_preview 480p draft 45s 16:9 director (user: free style), refs 1-10",
-      "cost": 45
+      "cost": 45,
+      "review": "good: all story beats present in order, designs hold, red palette, blood passed the filter, ending in park. issues: many calm centred shots (bishop, rook, pawn) - not dynamic enough; 9 s impact became a dark vortex, only one clear red/black frame (35 s); shock waves small; gloved hand moves a knight not the queen; at the mate the king is not seen in the jaws; drawing cleaner and less grainy than refs.",
+      "quote_1080p": 112.5
     }
   }
 }
