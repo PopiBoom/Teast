@@ -48,5 +48,12 @@
     "prompt_file": "prompt.txt",
     "preflight": "PASS, 14 timed lines (warn: music on purpose)",
     "draft_params": "kling_4_5_preview, 480p, draft, 45 s, 16:9, director"
+  },
+  "step4": {
+    "draft_1": {
+      "job_id": "146a444d-9907-4ce8-bca9-2a203a2df5de",
+      "params": "kling_4_5_preview 480p draft 45s 16:9 director, refs 1-10",
+      "cost": 45
+    }
   }
 }
