@@ -364,8 +364,9 @@
         "job_id": "27583538-1bb1-4586-a3e3-9b6a5191f71e",
         "prompt": "prompt_part2.txt",
         "refs": "refs_plan.part2_v6",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "good: shell flight with smoke trail over the field, no gun, dives into the ground; old red freeze ~5 s; KAI eyes; dugout all three; REN puts on goggles; FPV chase with drone big and speed lines; head-on, gun fires ring flash; wheel and netting whip past, rear with crew loading; red strike freeze; big explosion from above; REN lifts goggles. wrong: Mavic view 16-19 s shows only a crater with a dark smear, NO bodies and little blood; evac at 0-3 s tiny; KAI wears dark glasses in dugout; drawing cleaner and flatter than refs; end not black (brightness ~66 at 44-45 s); one dark tunnel frame before red strike. not checked: sound, voices, motion."
       },
       "part2_v6b": {
         "job_id": "18868274-9f22-4c1b-9288-9060e88892b9",
