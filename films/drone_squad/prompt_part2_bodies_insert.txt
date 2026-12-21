@@ -1,0 +1,3 @@
+Start frame: the top-down drone camera view of the crater after the shell blast, exactly as given. Dark gritty hand-drawn seinen anime, same ink line and colours as the start frame; stay 2D hand-drawn.
+0.0 to 4.0 s. The camera hangs high above, almost still, with a very slow push in. Grey smoke drifts slowly across the crater and thins out. The three fallen soldiers lie completely still in their dark red pools of blood, exactly where they are in the start frame; they never move. Only the smoke and a few embers move.
+Sound: distant ringing in the ears, faint wind, nothing else. No text, no interface, no numbers.
