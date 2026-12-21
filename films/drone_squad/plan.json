@@ -525,7 +525,8 @@
         "cost": 5,
         "status": "completed",
         "ask": "explosions across the fields, slow forward drift, all tiny",
-        "review": "slow drift ok, all tiny and indistinct, haze; explosions too weak: only 3-4 tiny orange flashes, no visible dust columns. Typewriter caption without band reads well (out/intro_v1.mp4)."
+        "review": "slow drift ok, all tiny and indistinct, haze; explosions too weak: only 3-4 tiny orange flashes, no visible dust columns. Typewriter caption without band reads well (out/intro_v1.mp4).",
+        "edit": "no fades; synthesized typewriter clicks mixed over Kling audio; tools/typewriter_text.py + tools/typewriter_clicks.py"
       }
     }
   }
