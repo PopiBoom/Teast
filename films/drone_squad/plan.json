@@ -366,6 +366,13 @@
         "refs": "refs_plan.part2_v6",
         "status": "submitted",
         "cost": 45
+      },
+      "part2_v6b": {
+        "job_id": "18868274-9f22-4c1b-9288-9060e88892b9",
+        "prompt": "prompt_part2.txt (same as v6)",
+        "refs": "refs_plan.part2_v6",
+        "status": "submitted",
+        "cost": 45
       }
     }
   }
