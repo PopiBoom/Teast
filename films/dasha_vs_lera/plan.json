@@ -11,35 +11,6 @@
     "photo_dasha": "eeaeea2c-df74-4ab9-8aa6-6f0276eae70e",
     "photo_lera": "dd5d66a3-1e04-447c-9c8b-38802f4fa532"
   },
-  "step2_jobs": {
-    "sheet_dasha": "d088f9a0-1439-4463-aed6-73f40b10a78b",
-    "sheet_lera": "6c9daff9-1ac1-4b52-828d-5e5a61e50ed8",
-    "place_rooftop": "84a497d0-d2f5-420c-a336-bac42d82d58d",
-    "sheet_dasha_v2_fixed_label": "e24cc83a-e9ff-4554-9592-f34ae8cf8778",
-    "place_rooftop_crystal": "3e0629b4-6067-473d-8749-10996ed43b74"
-  },
-  "keyframes": {
-    "kf1_first_contact": "71d8189e-2fd4-43a4-9ca6-f1c7d1891f38",
-    "kf2_water_tower": "e5a4aee3-28e8-44b4-a3a9-addbfc7bcfa1",
-    "kf3_chains": "a0fa8db3-7010-4232-bcc6-f303c1c60bb8",
-    "kf4_block": "8d7184f2-bfda-4802-a75a-2144e638ea73",
-    "kf5_silence": "97ea2123-e35a-44dc-9922-e87f27d3de98",
-    "kf6_god_mode_eyes": "f5c1ac85-f6b5-453f-97eb-432eb60b231b",
-    "kf7_impact": "cf9e01b8-cdf9-4384-a574-40652842a919",
-    "kf4_block_v1_swords_rejected": "1cbe687b-e12b-4525-96df-b8b8ce3e366c"
-  },
-  "image_references_order": [
-    "sheet_dasha_v2_fixed_label",
-    "sheet_lera",
-    "place_rooftop_crystal",
-    "kf1_first_contact",
-    "kf2_water_tower",
-    "kf3_chains",
-    "kf4_block",
-    "kf5_silence",
-    "kf6_god_mode_eyes",
-    "kf7_impact"
-  ],
   "failed_jobs_retried": [
     "abaadd3d-8c66-48d1-a2d2-0df62e6058b5",
     "6ce88641-85c1-4ce4-a683-6b58ca88320d",
@@ -49,7 +20,6 @@
   "step3": {
     "prompt_file": "prompt.txt",
     "preflight": "PASS (warn: music on purpose)",
-    "draft_quote": "quote:ZCpYg4NZ68CfaomHKPhhjw",
     "draft_params": {
       "model": "kling_4_5_preview",
       "resolution": "480p",
@@ -59,5 +29,36 @@
       "prompt_mode": "director"
     },
     "draft_price_credits": 45
+  },
+  "v1_glossy_rejected": {
+    "sheets_place": {
+      "sheet_dasha": "d088f9a0-1439-4463-aed6-73f40b10a78b",
+      "sheet_lera": "6c9daff9-1ac1-4b52-828d-5e5a61e50ed8",
+      "place_rooftop": "84a497d0-d2f5-420c-a336-bac42d82d58d",
+      "sheet_dasha_v2_fixed_label": "e24cc83a-e9ff-4554-9592-f34ae8cf8778",
+      "place_rooftop_crystal": "3e0629b4-6067-473d-8749-10996ed43b74"
+    },
+    "keyframes": {
+      "kf1_first_contact": "71d8189e-2fd4-43a4-9ca6-f1c7d1891f38",
+      "kf2_water_tower": "e5a4aee3-28e8-44b4-a3a9-addbfc7bcfa1",
+      "kf3_chains": "a0fa8db3-7010-4232-bcc6-f303c1c60bb8",
+      "kf4_block": "8d7184f2-bfda-4802-a75a-2144e638ea73",
+      "kf5_silence": "97ea2123-e35a-44dc-9922-e87f27d3de98",
+      "kf6_god_mode_eyes": "f5c1ac85-f6b5-453f-97eb-432eb60b231b",
+      "kf7_impact": "cf9e01b8-cdf9-4384-a574-40652842a919",
+      "kf4_block_v1_swords_rejected": "1cbe687b-e12b-4525-96df-b8b8ce3e366c"
+    }
+  },
+  "refs_v3_serious": {
+    "1_sheet_dasha": "3233dfa6-81a6-4933-8ac2-3a4657f2b05e",
+    "2_sheet_lera": "82ff6d76-79dc-45a3-9795-440dad4fcad6",
+    "3_place_rooftop_crystal": "9b46dd01-cc64-4b17-8158-3803f5066e8b",
+    "4_first_contact": "e29390e6-f88f-43e8-bf37-fc335474fecf",
+    "5_water_tower": "b78c09bc-f976-4fea-a41c-3971b5fbb26d",
+    "6_chains": "6c73b2dc-6614-41fc-8d17-fee1a25d240a",
+    "7_block_light_blades": "10dd222c-84b8-4a74-b665-57753c929aad",
+    "8_silence": "a863a207-1952-4fb5-9b49-6cffaa8c8ae7",
+    "9_god_mode_eyes": "2a6a1296-0cff-424f-9949-c34d7bb7e57d",
+    "10_impact": "0a1df0fb-b52e-4f98-a45f-404938d34340"
   }
 }
