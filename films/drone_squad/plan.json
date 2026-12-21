@@ -199,7 +199,8 @@
       "p1_wound_note": "bullet hit, not a shell: twists, drops to one knee, rifle falls; shell is only in part 2",
       "p1_village_tank": "aeb2281a-589c-42a7-903e-29041cd7f6d3",
       "p1_firefight_modern": "790448b5-3368-46cb-9b9a-4448d1dc8b9f",
-      "p2_fpv_strike": "62674783-b765-417a-846a-1918989239a1"
+      "p2_fpv_strike": "62674783-b765-417a-846a-1918989239a1",
+      "p2_fpv_chase": "20d26503-9e74-43ee-839a-89cfe4105613"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
