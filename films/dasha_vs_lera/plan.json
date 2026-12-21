@@ -60,5 +60,10 @@
     "8_silence": "a863a207-1952-4fb5-9b49-6cffaa8c8ae7",
     "9_god_mode_eyes": "2a6a1296-0cff-424f-9949-c34d7bb7e57d",
     "10_impact": "0a1df0fb-b52e-4f98-a45f-404938d34340"
+  },
+  "step4": {
+    "draft_1_job": "2256a7cf-74dd-47eb-8b17-159f7a4b4864",
+    "params": "480p, draft, 45 s, 16:9, director, refs_v3_serious 1-10",
+    "price_credits": 45
   }
 }
