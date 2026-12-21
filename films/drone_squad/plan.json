@@ -243,6 +243,14 @@
       "p2_mavic_view_brutal": {
         "id": "cfcf5886-b221-4658-94bb-e2948903a1ae",
         "note": "still anchored on clean view: adds blood smears, stretcher, bandage; poses unchanged"
+      },
+      "p2_shell_vertical": {
+        "id": "1ed84ce0-f6a9-48f8-98bd-8230ff25d650",
+        "note": "shell drops vertically, top-down, evac of 3 (two carry one) below"
+      },
+      "p2_dugout_fpv_headset": {
+        "id": "ca5bb837-c199-4fe0-b98e-c87a5546337a",
+        "note": "REN pulls on boxy FPV headset, KAI without glasses, GORO in doorway"
       }
     },
     "keyframes_price": 1.5,
@@ -279,6 +287,18 @@
         "7158be4c-e498-4682-889a-1ce79813c3af",
         "3582d93a-8f5d-48df-81ee-a0205301124f",
         "28cc6cdb-e5e8-44b7-ba9e-47d38f16065e",
+        "cd4ff671-0093-41f7-9318-b714438a2b59",
+        "cfcf5886-b221-4658-94bb-e2948903a1ae",
+        "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
+        "62674783-b765-417a-846a-1918989239a1",
+        "964ef444-6aa8-4ad8-9019-658cc7817cdd",
+        "18a78c18-fbbf-4121-8314-261dae052d49"
+      ],
+      "part2_v7": [
+        "a4e1ef48-971e-4701-b5c4-1f6f3ca868e9",
+        "7158be4c-e498-4682-889a-1ce79813c3af",
+        "ca5bb837-c199-4fe0-b98e-c87a5546337a",
+        "1ed84ce0-f6a9-48f8-98bd-8230ff25d650",
         "cd4ff671-0093-41f7-9318-b714438a2b59",
         "cfcf5886-b221-4658-94bb-e2948903a1ae",
         "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
