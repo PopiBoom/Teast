@@ -88,5 +88,16 @@
     "director": "darker, strong eye close-up, good grey ZERO SECOND, white impact frame at ~32s; but many empty dark frames, figures tiny, odd blue triangle glyph ~15s, finale too dark/empty",
     "precision": "follows manga order closely: dash+palm, afterimages, rift, black holes, eye, grey freeze, NOX gold eyes, eclipse disc, fist vs palm, ring explosion, cube debris, black hole pull, NOX alone. Issues: NOX stays in colour during freeze, black hole drawn as flat tilted ring, eclipse disc smallish",
     "not_checked": "sound/music, motion"
+  },
+  "step4_draft3": {
+    "job": "b067082c-851a-4659-89b2-50b2afedc7df",
+    "mode": "director",
+    "price": 45,
+    "user_choice": "director draft preferred",
+    "fixes": [
+      "figures always clearly visible, >=1/5 frame height, rim-lit",
+      "no glyphs/triangles in the air",
+      "brighter finale with NOX clearly visible"
+    ]
   }
 }
