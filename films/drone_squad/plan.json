@@ -169,7 +169,7 @@
     "part2_title": "Возвращение",
     "part1": "0-8 dugout (Goro 始めるぞ, Ren 今度は…); 8-14 takeoff (Kai マビック、行け); 14-25 horrors flyover (burnt village, child bike in ash, wrecked convoy, helmet in crater, bodies under tarp) Kai 地獄だな; 25-35 combat with wounded, green slams, Ren おい、聞こえるか; 35-41 drone spots lone wounded in crater, Kai 生きてる……！; 41-45 Goro 座標を送れ。今すぐだ。 drone dives into smoke. Cliffhanger.",
     "part2": "0-8 evacuation from above, Ren 右だ、右へ行け！; 8-11 shell whistle, shell in sky; 11-14 impact freeze, flat red, black silhouettes, blood splashes frozen; 14-19 smoke clears, wounded reaches trench, one rescuer lies still, helmet beside him, Kai ……嘘だろ。; 19-24 drone turns home, Kai ……帰ってこい。; 24-31 drone blast in negative + glitch, static, Kai くそっ……！; 31-36 black, silence, Ren ……もう戻らないか。; 36-40 battered drone returns, Kai takes it, no smile, ……おかえり。; 40-45 radio ……一名、戦死。 Goro takes off helmet, Ren lowers mug, fade, title.",
-    "ending": "all three evac soldiers killed by the shell; bodies never move; radio: 全員、戦死; drone destroyed; pure black",
+    "ending": "all three evac soldiers killed; Ren's FPV hits the enemy howitzer, red shrapnel freeze on crew, ammo explodes; Mavic NOT destroyed (part 3 later)",
     "keyframes": {
       "p1_crater_topdown": "311ad1b2-ae9c-4a80-bab8-c13fc1c14f64",
       "p2_evac_topdown": "4d561d3b-babf-4ab0-a832-122d29f5bcec",
@@ -203,9 +203,10 @@
       "p2_fpv_chase": "20d26503-9e74-43ee-839a-89cfe4105613",
       "p2_dugout_three_goggles": "3582d93a-8f5d-48df-81ee-a0205301124f",
       "p2_howitzer_firing": "820cb247-2c52-484e-a282-f302932d3c07",
-      "p2_howitzer_crew": "956e37c5-7ed5-4181-a10f-0fa5a22910f7",
+      "p2_howitzer_crew": "964ef444-6aa8-4ad8-9019-658cc7817cdd",
       "p2_shrapnel_red": "f30abeda-aeac-4f0f-9489-539417698ed4",
-      "p2_howitzer_firing_note": "820cb247 has no crew; replaced by 956e37c5"
+      "p2_howitzer_firing_note": "820cb247 has no crew; replaced by 956e37c5",
+      "p2_howitzer_crew_wrong_front": "956e37c5-7ed5-4181-a10f-0fa5a22910f7"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -227,13 +228,13 @@
         "KAI",
         "REN",
         "GORO",
-        "drone_yellow",
-        "dugout_key",
+        "p2_dugout_three_goggles",
         "p2_evac_three_soldiers",
         "p2_shell_flight",
         "p2_red_freeze_v2",
-        "p2_drone_blast",
-        "p2_fpv_chase"
+        "p2_fpv_chase",
+        "p2_howitzer_crew",
+        "p2_shrapnel_red"
       ],
       "part2_note": "storyboard_p2 dropped: its last panels show the old ending (drone returns)"
     },
