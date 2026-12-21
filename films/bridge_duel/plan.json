@@ -56,5 +56,26 @@
       "70dd0e55-0117-4c5c-8c4a-8b4e8e885c95",
       "99daf118-caac-4b36-ace5-21da0daa7abc"
     ]
+  },
+  "uploads": {
+    "manga_p1": "5c051ec6-0f0d-4d1d-81a6-50a40dcb9530",
+    "manga_p2": "7a2f5e8e-e0a9-4bfb-bcfa-13110e2c9b78"
+  },
+  "step3_v2": {
+    "note": "prompt follows user's 2 manga storyboard pages; forehead mark and paw print ignored",
+    "refs": [
+      "b33182d3-c603-42dc-bc7a-5d095b1ca755",
+      "d9e83dfd-859e-4bf9-86cf-01c3e46395ba",
+      "4fb7f3ba-7784-4bc7-9cba-e9bf19a95d9e",
+      "5c051ec6-0f0d-4d1d-81a6-50a40dcb9530",
+      "7a2f5e8e-e0a9-4bfb-bcfa-13110e2c9b78",
+      "1bf945da-3f6c-4fbd-805d-38f6ff5815b8",
+      "d82b6970-9f0e-4f9c-a735-809d7bc368f1",
+      "70dd0e55-0117-4c5c-8c4a-8b4e8e885c95",
+      "99daf118-caac-4b36-ace5-21da0daa7abc",
+      "09af8820-b5b2-487d-a48d-e165aef35cbb"
+    ],
+    "preflight": "PASS",
+    "draft_price": 45
   }
 }

@@ -1,8 +1,8 @@
 REFERENCES
 <<<image_1>>> is the reference sheet of THORNE. <<<image_2>>> is the reference sheet of NOX.
 <<<image_3>>> is the place: a long stone gothic aqueduct bridge with tall pointed arches over a dark gothic city at night, a cathedral with twin spires on the LEFT, small warm lit windows, a thin crescent moon top RIGHT.
-<<<image_4>>> is the key frame of the first clash on the bridge, very wide. <<<image_5>>> is the key frame of the blue-violet explosion that breaks the bridge, very wide.
-<<<image_6>>> is the key frame of ZERO SECOND. <<<image_7>>> is the key frame of LAST ECLIPSE. <<<image_8>>> is the impact frame. <<<image_9>>> is the key frame of the finale: THORNE pulled into the black hole.
+<<<image_4>>> is manga page 1 and <<<image_5>>> is manga page 2: together they are the storyboard. Follow their panels in reading order for framing, angle, perspective and action. The film is in full colour and never shows manga panels, borders or screentone. On these pages NOX has a round mark on his forehead and a paw print on his shirt: ignore both, NOX has neither.
+<<<image_6>>> is the key frame of ZERO SECOND. <<<image_7>>> is the key frame of LAST ECLIPSE. <<<image_8>>> is the impact frame. <<<image_9>>> is the key frame of the finale: THORNE pulled into the black hole. <<<image_10>>> is the key frame of the blue-violet explosion that breaks the bridge, very wide.
 The sheets are design reference only. They are never shown in the film. THORNE, NOX and the place look exactly like their pictures.
 
 LOOK
@@ -29,17 +29,17 @@ Each strike: a clear wind-up, then the hit with hit stop, then a new situation. 
 Hold, burst, hold: the quietest moment is 31 to 33 s, right before the explosion.
 
 SHOTS (times are absolute, counted from the first frame)
-0.0 to 6.0 s. Very wide, slow crane down from the crescent moon to the bridge: silent night city, THORNE tiny on the LEFT end, NOX tiny on the RIGHT end. Blue sparks crackle around THORNE, stone blocks start to float around NOX.
-6.0 to 10.0 s. THORNE vanishes in a blue smear and reappears in front of NOX; fist meets an open palm in the middle of the bridge, as in <<<image_4>>>. Hit stop, impact frame at 8 s, as in <<<image_8>>>, a ring of distorted air.
-10.0 to 14.0 s. Wide tracking shot along the railing: NOX pushes out a violet wave of gravity, THORNE is hurled back along the bridge, sliding, the deck tearing into cube-shaped blocks; THORNE flips and lands, leaving a line of blue afterimages.
-14.0 to 18.0 s. Speed ramping: THORNE strikes from four sides at once, blue afterimages everywhere; NOX bends space into a lens, the arches warp, a rift cracks open and swallows a blow. Slow, then full speed.
+0.0 to 6.0 s. As in page 1 panel 1 of <<<image_4>>>: very wide, slow crane down from the crescent moon to the bridge: silent night city, THORNE tiny on the LEFT end, NOX tiny on the RIGHT end. Blue sparks crackle around THORNE, stone blocks start to float around NOX.
+6.0 to 10.0 s. As in page 1 panel 2: THORNE dashes along the railing in a blue smear with a trail of afterimages and drives his fist at NOX; NOX meets it with an open palm. Hit stop, impact frame at 8 s, as in <<<image_8>>>, a ring of distorted air.
+10.0 to 14.0 s. As in page 1 panel 3, wide tracking shot along the railing: NOX pushes out a violet wave of gravity, THORNE is hurled back along the bridge, sliding, the deck tearing into cube-shaped blocks; THORNE flips and lands, leaving a line of blue afterimages.
+14.0 to 18.0 s. As in page 1 panel 4, speed ramping: THORNE strikes from four sides at once, blue afterimages everywhere; NOX bends space into a lens, the arches warp, a rift cracks open and swallows a blow. Slow, then full speed.
 18.0 to 22.0 s. Wide from below the arches: NOX throws three small black holes; they rip whole stone blocks out of the bridge and the arches crack; THORNE dashes between them in blue zigzags.
-22.0 to 27.0 s. ZERO SECOND, as in <<<image_6>>>: the world drains to grey and freezes, silence; THORNE alone in colour, icy-blue cracks spreading over his skin, eyes glowing; he crosses the frozen bridge and lands dozens of strikes on the frozen NOX in a blink, each one a blue flash.
-27.0 to 31.0 s. Colour slams back. LAST ECLIPSE, as in <<<image_7>>>: very wide, NOX floats above the bridge, a giant black moon disc with a violet corona rises behind him, his eyes turn gold, the bridge, spires and the crescent moon bend toward the disc.
-31.0 to 33.0 s. Silence. Very wide and still: THORNE's blue light and NOX's violet light rush at each other and compress into one tiny point in the middle of the bridge.
-33.0 to 38.0 s. The explosion, as in <<<image_5>>>: a blue-violet spatial explosion with a huge ring shock wave across the night; the middle of the bridge bursts into cube-shaped blocks that scatter and fall; impact frame at 33 s, as in <<<image_8>>>; chromatic aberration; both are thrown into the air.
-38.0 to 42.0 s. Above the broken gap, NOX raises one hand and a black hole opens with a bright violet ring; THORNE, small on the LEFT, is pulled toward it, stretching, blue sparks torn off him in streaks.
-42.0 to 45.0 s. As in <<<image_9>>>: very wide, THORNE is swallowed by the black hole and it closes into a point of light; NOX floats alone on the RIGHT above the broken bridge under the crescent moon. Stillness.
+22.0 to 27.0 s. ZERO SECOND, as in page 1 panels 5 and 6 and <<<image_6>>>: a split-second extreme close-up of THORNE's eye glowing icy blue with cracks, then the world drains to grey and freezes, silence; THORNE alone in colour, icy-blue cracks spreading over his skin, eyes glowing; he crosses the frozen bridge and lands dozens of strikes on the frozen NOX in a blink, each one a blue flash.
+27.0 to 31.0 s. Colour slams back. LAST ECLIPSE, as in page 2 panels 1 and 2 of <<<image_5>>> and <<<image_7>>>: a flash of NOX's face as his eyes turn gold, then very wide, NOX floats above the bridge, a giant black moon disc with a violet corona rises behind him, his eyes turn gold, the bridge, spires and the crescent moon bend toward the disc.
+31.0 to 33.0 s. As in page 2 panels 3 and 4: fist meets palm in close-up, then silence, very wide and still: THORNE's blue light and NOX's violet light rush at each other and compress into one tiny point in the middle of the bridge.
+33.0 to 38.0 s. The explosion, as in page 2 panel 5 and <<<image_10>>>: a blue-violet spatial explosion with a huge ring shock wave across the night; the middle of the bridge bursts into cube-shaped blocks that scatter and fall; impact frame at 33 s, as in <<<image_8>>>; chromatic aberration; both are thrown into the air.
+38.0 to 42.0 s. As in page 2 panel 6: above the broken gap, NOX raises one hand and a black hole opens with a bright violet ring; THORNE, small on the LEFT, is pulled toward it, stretching, blue sparks torn off him in streaks.
+42.0 to 45.0 s. As in page 2 panel 7 and <<<image_9>>>: very wide, THORNE is swallowed by the black hole and it closes into a point of light; NOX floats alone on the RIGHT above the broken bridge under the crescent moon. Stillness.
 
 LIGHT
 Night. The powers are the only strong light: blue on the LEFT, violet on the RIGHT, both colours meeting in the middle. From 22 to 27 s everything is grey except THORNE. From 27 to 31 s violet light floods the sky behind NOX.
