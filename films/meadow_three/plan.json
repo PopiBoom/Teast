@@ -26,5 +26,27 @@
     "6f66dd9a-bae8-42f3-80b7-8c637d5437ad",
     "8cabdb18-73f8-4198-8182-d315b8f4dddc",
     "6948c939-4ed5-4e5e-bcf0-218be81e5009"
-  ]
+  ],
+  "refs": {
+    "1_sheet_bramble": "69d33ca0-08ac-4a8c-b42f-bb7066e1950a",
+    "2_sheet_kestrel": "2ea573d4-a5f3-4df0-8bfa-17860e6d0c8f",
+    "3_sheet_verse": "71e986e5-676e-484a-8a1a-c5213c4441fa",
+    "4_place_meadow": "d463c89b-8b05-4f1a-bc51-6dbde349d742",
+    "5_manga_p1": "7726b46a-cc55-4eb3-bfe7-50656176a704",
+    "6_manga_p2": "6ecd1bd6-b9b4-4575-bce1-2f532323ddcf",
+    "7_manga_p3": "4ef789e9-36fe-47ba-baa0-d4f06483c60a",
+    "8_needles_afterimages_low": "6375a912-f19e-45db-a25a-008ae9f9c86a",
+    "9_three_trails_top_down": "0f3ebe9b-90f9-4be9-b3fa-5a91cff87af9",
+    "10_impact": "6f3d9e87-8647-4923-9472-9fe08468411a"
+  },
+  "replaced_for_perspective": {
+    "needles_v1": "627025c6-5bc4-404b-b656-fb9ea41bbbdd",
+    "top_down_v1": "ac2c0620-d3c9-4959-a2c4-ac900b91b1ea"
+  },
+  "ending": "draw: all three lie in the grass and laugh",
+  "step3": {
+    "prompt_file": "prompt.txt",
+    "preflight": "PASS, 14 timed lines (warn: music on purpose)",
+    "draft_params": "kling_4_5_preview, 480p, draft, 45 s, 16:9, director"
+  }
 }

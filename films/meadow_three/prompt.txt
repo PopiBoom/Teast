@@ -1,0 +1,56 @@
+REFERENCES
+<<<image_1>>> is the reference sheet of BRAMBLE. <<<image_2>>> is the reference sheet of KESTREL. <<<image_3>>> is the reference sheet of VERSE.
+<<<image_4>>> is the place: a vast windy green meadow on rolling hills, big grey boulders on the LEFT, one old twisted tree on the RIGHT, heavy clouds with golden sun beams from the side.
+<<<image_5>>> is manga page 1 (the standoff and the opening). <<<image_6>>> is manga page 2 (the three-way fight). <<<image_7>>> is manga page 3 (the silence, the clash, the ending).
+<<<image_8>>> is the key frame of the needles through the afterimages. <<<image_9>>> is the key frame of the three trails seen from straight above. <<<image_10>>> is the impact frame of the final clash.
+The sheets are design reference only. They are never shown in the film. People and the place look exactly like their pictures.
+The manga pages are the storyboard: follow their panels for framing, angle and perspective, but the film is in full colour and never shows manga panels, borders or screentone.
+
+LOOK
+Hand-drawn 2D seinen anime film, first frame to last, drawn exactly like the reference sheets: confident ink line with hatching, tall lean figures, sharp faces with strong cheekbones, muted deep colours, paper grain. Each power has one glowing colour: BRAMBLE neon pink crystal needles, KESTREL teal speed trails and afterimages, VERSE glowing lilac ink lines drawn by his quill. The ink lines are abstract curves, never letters. The brightest thing in the frame is always the strike. Effects are flat cel shapes: flat white light, flying grass and petals, flat grey dust, speed lines, one-frame smears. Eyes of ordinary size. Never a 3D or CG look, never a photo.
+
+PERSPECTIVE
+Correct, convincing perspective in every shot, with a clear horizon and ground plane. Every shot has a strong, different angle: worm's-eye from inside the grass, top-down from high above, extreme foreshortening with a hand, a needle or a fist coming at the lens, low angles that make the fighters tower against the sky. Neighbour shots never share the same angle or size.
+
+STORY RULES
+1. A fantasy duel of three rivals, family-friendly. No blood, no wounds. Nobody is humiliated. 2. Every one fights the other two. 3. It ends in a draw: all three lie in the grass and laugh. 4. Nobody speaks. No words at all.
+
+STATE NOW
+BRAMBLE: spiky magenta hair, round thin glasses on his face in every shot, freckles, burgundy jacket, black turtleneck, olive scarf, dark cargo pants, dark boots.
+KESTREL: swept spiky teal hair, navy hooded jacket with teal lining, black t-shirt, navy cargo pants, grey sneakers.
+VERSE: curly lavender hair, long plum overcoat, lilac turtleneck, black boots, a long black quill in his right hand.
+
+STAGING
+BRAMBLE is always on the LEFT of frame. VERSE is always on the RIGHT. KESTREL is in the middle or moving between them as a teal streak. The camera never flips this order.
+Each strike: a clear wind-up, then the hit, then a new situation. What is hit is thrown and slides. What breaks stays broken: the boulder splits, the tree cracks, the grass is torn.
+The camera flies close and low like a drone and never stands still: it pushes in with the attack, whips after the arm, drops with the fall, spins around the clash.
+Hold, burst, hold: the only quiet moment is right before the peak.
+
+SHOTS (times are absolute, counted from the first frame)
+0.0 to 3.0 s. Worm's-eye view from inside the grass: blades bend in the wind, sun beams break through the clouds, three tall figures stand in a triangle on the hill.
+3.0 to 5.0 s. Three quick close-ups: a glint on BRAMBLE's glasses; KESTREL crouches in a sprinter's start; VERSE draws his quill like a sword.
+5.0 to 8.0 s. KESTREL becomes a teal streak cutting the grass and strikes at BRAMBLE; BRAMBLE raises a wall of pink crystal needles from the ground. Small impact frame at 7 s.
+8.0 to 11.0 s. Low angle, as in <<<image_8>>>: BRAMBLE throws a fan of pink needles; KESTREL dodges leaving three teal afterimages; the needles pierce the afterimages and fly on toward VERSE.
+11.0 to 14.0 s. VERSE sweeps his quill and a tall wall of glowing lilac ink lines rises; the needles stick into it. The camera circles the wall.
+14.0 to 18.0 s. VERSE throws crescent blades of lilac ink at both. KESTREL runs up the flying crescents like stairs. BRAMBLE slices a crescent in two with a long pink crystal blade.
+18.0 to 22.0 s. Top-down view, as in <<<image_9>>>: three coloured trails race across the meadow, pink, teal and lilac, crossing and looping as the three clash and split apart again.
+22.0 to 25.0 s. KESTREL drives BRAMBLE into a big boulder with a flurry of strikes and the boulder splits. A lilac ink chain from VERSE wraps KESTREL's ankle and hurls him into the old tree, bark exploding. Small impact frame at 24 s.
+25.0 to 28.0 s. BRAMBLE climbs out of the rubble and pushes up his cracked glasses. KESTREL wipes his lip and grins. VERSE straightens his coat.
+28.0 to 31.0 s. Silence. Very wide and still: the three stand far apart in a triangle, petals in the wind.
+31.0 to 34.0 s. Power-up. At 31 s the sky goes dark at once and the sun beams vanish; only their powers glow. Three extreme close-ups: BRAMBLE's eyes glow pink, KESTREL's eyes glow teal, VERSE's eyes glow lilac.
+34.0 to 36.0 s. The peak. All three rush to the centre: a storm of pink needles, a teal speed vortex and a giant lilac ink crescent meet at one point. At 35 s the impact frame, as in <<<image_10>>>: black and white with pink, teal and lilac, alternating for 8 frames, then full colour.
+36.0 to 40.0 s. A shock wave rolls across the meadow: the grass lies down in a perfect ring, the clouds tear open, seen from high above. At 38 s the sun comes back at once.
+40.0 to 45.0 s. Top-down, then close: the three lie on their backs in the flattened grass, heads close together, breathing hard. KESTREL laughs first, BRAMBLE snorts with a smirk, VERSE smiles with closed eyes.
+
+LIGHT
+Late afternoon, warm golden side light through heavy clouds, long shadows. From 31 to 38 s the sky is dark and only the powers glow, then the sun returns at once.
+
+SOUND
+Wind and rustling grass. Crystal chiming like glass bells for the needles. A sharp whoosh and a sonic crack for the speed. A dry scratch of a quill and a deep hum for the ink. Stone splitting, wood cracking. Total silence before the power-up. A huge boom on the clash, then wind and laughter. Music: one continuous epic orchestral score with heavy drums, silent from 28 to 34 s. No speech. No words.
+
+LOCKS
+Exactly three people in the whole take: BRAMBLE, KESTREL and VERSE. BRAMBLE always on the LEFT, VERSE always on the RIGHT, KESTREL in the middle.
+BRAMBLE: spiky magenta hair, round glasses, olive scarf. KESTREL: teal hair, navy hooded jacket, sneakers. VERSE: curly lavender hair, long plum coat, quill.
+No speech, no dialogue, no voices except breathing and laughter. No letters or words in the ink.
+No text on screen. No subtitles. No manga panels or borders. No extra characters. No change of costume or hair. No blood.
+Flashes only on the impacts, at 7 s, 24 s and 35 s. Real speed, no slow motion. 2D hand-drawn, not a 3D render, not a game cutscene.
