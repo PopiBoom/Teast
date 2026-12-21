@@ -453,6 +453,20 @@
         "status": "completed",
         "cost": 45,
         "review": "wounded clearer; but drone passes close by the wheel and crew, no wide arc; red strike muddy. not chosen."
+      },
+      "part2_v11": {
+        "job_id": "687dacc7-909d-4d35-9ded-700c532ceacb",
+        "prompt": "prompt_part2.txt",
+        "refs": "refs_plan.part2_v7",
+        "status": "submitted",
+        "cost": 45
+      },
+      "part2_v11b": {
+        "job_id": "aab31b9b-7ad4-48d2-9263-f2e88bd95131",
+        "prompt": "prompt_part2.txt (same as v11)",
+        "refs": "refs_plan.part2_v7",
+        "status": "submitted",
+        "cost": 45
       }
     }
   }
