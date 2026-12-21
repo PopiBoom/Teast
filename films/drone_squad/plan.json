@@ -403,6 +403,13 @@
         "status": "completed",
         "cost": 45,
         "review": "same issues as v6: shell flies in an arc; Mavic view shows only faint red smears, bodies barely readable; KAI stands with dark glasses; FPV mostly first-person; good: three people on stretcher evac, red freeze with 3 silhouettes, bodies thrown in the roar shot, head-on, rear with crew, red strike, explosion, REN lifts goggles. not checked: sound, voices, motion."
+      },
+      "part2_v7": {
+        "job_id": "e846f029-e161-40a4-be3a-b1d98c1db37b",
+        "prompt": "prompt_part2.txt",
+        "refs": "refs_plan.part2_v7",
+        "status": "submitted",
+        "cost": 45
       }
     }
   }
