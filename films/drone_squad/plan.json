@@ -6,67 +6,65 @@
   "cast_note": "Based on the user's own picture of three soldiers; made original: REN (masked pilot), KAITO (radio), GORO (bearded commander). No national flags or insignia; generic quadcopter, no brand.",
   "duration_s": 45,
   "aspect": "16:9",
-  "script": [
-    {
-      "cast": {
-        "KAI": "young quadcopter pilot, green face mask, black messy hair",
-        "REN": "camo knit cap, ironic and calm, radio",
-        "GORO": "bearded commander in helmet, terse, stern"
-      },
-      "lines": [
-        [
-          "0-5",
-          "GORO",
-          "始めるぞ。",
-          "Начинаем."
-        ],
-        [
-          "5-10",
-          "REN",
-          "今度はちゃんと帰ってこいよ。",
-          "Ты уж на этот раз вернись целым."
-        ],
-        [
-          "10-15",
-          "KAI",
-          "マビック、行け。",
-          "Мавик, вперёд."
-        ],
-        [
-          "15-23",
-          "KAI",
-          "……地獄だな。",
-          "Настоящий ад…"
-        ],
-        [
-          "23-31",
-          "REN",
-          "おい、聞こえるか？",
-          "Эй, ты меня слышишь?"
-        ],
-        [
-          "31-37",
-          "KAI",
-          "くそっ……！",
-          "Чёрт…!"
-        ],
-        [
-          "37-42",
-          "REN",
-          "しぶとい奴だな。",
-          "А ты живучий, зараза."
-        ],
-        [
-          "42-45",
-          "KAI",
-          "おかえり。",
-          "С возвращением."
-        ]
+  "script": {
+    "cast": {
+      "KAI": "young quadcopter pilot, green face mask, black messy hair",
+      "REN": "camo knit cap, ironic and calm, radio",
+      "GORO": "bearded commander in helmet, terse, stern"
+    },
+    "lines": [
+      [
+        "0-5",
+        "GORO",
+        "始めるぞ。",
+        "Начинаем."
       ],
-      "title_card": "マビック / МАВИК — add in editing, not by the video model",
-      "subtitles": "Russian .srt made by us, burned in after the final"
-    }
-  ],
+      [
+        "5-10",
+        "REN",
+        "今度はちゃんと帰ってこいよ。",
+        "Ты уж на этот раз вернись целым."
+      ],
+      [
+        "10-15",
+        "KAI",
+        "マビック、行け。",
+        "Мавик, вперёд."
+      ],
+      [
+        "15-23",
+        "KAI",
+        "……地獄だな。",
+        "Настоящий ад…"
+      ],
+      [
+        "23-31",
+        "REN",
+        "おい、聞こえるか？",
+        "Эй, ты меня слышишь?"
+      ],
+      [
+        "31-37",
+        "KAI",
+        "くそっ……！",
+        "Чёрт…!"
+      ],
+      [
+        "37-42",
+        "REN",
+        "しぶとい奴だな。",
+        "А ты живучий, зараза."
+      ],
+      [
+        "42-45",
+        "KAI",
+        "おかえり。",
+        "С возвращением."
+      ]
+    ],
+    "title_card": "マビック / МАВИК — add in editing, not by the video model",
+    "subtitles": "Russian .srt made by us, burned in after the final"
+  },
   "step2_plan": {
     "images": [
       "KAI sheet",
