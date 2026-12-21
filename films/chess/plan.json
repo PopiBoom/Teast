@@ -150,5 +150,12 @@
       "c0ab0b48-d142-4329-b316-bb9fcd1f2a95"
     ],
     "draft_quote": "kling_4_5_preview 480p draft 45 s 16:9 director = 45 credits"
+  },
+  "step4": {
+    "draft_1": {
+      "job_id": "e04715ea-4725-4c58-aeb3-852801d1e3c8",
+      "params": "kling_4_5_preview 480p draft 45s 16:9 director (user: free style), refs 1-10",
+      "cost": 45
+    }
   }
 }
