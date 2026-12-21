@@ -207,7 +207,19 @@
       "p2_shrapnel_red": "18a78c18-fbbf-4121-8314-261dae052d49",
       "p2_howitzer_firing_note": "820cb247 has no crew; replaced by 956e37c5",
       "p2_howitzer_crew_wrong_front": "956e37c5-7ed5-4181-a10f-0fa5a22910f7",
-      "p2_shrapnel_red_side_old": "f30abeda-aeac-4f0f-9489-539417698ed4"
+      "p2_shrapnel_red_side_old": "f30abeda-aeac-4f0f-9489-539417698ed4",
+      "p2_shell_tracking": {
+        "id": "77ce8363-bb74-4b92-af75-0b1ef3a3714f",
+        "note": "shell big in foreground, howitzer firing far away; shell nose points toward the gun (direction mismatch)"
+      },
+      "p2_mavic_view_blood": {
+        "id": "fe3df37e-8655-4416-811d-1402055c15a7",
+        "note": "top-down drone view, crater, three still bodies, dark blood stains"
+      },
+      "p2_fpv_fast": {
+        "id": "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
+        "note": "X-frame FPV chase, speed lines, mud spray, howitzer under net ahead"
+      }
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
