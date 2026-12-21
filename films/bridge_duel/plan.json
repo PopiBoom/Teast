@@ -1,0 +1,14 @@
+{
+  "title": "bridge duel (working title)",
+  "step1": {
+    "story": "Night duel of two original fighters on a gothic stone aqueduct bridge. Clash of powers, silence, a blue-violet spatial explosion breaks the bridge. NOX wins: he pulls THORNE into a black hole.",
+    "duration": "45 s, 16:9",
+    "user_refs": "2 character sheets and 2 bridge pictures from the user (not stored in repo); the user's sheets were named after existing cartoon characters, so the cast was renamed and made original (THORNE, NOX), Nox loses the forehead mark, paw print and leaf locks",
+    "style": "dark cinematic seinen anime: deep black shadows, muted palette, high contrast, gothic architecture, night without rain; mostly wide and long shots, small figures, huge scale; the powers are the main light",
+    "effects": "impact frames, hit stop, speed ramping, shockwave distortion, chromatic aberration, dynamic camera, sakuga, cube-shaped debris; silence and energy compressed to one point before a blue-violet spatial explosion with a ring shock wave",
+    "THORNE": "speed, electricity, kinetic energy: cold blue sparks, afterimages, smear frames, air distortion, instant moves; ultimate ZERO SECOND: the world nearly stops, colour drains, sound vanishes, glowing cracks on his body, eyes icy blue",
+    "NOX": "gravity, space, eclipse: dark violet aura, gravitational lensing, floating debris, concentric waves, spatial rifts, small black holes; ultimate LAST ECLIPSE: a huge black moon disc with a violet corona behind him, golden eyes, space collapsing"
+  },
+  "step2_uploads": {"sheet_blue":"a5f7e5cc-570b-49fe-88ad-abdf42af577b","sheet_violet":"0dadac44-24d7-4efa-b7ca-625d188153f7","bridge_a":"09af8820-b5b2-487d-a48d-e165aef35cbb","bridge_b":"9b14222c-b910-475c-9f4c-d4ff91670188"},
+  "step2_jobs": {"sheet_thorne":"b33182d3-c603-42dc-bc7a-5d095b1ca755","sheet_nox":"d9e83dfd-859e-4bf9-86cf-01c3e46395ba","place_bridge":"4fb7f3ba-7784-4bc7-9cba-e9bf19a95d9e","cost":1.5}
+}
