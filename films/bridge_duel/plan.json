@@ -98,12 +98,14 @@
       "figures always clearly visible, >=1/5 frame height, rim-lit",
       "no glyphs/triangles in the air",
       "brighter finale with NOX clearly visible"
-    ]
+    ],
+    "review": "figures more visible mid-film; good grey freeze with NOX grey; but no chain: eclipse/black hole appear from nothing, last 2 s dark and empty"
   },
   "step4_draft4": {
     "job": "49f84bfe-0707-451f-8510-08be3c685a6b",
     "mode": "director",
     "price": 45,
-    "change": "cause-and-effect chain: black holes collide and leave a hole; cracks from zero second hit NOX; eclipse disc shrinks into palm; blast leaves black core that becomes the final black hole"
+    "change": "cause-and-effect chain: black holes collide and leave a hole; cracks from zero second hit NOX; eclipse disc shrinks into palm; blast leaves black core that becomes the final black hole",
+    "review": "chain mostly works: cracks hang around frozen NOX then hit him when colour returns; eclipse rises after; explosion leaves black core in centre that grows into the final black hole and swallows THORNE. Issues: 5 black holes not 3 and no clear hole in deck; disc not shown shrinking into palm; a glowing blue mask-like sign above NOX at 14-16 s; first 2 s empty; NOX small in last frames. Not checked: sound, motion."
   }
 }
