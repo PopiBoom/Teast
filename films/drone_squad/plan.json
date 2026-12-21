@@ -155,5 +155,11 @@
       "bigger damaged drone on return",
       "Kai smiles in relief"
     ]
+  },
+  "step4_draft3": {
+    "job": "c9f84616-adb4-48d3-a1b9-085534986d41",
+    "mode": "precision",
+    "price": 45,
+    "changes": "draft 2 + wounded soldiers and blood as dark red stains/splashes (no gore)"
   }
 }
