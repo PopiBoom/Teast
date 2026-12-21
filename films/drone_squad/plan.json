@@ -249,14 +249,16 @@
         "prompt": "prompt_part1.txt",
         "mode": "precision",
         "res": "480p",
-        "price": 45
+        "price": 45,
+        "review": "good: dugout (Ren sits LEFT with mug, Kai middle, Goro by door, nobody extra), close-ups, takeoff, burnt village from above with tarps/truck/bike, green slam bullet hit (drops to knee, rifle falls), medic bloodied bandage, top-down crater, Kai eyes, Goro on radio, dive into smoke. wrong: 25-27 s weapons and helmets look WWII; 20-24 s drone looks low over craters; wounded in crater small, hand raise not visible in strip. not checked: sound, voices, motion."
       },
       "part2_v1": {
         "job": "c35612b4-da80-4977-970a-a2c3d3ad881b",
         "prompt": "prompt_part2.txt",
         "mode": "precision",
         "res": "480p",
-        "price": 45
+        "price": 45,
+        "review": "good: evac from above with red smear, Ren shouting seated, blood-red freeze with silhouettes, Kai eyes, Goro takes helmet off, Ren lowers mug, drone flies home, Kai sweating, dugout entrance from above. wrong: 8-11 s shell is a tiny dot in an empty sky; 14-17 s dead rescuer not readable; 40-43 s destruction is tiny and grey, no yellow shards, no glitch; 44-45 s stays grey, not black. not checked: sound, voices, motion."
       }
     }
   }
