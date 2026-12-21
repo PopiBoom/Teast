@@ -1,56 +1,59 @@
 REFERENCES
 <<<image_1>>> is the reference sheet of the WHITE SPECIES: WHITE KING, WHITE QUEEN, WHITE ROOK, WHITE BISHOP, WHITE KNIGHT, WHITE PAWN. <<<image_2>>> is the reference sheet of the BLACK SPECIES: BLACK KING, BLACK QUEEN, BLACK ROOK, BLACK BISHOP, BLACK KNIGHT, BLACK PAWN.
-<<<image_3>>> is the reference sheet of the two hands: the PALE HAND plays white, the GLOVED HAND plays black.
-<<<image_4>>> is the main place: the LIVING BOARD, a giant sleeping creature with 64 squares of skin. <<<image_5>>> is the opening place: the PARK, a stone chess table under a black tree in red fog.
-<<<image_6>>> is the key frame of the BLACK KNIGHT jump. <<<image_7>>> is the red impact frame. <<<image_8>>> is the key frame of the BLACK QUEEN catching the WHITE KNIGHT. <<<image_9>>> is the key frame of the WHITE QUEEN bursting out of the WHITE PAWN. <<<image_10>>> is the key frame of checkmate, every square opening into jaws.
-The sheets are design reference only. They are never shown in the film. The creatures, the hands and the places look exactly like their pictures. The creatures are monsters, statues of living bone and charred rubber, not people.
+<<<image_3>>> is the reference sheet of the hands: use only the GLOVED HAND, once, at 24 s.
+<<<image_4>>> is the only place: the LIVING BOARD, a giant sleeping creature with 64 squares of skin, in red fog.
+<<<image_5>>> is the key frame of the BLACK KNIGHT jump. <<<image_6>>> is the red impact frame. <<<image_7>>> is the key frame of the BLACK QUEEN catching the WHITE KNIGHT. <<<image_8>>> is the key frame of the WHITE QUEEN bursting out of the WHITE PAWN. <<<image_9>>> is the key frame of checkmate, every square opening into jaws.
+The sheets are design reference only. They are never shown in the film. The creatures and the board look exactly like their pictures. The creatures are monsters, statues of living bone and charred rubber, not people.
 
 LOOK
-Hand-drawn 2D horror anime film, high-budget sakuga key animation, drawn exactly like the reference pictures: rough ink line, heavy grainy screen-print texture, almost monochrome blood-red and black with pale bone, crushed black shadows, red haze and drifting embers. Completely matte, no gloss. About seventy percent of every frame is deep shadow. The brightest thing in the frame is always the strike. Motion is drawn with one-frame smears, speed lines and extreme foreshortening. Effects are drawn by hand: thick dark red splashes and droplets, torn skin, bone shards, dust columns, red mist. Every hit throws out a realistic, beautiful explosive shock wave: a ring of dust and debris tearing outward, the air bending, the fog blown away in a circle. Stay 2D, never a 3D or CG look.
+Hand-drawn 2D horror anime film, high-budget sakuga key animation. Every creature is drawn with crisp, sharp, straight ink lines of even weight: hard clean edges, straight contours, sharp corners, no wobbly or sketchy lines, flat fills with one hard shadow tone. Backgrounds are red fog and grainy red haze with drifting embers. Almost monochrome blood-red and black with pale bone. Completely matte, no gloss. About seventy percent of every frame is deep shadow. The brightest thing in the frame is always the strike. Motion is drawn with one-frame smears, speed lines and extreme foreshortening. Effects drawn by hand: thick dark red splashes and droplets, torn skin, bone shards, dust columns, red mist. Stay 2D, never a 3D or CG look.
+
+SHOCK WAVES
+Every hit throws out a huge, realistic, beautiful explosive shock wave: a wide ring of dust and debris tearing outward across the whole board, the air visibly bending, the fog blown away in a perfect circle, the board's skin rippling like water, chunks flying past the lens. The frame shakes on every hit.
 
 IMPACT FRAMES
-On the big hits, at 9 s, 22 s and 37 s: the whole background turns flat solid red at once and every creature and every fragment becomes a pure black silhouette with thin white crack lines, as in <<<image_7>>>, for 6 to 8 frames, then back to full colour in a new situation.
+Exactly three red impact frames, at 8 s, 21 s and 37 s, as in <<<image_6>>>: on the contact the whole frame turns flat solid red at once and every creature and every fragment becomes a pure black silhouette with thin white crack lines, for 6 to 8 frames, then full colour again in a new situation. No dark vortex, no black hole.
 
-PERSPECTIVE
-Correct perspective in every shot, the square grid of the board strictly regular, converging to one vanishing point. Every shot has a strong, different angle: worm's-eye from the skin of the board, top-down from high above, low dutch angles, limbs and claws coming at the lens. Neighbour shots never share the same angle or size. The camera flies close and low like a drone and never stands still: it pushes in with the attack, whips after the limb, drops with the fall, and every impact jolts the frame.
+CAMERA AND DYNAMICS
+The camera never stands still and never frames a creature standing in the centre. It flies close and low like a drone: it rushes in with every attack, whips after every limb, drops with every fall, circles every clash, and overshoots. Every shot has a strong, different angle: worm's-eye from the skin of the board, top-down from high above, low dutch angles, claws and limbs coming at the lens. Neighbour shots never share the same angle or size. Every creature is always moving: lunging, leaping, striking, recoiling. Correct perspective, the square grid strictly regular, converging to one vanishing point.
 
 STORY RULES
-1. A game of chess between two living species. Only the creatures fight. 2. No people: only the PALE HAND and the GLOVED HAND are ever seen, cut at the sleeve, never a face or a body. 3. White wins: checkmate. 4. Nobody speaks. No words.
+1. A battle of chess between two living species on the living board. 2. No people. No park. The only human element is the GLOVED HAND once at 24 s, coming down from the red fog above the board, cut at the sleeve. 3. White wins: checkmate. 4. Nobody speaks. No words.
 
 STATE NOW
-The game is in the middle. The WHITE PAWN that will hatch stands one square before the last row. BLACK QUEEN, BLACK KNIGHT, BLACK ROOK and BLACK KING are on the board. WHITE KNIGHT, WHITE BISHOP, WHITE KING and the WHITE PAWNS are on the board.
+The game is in the middle. BLACK QUEEN, BLACK KNIGHT, BLACK ROOK and BLACK KING on the RIGHT side of the board. WHITE KNIGHT, WHITE BISHOP, WHITE KING and WHITE PAWNS on the LEFT. One WHITE PAWN stands one square before the last row.
 
 STAGING
 WHITE pieces start on the LEFT of frame, BLACK pieces on the RIGHT. The camera keeps this order.
-Each strike: a clear wind-up, then the hit, then a new situation. What is hit is thrown and slides. What breaks stays broken: a captured piece leaves a torn scar on its square, the skin of the board flinches under every step.
-Hold, burst, hold: the only quiet moment is right before the peak.
+Each strike: a clear wind-up, then the hit, then a new situation. What is hit is thrown and slides. What breaks stays broken: a captured piece leaves a torn scar on its square.
+Hold, burst, hold: the only quiet moment is 30 to 33 s, right before the peak.
 
 SHOTS (times are absolute, counted from the first frame)
-0.0 to 3.0 s. The PARK in red fog, slow push-in to the stone table. The PALE HAND lifts a small WHITE PAWN with two fingers and sets it down with a click. The camera dives straight into the board.
-3.0 to 6.0 s. The LIVING BOARD from a low angle: the skin breathes, huge eyes roll under the squares. The BLACK KNIGHT turns its head the wrong way, its double knee clicks, it folds down like a spring.
-6.0 to 9.0 s. As in <<<image_6>>>: worm's-eye from the skin of the board, the BLACK KNIGHT fires itself up into an L-shaped leap over the camera, the square under it explodes in a ring of debris and dust.
-9.0 to 11.0 s. The BLACK KNIGHT lands without a sound on a WHITE PAWN; one beat later the delayed blow detonates. Impact frame at 9 s, red with black silhouettes as in <<<image_7>>>: the pawn bursts in a spray of dark red, a shock wave rips the fog away.
-11.0 to 14.0 s. The WHITE BISHOP opens its slit along its whole body and cuts diagonally across the board; a thin line of light slices through space and the BLACK ROOK beside it splits.
-14.0 to 17.0 s. The BLACK ROOK lies flat and shoots out like a telescope across the whole board, a ram of vertebrae; squares tear open along its path, the camera whips after it.
-17.0 to 22.0 s. As in <<<image_8>>>: low dutch angle, the BLACK QUEEN strikes with all eight limbs in eight directions at once, her bud splits open and clamps onto the WHITE KNIGHT, bone cracks, dark red droplets hang in the air. Impact frame at 22 s.
-22.0 to 25.0 s. The BLACK QUEEN pulls the WHITE KNIGHT's double-kneed leg into her own body and grows taller and more monstrous, her shadow falls across the board.
-25.0 to 28.0 s. Close: the GLOVED HAND slides the black queen piece forward with one finger. Check. On the board every white creature's heart beats faster at once, ribcages pounding.
-28.0 to 31.0 s. The WHITE KING's heart contracts in one huge beat: a pulsing shock wave rolls out from its ribcage and every black creature freezes in mid-move.
-31.0 to 34.0 s. Silence. Very wide and still from high above: the frozen board, red fog, only the breathing of the board. The WHITE PAWN steps onto the last row.
-34.0 to 37.0 s. As in <<<image_9>>>: the zip on the WHITE PAWN's back tears open and the WHITE QUEEN bursts out of it on a diagonal, limbs whipping open like released springs, shreds and red mist exploding outward in a ring.
-37.0 to 40.0 s. The peak. The new WHITE QUEEN drives all eight limbs into the BLACK KING's ribcage. Impact frame at 37 s, red with black silhouettes, then full colour: the BLACK KING's heart bursts in a huge red splash. Checkmate.
-40.0 to 43.0 s. As in <<<image_10>>>: high angle over the whole board, all 64 squares open at once into giant jaws full of teeth and close over the BLACK KING; a massive ring shock wave rolls across the board.
-43.0 to 45.0 s. Hard cut back to the PARK: the PALE HAND tips over the black king piece on the stone table. It rolls and stops. Red fog.
+0.0 to 2.5 s. The film opens already in motion: the camera rushes low over the LIVING BOARD through red fog, squares flinching, huge eyes rolling under the skin. It whips onto the BLACK KNIGHT as it twists its head the wrong way and folds its double knee like a spring.
+2.5 to 6.0 s. As in <<<image_5>>>: worm's-eye from the skin of the board, the BLACK KNIGHT fires itself up into an L-shaped leap over the camera; the square under it explodes in a huge ring shock wave of debris and dust. The camera spins to follow it through the air.
+6.0 to 9.0 s. The BLACK KNIGHT slams down onto a WHITE PAWN. Red impact frame at 8 s, black silhouettes as in <<<image_6>>>: the pawn bursts in a spray of dark red, a giant shock wave rips the fog away across the board.
+9.0 to 12.0 s. The WHITE BISHOP lunges forward, opens its slit along its whole body and slashes diagonally; a thin red line of light cuts through space, the camera whips along the cut, and the BLACK ROOK is split in two with a burst of shards.
+12.0 to 15.0 s. The two halves of the BLACK ROOK crash down flat and shoot out like a telescope across the whole board, a ram of vertebrae; squares tear open along its path; the WHITE BISHOP is hurled away and slides. The camera races alongside at ground level.
+15.0 to 21.0 s. As in <<<image_7>>>: low dutch angle, the camera rushes in as the BLACK QUEEN strikes with all eight limbs in eight directions at once, her bud splits open and clamps onto the WHITE KNIGHT. Red impact frame at 21 s, then bone cracks and dark red droplets hang in the air, shock wave across the board.
+21.0 to 24.0 s. The BLACK QUEEN pulls the WHITE KNIGHT's double-kneed leg into her own body and grows taller and more monstrous, the camera tilting up her as she rises.
+24.0 to 27.0 s. From high above: the giant GLOVED HAND comes down out of the red fog and pushes the BLACK QUEEN forward by one finger. Check. Cut close: every white creature's heart pounds faster at once, ribcages heaving.
+27.0 to 30.0 s. The WHITE KING's heart contracts in one huge beat: a pulsing red ring shock wave explodes out of its ribcage across the board, and every black creature freezes in mid-strike.
+30.0 to 33.0 s. Silence. Very wide from high above, a slow drift: the frozen board in red fog, only the breathing of the board. The WHITE PAWN steps onto the last row.
+33.0 to 36.0 s. As in <<<image_8>>>: the zip on the WHITE PAWN's back tears open and the WHITE QUEEN bursts out of it on a diagonal, limbs whipping open like released springs, a ring shock wave of shreds and red mist.
+36.0 to 39.0 s. The peak. The new WHITE QUEEN flies across the board and drives all eight limbs into the BLACK KING's ribcage. Red impact frame at 37 s, then full colour: the BLACK KING's heart bursts in a huge red splash. Checkmate.
+39.0 to 42.0 s. As in <<<image_9>>>: high angle over the whole board, all 64 squares open at once into giant jaws full of teeth; the jaws under the BLACK KING close over it and it is pulled down out of sight; a massive ring shock wave rolls across the board.
+42.0 to 45.0 s. The jaws close and become skin again. A slow rise high above the board: the WHITE QUEEN stands alone in the centre, scars on the squares, red fog closing in. The board breathes once.
 
 LIGHT
-Dim red light from above through thick fog, deep black shadows. On every impact the whole frame flashes flat red with black silhouettes. From 31 to 34 s the light drops even lower.
+Dim red light from above through thick fog, deep black shadows. On the three impacts the frame flashes flat red with black silhouettes. From 30 to 33 s the light drops even lower.
 
 SOUND
-Wet breathing of the board under everything. Bone clicking like knuckles for the knight. A dull silent landing, then a deep delayed boom. A thin hiss of the bishop's cut. Vertebrae rattling like a chain for the rook. Heartbeats speeding up. A huge single heartbeat thud for the white king. Total silence from 31 to 34 s, only breathing. A tearing rip for the hatching. A giant crunch of jaws on the mate. A small wooden click of the king falling. Music: one continuous dark orchestral horror score with heavy taiko drums and low choir, silent from 31 to 34 s. No speech. No words.
+Wet breathing of the board. Bone clicking like knuckles for the knight. Heavy booms and cracks on every hit. A sharp hiss of the bishop's cut. Vertebrae rattling like a chain for the rook. Heartbeats speeding up, one huge heartbeat thud. Total silence from 30 to 33 s, only breathing. A tearing rip for the hatching. A giant crunch of jaws on the mate. Music: one continuous fast, aggressive battle score from the first frame: pounding war drums and taiko at a fast tempo, driving low strings, brass stabs on every hit, rising intensity; hard silence from 30 to 33 s; then the full score explodes back at 33 s and peaks on the mate. No speech. No words.
 
 LOCKS
 Only these creatures, exactly as in their sheets: WHITE KING, WHITE QUEEN, WHITE BISHOP, WHITE KNIGHT, WHITE PAWNS; BLACK KING, BLACK QUEEN, BLACK ROOK, BLACK KNIGHT.
 BLACK KNIGHT: a horse head with no body and no front legs, one giant leg with two right-angle knees. WHITE QUEEN and BLACK QUEEN: upside-down flower on eight jointed limbs, a toothed bud. WHITE PAWN: round head, one huge eye, a zip of bone teeth on its back.
-No people, no faces, no bodies: only the PALE HAND and the GLOVED HAND, cut at the sleeve.
+No park, no table, no trees, no sky with a sun. The only place is the LIVING BOARD in red fog.
+No people, no faces, no bodies. The GLOVED HAND appears only once, at 24 s, and moves the BLACK QUEEN.
 No speech, no dialogue, no voices. No text on screen. No subtitles. No extra creatures. No gold, no blue.
-Red impact frames only at 9 s, 22 s and 37 s. Real speed, no slow motion. 2D hand-drawn, not a 3D render, not a game cutscene.
+Red impact frames only at 8 s, 21 s and 37 s. Real speed, no slow motion. 2D hand-drawn, not a 3D render, not a game cutscene.

@@ -149,7 +149,18 @@
       "ad4ab23f-a100-4969-bef2-2c720ffd1a7b",
       "c0ab0b48-d142-4329-b316-bb9fcd1f2a95"
     ],
-    "draft_quote": "kling_4_5_preview 480p draft 45 s 16:9 director = 45 credits"
+    "draft_quote": "kling_4_5_preview 480p draft 45 s 16:9 director = 45 credits",
+    "refs_v2": [
+      "cf27b61a-eb11-4d44-a635-93f6347cb396",
+      "e09cf4d7-072b-4705-8f1a-c27d60fff204",
+      "1c032af7-d8e9-4292-800b-b1c3b02d3341",
+      "4770bd63-b566-4a9e-8d8d-4daef98cf2f9",
+      "aab29b96-250e-4c7f-8fdd-8869690602fe",
+      "3be527e8-4aeb-4d71-8ef0-24702240dc67",
+      "73df29c4-fa09-4e50-9747-5be4b627601a",
+      "ad4ab23f-a100-4969-bef2-2c720ffd1a7b",
+      "c0ab0b48-d142-4329-b316-bb9fcd1f2a95"
+    ]
   },
   "step4": {
     "draft_1": {
@@ -158,6 +169,12 @@
       "cost": 45,
       "review": "good: all story beats present in order, designs hold, red palette, blood passed the filter, ending in park. issues: many calm centred shots (bishop, rook, pawn) - not dynamic enough; 9 s impact became a dark vortex, only one clear red/black frame (35 s); shock waves small; gloved hand moves a knight not the queen; at the mate the king is not seen in the jaws; drawing cleaner and less grainy than refs.",
       "quote_1080p": 112.5
+    },
+    "draft_2": {
+      "job_id": "85b03317-7678-4081-97dd-9bfe6d974af4",
+      "params": "kling_4_5_preview 480p draft 45s 16:9 precision, 9 refs (park dropped)",
+      "cost": 45,
+      "changes": "no park, no opening hand; crisp straight lines on creatures; faster battle music; 3 red impact frames 8/21/37 s; bigger shock waves; restless camera; gloved hand moves the queen; king seen in the jaws; new ending on the board"
     }
   }
 }
