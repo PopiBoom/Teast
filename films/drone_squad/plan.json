@@ -186,15 +186,17 @@
         "v2_sky_5_props": "779662f1-3c3b-426f-8e11-922fbf13d43e",
         "v3_edit_4_props": "a41113f7-9dcc-4b3f-8c66-9efaaa66fb0a"
       },
-      "p1_wound_green_slam": "d169229a-a06d-427a-aebd-195c2c809b2c",
+      "p1_wound_green_slam": "97a74a78-b1d2-453c-8f09-1ca9760b6500",
       "p1_crater_v4_strict_topdown": "4aacef9c-9b50-4e10-9917-8509cccc5cab",
       "p2_evac_three_soldiers": "a470ef2c-a257-422f-8e76-296be892f352",
       "p1_crater_v5_dark_topdown": "aa2841cd-fc4b-4156-831a-81394f74b1f7",
       "obsolete_clean_style": {
         "wound": "36c3aefb-0a83-4451-a9f1-77c8eef236ba",
         "crater_v4": "4aacef9c-9b50-4e10-9917-8509cccc5cab",
-        "evac": "77bed74b-1535-411d-977b-728cc724458d"
-      }
+        "evac": "77bed74b-1535-411d-977b-728cc724458d",
+        "wound_flying": "d169229a-a06d-427a-aebd-195c2c809b2c"
+      },
+      "p1_wound_note": "bullet hit, not a shell: twists, drops to one knee, rifle falls; shell is only in part 2"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -217,13 +219,14 @@
         "REN",
         "GORO",
         "drone_yellow",
-        "storyboard_p2",
+        "dugout_key",
         "p2_evac_three_soldiers",
         "p2_shell_flight",
         "p2_red_freeze_v2",
         "p2_drone_blast",
-        "dugout_key"
-      ]
+        "battlefield"
+      ],
+      "part2_note": "storyboard_p2 dropped: its last panels show the old ending (drone returns)"
     },
     "keyframes_obsolete": [
       "p1_crater_topdown",
@@ -239,6 +242,22 @@
       "blood red": "death (shell freeze)",
       "black-and-white negative": "drone destruction"
     },
-    "notes_v4": "v5 frames drawn with only dark style refs (village 041ddcfd + red freeze cd4ff671), no character sheets: one camera per frame, people seen from the same angle; wounded is young, no beard, not GORO"
+    "notes_v4": "v5 frames drawn with only dark style refs (village 041ddcfd + red freeze cd4ff671), no character sheets: one camera per frame, people seen from the same angle; wounded is young, no beard, not GORO",
+    "drafts": {
+      "part1_v1": {
+        "job": "8c9f736f-7502-4906-9b1f-f8a024ffe6b7",
+        "prompt": "prompt_part1.txt",
+        "mode": "precision",
+        "res": "480p",
+        "price": 45
+      },
+      "part2_v1": {
+        "job": "c35612b4-da80-4977-970a-a2c3d3ad881b",
+        "prompt": "prompt_part2.txt",
+        "mode": "precision",
+        "res": "480p",
+        "price": 45
+      }
+    }
   }
 }
