@@ -103,11 +103,19 @@
     "note": "first try failed with words like blood/bites/swallowed; softer wording passed",
     "k1_knight_jump": {
       "job": "f6ad299c-d303-4b0d-ad7d-f2e4a9581895",
-      "review": "eye-level, knight stands rather than leaps: redo"
+      "review": "eye-level, knight stands rather than leaps: redo",
+      "redo": {
+        "job": "aab29b96-250e-4c7f-8fdd-8869690602fe",
+        "review": "one leg, leaping, explosion below: good"
+      }
     },
     "k2_red_impact": {
       "job": "671f2aeb-3003-486e-941e-088997c9446f",
-      "review": "strong red/black impact, but the knight is a full four-legged horse: redo"
+      "review": "strong red/black impact, but the knight is a full four-legged horse: redo",
+      "redo": {
+        "job": "3be527e8-4aeb-4d71-8ef0-24702240dc67",
+        "review": "knight now one-legged: good"
+      }
     },
     "k3_queen_eats_knight": {
       "job": "73df29c4-fa09-4e50-9747-5be4b627601a",
@@ -115,11 +123,32 @@
     },
     "k4_pawn_hatches": {
       "job": "51751e7b-67e9-41d6-8183-816501923f86",
-      "review": "centred, static, queen stands over the pawn rather than bursting out: redo"
+      "review": "centred, static, queen stands over the pawn rather than bursting out: redo",
+      "redo": {
+        "job": "ad4ab23f-a100-4969-bef2-2c720ffd1a7b",
+        "review": "diagonal burst out of the pawn: good"
+      }
     },
     "k5_mate_teeth": {
       "job": "c0ab0b48-d142-4329-b316-bb9fcd1f2a95",
       "review": "good: field of jaws, ring shock wave"
     }
+  },
+  "step3": {
+    "prompt_file": "prompt.txt",
+    "preflight": "PASS, 15 timed lines (warn: music on purpose)",
+    "refs": [
+      "cf27b61a-eb11-4d44-a635-93f6347cb396",
+      "e09cf4d7-072b-4705-8f1a-c27d60fff204",
+      "1c032af7-d8e9-4292-800b-b1c3b02d3341",
+      "4770bd63-b566-4a9e-8d8d-4daef98cf2f9",
+      "4d0b8cea-bd30-471b-8c67-03627fabed04",
+      "aab29b96-250e-4c7f-8fdd-8869690602fe",
+      "3be527e8-4aeb-4d71-8ef0-24702240dc67",
+      "73df29c4-fa09-4e50-9747-5be4b627601a",
+      "ad4ab23f-a100-4969-bef2-2c720ffd1a7b",
+      "c0ab0b48-d142-4329-b316-bb9fcd1f2a95"
+    ],
+    "draft_quote": "kling_4_5_preview 480p draft 45 s 16:9 director = 45 credits"
   }
 }
