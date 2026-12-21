@@ -88,5 +88,12 @@
     "dugout": "45fb68e7-dee2-439d-865f-c6626e0bc5d5",
     "battlefield": "d6291de5-96a8-4e84-9a57-156e3681c289"
   },
-  "step2_review": "all 6 clean; faces match the user's picture; style a bit too clean vs Chainsaw Man grit; damaged drone only lightly damaged"
+  "step2_review": "all 6 clean; faces match the user's picture; style a bit too clean vs Chainsaw Man grit; damaged drone only lightly damaged",
+  "step2_v2_jobs": {
+    "KAI": "a4e1ef48-971e-4701-b5c4-1f6f3ca868e9",
+    "REN": "7158be4c-e498-4682-889a-1ce79813c3af",
+    "GORO": "40104082-dec2-4048-a388-38fe4b6405fa",
+    "quadcopter": "8d53513d-c262-4972-b923-d9e66d5c8fce"
+  },
+  "step2_v2_review": "grittier: dirt, scratches, tired faces, rougher hatching; layout same. Damaged drone now smoking, scorched, broken parts, but still a small panel."
 }
