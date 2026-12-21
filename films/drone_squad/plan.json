@@ -506,8 +506,17 @@
         "look": "higher view, ruined village crossroads, tanks between craters, one tank exploding, trenches with tiny soldiers, darker bottom"
       },
       "style_ref": "39d3e26b-288e-4194-a96f-6b28ef562b41",
-      "cost": 1,
-      "old_demo": "out/intro_typewriter.mp4 from part1_v2 14-20 s (rejected: wants own shot, no black band)"
+      "cost": 2,
+      "old_demo": "out/intro_typewriter.mp4 from part1_v2 14-20 s (rejected: wants own shot, no black band)",
+      "note": "user: everything must be small and indistinct (very high altitude)",
+      "ref_c": {
+        "job_id": "393538e3-4efb-4b7d-b5f6-8bd4bec75c56",
+        "look": "very high, fields and tree lines, specks of vehicles on roads, few small fires, haze"
+      },
+      "ref_d": {
+        "job_id": "86512d51-9a5f-4c06-a134-e6bde6bc0844",
+        "look": "very high, tiny ruined village, trench lines, many small fires and smoke plumes, darker bottom"
+      }
     }
   }
 }
