@@ -1,0 +1,50 @@
+REFERENCES
+<<<image_1>>> is the reference sheet of DASHA. <<<image_2>>> is the reference sheet of LERA.
+<<<image_3>>> is the place: a night rooftop high above a red city, a water tower on the LEFT, a steel antenna tower on the RIGHT with a big glowing red crystal on top.
+<<<image_4>>> is the key frame of the first contact. <<<image_5>>> is the key frame of the falling water tower.
+<<<image_6>>> is the key frame of the chains. <<<image_7>>> is the key frame of the block with the light blades.
+<<<image_8>>> is the key frame of the silence before the last blow. <<<image_9>>> is the key frame of the power-up eyes.
+<<<image_10>>> is the impact frame of the final clash.
+The sheets are design reference only. They are never shown in the film. People and the place look exactly like their pictures.
+The key frames show the style, the scale and the power colours; poses and action come from this text.
+
+LOOK
+2D hand-drawn cel anime, sakuga key animation, first frame to last. Every shot is drawn by the same hand: a thin dark outline of even weight, flat fills with one hard shadow tone, simple faces with small features. Close-ups are drawn as flat as wide shots. Only the figures carry ink lines; backgrounds are soft painted colour shapes. About seventy percent of every frame is deep shadow. Light comes from one source: the red city below and the crystal. The brightest thing in the frame is always the power or the strike. Colours: 70 percent black, 20 percent blood red and ember orange, 10 percent power colour. Dasha's power is red rose light. Lera's power is violet lightning. Effects are flat cel shapes: flat white and orange light, black rubble in front, flat grey smoke, speed lines, one-frame smears. Eyes narrow, of ordinary size. Never a 3D or CG look.
+
+STORY RULES
+1. A fantasy duel, family-friendly. No blood, no wounds. Nobody is humiliated. 2. Both want the red crystal on the antenna tower. 3. It ends in a draw: the crystal splits in two and each one catches a half.
+
+STATE NOW
+DASHA: short black bob, black t-shirt with a pale blue skeleton print, black cargo pants, black boots, silver cross, a rose and thorn tattoo on the neck. Her power: tattoos glow red and grow whips and shields of red thorny rose vines.
+LERA: extremely long straight black hair with a centre part, black sweater, light blue wide jeans, black boots, studded choker, belt chains. Her power: her long hair moves like living whips wrapped in violet lightning; her eyeliner turns into floating blades of violet light; violet chains fly from her hands.
+
+STAGING
+DASHA stays on the LEFT of frame. LERA stays on the RIGHT. The camera never crosses the line between them.
+Each strike: a clear wind-up, then the hit, then a new situation. What is hit is thrown and slides. What breaks stays broken.
+In action the camera flies close and low like a drone and never stands still: it pushes in with the attack, whips after the arm, drops with the fall. Never centred, never symmetrical.
+
+SHOTS (times are absolute, counted from the first frame)
+0.0 to 3.0 s. Extreme close-up of the red crystal on top of the antenna tower, pulsing. The camera slowly circles it. A deep hum, like a power line in fog.
+3.0 to 6.0 s. DASHA lands on the LEFT of the rooftop, the concrete cracks under her boots. Close-up: the rose tattoo on her neck begins to glow red.
+6.0 to 9.0 s. LERA steps out of the shadow on the RIGHT, her long hair moving without wind, a violet blade flicks out of her eyeliner. LERA says, cold and amused, to DASHA: "It's mine." DASHA answers, with a grin: "Try."
+9.0 to 13.0 s. First contact, as in <<<image_4>>>. DASHA swings a whip of red rose vines, LERA swings her hair like a whip of violet lightning; they collide in mid-air, red and violet sparks, a small impact frame, the frame jolts.
+13.0 to 18.0 s. Low drone shot. LERA's hair cuts the legs of the water tower and it falls, water bursting, as in <<<image_5>>>. DASHA raises a shield of red thorny vines and slides back on the concrete.
+18.0 to 22.0 s. Violet chains fly from LERA's hands and wrap DASHA's forearm, as in <<<image_6>>>, sparks under her boots. DASHA shoots a vine up to the antenna tower and swings around in the air.
+22.0 to 26.0 s. DASHA strikes down from above with a fist in red vines. LERA blocks with two crossed blades of violet light, as in <<<image_7>>>. The fence tears away behind them.
+26.0 to 30.0 s. Silence, as in <<<image_8>>>. Very wide and still. Both stand far apart, breathing hard. Only the wind.
+30.0 to 33.0 s. Power-up. At 30 s the whole scene turns black and ice blue at once. Extreme close-up: DASHA's eyes open and glow ice blue, as in <<<image_9>>>; LERA's hair rises, violet lightning around her.
+33.0 to 35.0 s. The peak. Both rush to the centre and strike together. At 34 s the impact frame, as in <<<image_10>>>: black and white with red, alternating for 8 frames, then full colour.
+35.0 to 40.0 s. A white shock wave and smoke sweep the roof. At 37 s the scene turns back to red at once. The red crystal on the tower cracks in two and both halves fall.
+40.0 to 45.0 s. Wide shot. DASHA on the LEFT and LERA on the RIGHT each catch one half of the crystal. LERA's hair is tangled in DASHA's rose vines. DASHA laughs, LERA rolls her eyes and smiles.
+
+LIGHT
+Red-orange glow from the city below and the crystal, cold black sky. From 30 to 37 s everything is black and ice blue, then red again at once.
+
+SOUND
+A deep hum. Boots on concrete. Whips cracking like wet rope pulled tight. Electric crackle for the violet lightning. Metal groaning as the tower falls, a splash. Total silence before the power-up. A huge boom on the clash, then wind and laughter. Music: one continuous dark electronic anime score with heavy drums, silent from 26 to 33 s.
+
+LOCKS
+Exactly two people in the whole take: DASHA and LERA. DASHA always on the LEFT, LERA always on the RIGHT.
+DASHA: short black bob, skeleton t-shirt, rose tattoo on the neck. LERA: extremely long straight black hair, black sweater, light blue jeans.
+Each line is said once. No text on screen. No subtitles. No extra characters. No change of costume or hair. No blood.
+Flashes only on the impacts, at 11 s and 34 s. Real speed, no slow motion. 2D hand-drawn, not a 3D render, not a game cutscene.

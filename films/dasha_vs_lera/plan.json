@@ -22,10 +22,11 @@
     "kf1_first_contact": "71d8189e-2fd4-43a4-9ca6-f1c7d1891f38",
     "kf2_water_tower": "e5a4aee3-28e8-44b4-a3a9-addbfc7bcfa1",
     "kf3_chains": "a0fa8db3-7010-4232-bcc6-f303c1c60bb8",
-    "kf4_block": "1cbe687b-e12b-4525-96df-b8b8ce3e366c",
+    "kf4_block": "8d7184f2-bfda-4802-a75a-2144e638ea73",
     "kf5_silence": "97ea2123-e35a-44dc-9922-e87f27d3de98",
     "kf6_god_mode_eyes": "f5c1ac85-f6b5-453f-97eb-432eb60b231b",
-    "kf7_impact": "cf9e01b8-cdf9-4384-a574-40652842a919"
+    "kf7_impact": "cf9e01b8-cdf9-4384-a574-40652842a919",
+    "kf4_block_v1_swords_rejected": "1cbe687b-e12b-4525-96df-b8b8ce3e366c"
   },
   "image_references_order": [
     "sheet_dasha_v2_fixed_label",
@@ -44,5 +45,19 @@
     "6ce88641-85c1-4ce4-a683-6b58ca88320d",
     "4d05d96d-4703-4dd2-b471-acea63da813a",
     "55bb96ef-cb54-41c7-a8a3-ab225e422c4c"
-  ]
+  ],
+  "step3": {
+    "prompt_file": "prompt.txt",
+    "preflight": "PASS (warn: music on purpose)",
+    "draft_quote": "quote:ZCpYg4NZ68CfaomHKPhhjw",
+    "draft_params": {
+      "model": "kling_4_5_preview",
+      "resolution": "480p",
+      "draft": true,
+      "duration": 45,
+      "aspect_ratio": "16:9",
+      "prompt_mode": "director"
+    },
+    "draft_price_credits": 45
+  }
 }
