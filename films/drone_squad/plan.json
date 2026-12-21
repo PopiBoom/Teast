@@ -198,7 +198,8 @@
       },
       "p1_wound_note": "bullet hit, not a shell: twists, drops to one knee, rifle falls; shell is only in part 2",
       "p1_village_tank": "aeb2281a-589c-42a7-903e-29041cd7f6d3",
-      "p1_firefight_modern": "790448b5-3368-46cb-9b9a-4448d1dc8b9f"
+      "p1_firefight_modern": "790448b5-3368-46cb-9b9a-4448d1dc8b9f",
+      "p2_fpv_strike": "62674783-b765-417a-846a-1918989239a1"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -226,7 +227,7 @@
         "p2_shell_flight",
         "p2_red_freeze_v2",
         "p2_drone_blast",
-        "battlefield"
+        "p2_fpv_strike"
       ],
       "part2_note": "storyboard_p2 dropped: its last panels show the old ending (drone returns)"
     },
@@ -275,6 +276,12 @@
         "price": 45,
         "changes": "shell close-up, all three dead and still, radio 全員、戦死, big destruction framed like blast ref, pure black end",
         "review": "good: evac from above, Ren shouts seated, blood-red freeze with silhouettes, Kai eyes, radio close-up, Goro takes helmet off, Kai sweating, dugout entrance, drone big in frame then negative, yellow shards, glitch, static, pure black 42-45 s (measured). wrong: 8-10 s shell still a tiny dot in empty sky; 14-16 s three bodies not readable, only red stains in a crater; 26-29 s drone flies low over craters; destruction lasts about 1 s. not checked: sound, voices, motion."
+      },
+      "part2_v3": {
+        "job": "7f43d5da-98a5-4d7a-af7d-262b8a876efe",
+        "mode": "precision",
+        "price": 45,
+        "changes": "no helmet removal; Goro orders 砲を潰せ; Ren flies FPV into enemy howitzer (speed); shell blast 10-17 s with 4 s silent red freeze; home flight cut to 33-40"
       }
     }
   }

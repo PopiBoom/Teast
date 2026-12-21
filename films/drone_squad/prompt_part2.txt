@@ -2,52 +2,55 @@ REFERENCES
 <<<image_1>>> is the reference sheet of KAI. <<<image_2>>> is the reference sheet of REN. <<<image_3>>> is the reference sheet of GORO.
 <<<image_4>>> is the reference sheet of the quadcopter: a small folding drone with a bright yellow body, dark grey arms, four black propellers.
 <<<image_5>>> is the dugout with the three of them: the look, light and camera of the scenes inside.
-<<<image_6>>> is the evacuation seen from the quadcopter above. <<<image_7>>> is the artillery shell falling through the sky.
-<<<image_8>>> is the frozen blood-red frame of the shell blast. <<<image_9>>> is the quadcopter blowing apart high in the sky, in black-and-white negative.
-<<<image_10>>> is the battlefield seen from high above.
+<<<image_6>>> is the evacuation seen from the quadcopter above. <<<image_7>>> is the artillery shell falling, seen close.
+<<<image_8>>> is the frozen blood-red frame of the shell blast. <<<image_9>>> is the quadcopter blowing apart, in black-and-white negative.
+<<<image_10>>> is the view from the camera of the FPV drone at full speed, the instant before it hits the enemy howitzer.
 The sheets are design reference only. They are never shown in the film. KAI, REN, GORO, the quadcopter and the places look exactly like their pictures.
 
 LOOK
-Dark gritty seinen anime, exactly the drawing of <<<image_6>>>, <<<image_8>>> and <<<image_9>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, ink splatter, halftone dots and film grain over every frame, worn paper texture. Stay 2D hand-drawn, never a 3D or CG look.
+Dark gritty seinen anime, exactly the drawing of <<<image_6>>>, <<<image_8>>>, <<<image_9>>> and <<<image_10>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, ink splatter, halftone dots and film grain over every frame, worn paper texture. Stay 2D hand-drawn, never a 3D or CG look.
 COLOUR CODE: dirty mud brown and ash grey for the war outside; warm dim amber only inside the dugout; bright yellow only for the quadcopter, the brightest colour in every shot it is in; blood red only for the frozen frame of death; black-and-white photographic negative only for the destruction of the quadcopter.
-DRONE CAMERA: shots seen through the quadcopter's camera look steeply down from high above, with a slightly bent wide lens, fine digital noise and a faint red and cyan fringe at the edges. Natural colours, no green tint. No numbers, no interface, no text.
+QUADCOPTER CAMERA: shots seen through the yellow quadcopter's camera look steeply down from high above, with a slightly bent wide lens, fine digital noise and a faint red and cyan fringe at the edges. No numbers, no interface, no text.
+FPV CAMERA: shots from the FPV drone are low, fast and shaking, with a fisheye bend, heavy radial motion blur, thick ink speed lines streaming to the edges, the ground smeared into streaks, analog video noise and a red and cyan fringe, as in <<<image_10>>>. The speed must be felt.
 HANDHELD: inside the dugout the camera is handheld, with a slight shake and slow focus pulls.
 
 STORY RULES
-1. War drama seen through a small flying camera, and it ends badly. Blood is shown only as dark red stains and splashes on mud, uniforms and bandages. No open wounds, no gore, no body parts. The shell kills all three soldiers of the evacuation. After the blast the three bodies lie completely still in the mud, face down, helmets beside them; they never move again: no twitching, no crawling, nobody gets up, nobody pulls them away. Only smoke moves.
-2. KAI, REN and GORO stay in the dugout and are never hurt.
-3. The quadcopter is destroyed at 40 s and is never seen again. It does not come back. The film ends in black.
-4. Only KAI, REN, GORO and one voice on the radio speak, short lines in Japanese.
+1. War drama, and it ends badly. Blood is shown only as dark red stains and splashes on mud and uniforms. No open wounds, no gore, no body parts. The shell kills all three soldiers of the evacuation. After the blast the three bodies lie completely still in the mud, face down, helmets beside them; they never move again: no twitching, no crawling, nobody gets up. Only smoke moves.
+2. KAI, REN and GORO stay in the dugout and are never hurt. Nobody takes off a helmet.
+3. The FPV drone is a different, small black racing drone with no yellow; it is destroyed in its strike on the enemy howitzer. No enemy soldier is seen.
+4. The yellow quadcopter is destroyed at 40 s and is never seen again. The film ends in black.
+5. Only KAI, REN, GORO and one voice on the radio speak, short lines in Japanese.
 
 STATE NOW
 KAI: young, messy black hair, olive-green mask over nose and mouth, camouflage, tan plate carrier, holds the grey controller with a screen in both hands.
-REN: camouflage knit cap, olive jacket and scarf, stubble, a dented metal mug in his RIGHT hand, a radio handset in his LEFT hand.
-GORO: full brown beard, camouflage helmet on his head, dark red scarf, camouflage uniform, tan plate carrier.
-The quadcopter is high above the battlefield, whole and working.
+REN: camouflage knit cap, olive jacket and scarf, stubble, a dented metal mug in his RIGHT hand, a radio handset in his LEFT hand; black FPV goggles hang around his neck.
+GORO: full brown beard, camouflage helmet on his head the whole time, dark red scarf, camouflage uniform, tan plate carrier.
+The yellow quadcopter is high above the battlefield, whole and working.
 
 STAGING
-In the dugout REN SITS on a crate on the LEFT the whole time, KAI sits in the middle, GORO stands on the RIGHT by the doorway. Nobody else is in the dugout and nobody stands in the doorway. On the battlefield, the trench is on the RIGHT of the drone camera view.
+In the dugout REN SITS on a crate on the LEFT the whole time, KAI sits in the middle, GORO stands on the RIGHT by the doorway. Nobody else is in the dugout and nobody stands in the doorway. On the battlefield, the trench is on the RIGHT of the quadcopter view.
 
 SHOTS (times are absolute, counted from the first frame)
-0.0 to 8.0 s. Drone camera from high above, as in <<<image_6>>>: two soldiers crouch-run and drag a third, wounded soldier by his vest across the mud toward the trench on the RIGHT, leaving a dark red smear; smoking craters around, earth fountains from explosions behind them. REN, holding the radio in the dugout, says, shouting, to the soldiers: "右だ、右へ行け！"
-8.0 to 11.0 s. A rising whistle. Close-up, as in <<<image_7>>>: a big dark artillery shell already fills a third of the frame and falls straight down toward the camera, growing until it fills the frame; smoke trails behind it.
-11.0 to 14.0 s. The blast: the frame freezes and turns flat blood red, as in <<<image_8>>>; the soldiers are black ink silhouettes thrown in the air among black clods and splashes of dark red, held still for two seconds in total silence; then a deafening roar and the image shakes.
-14.0 to 20.0 s. Drone camera, lower and closer than before: the smoke slowly clears over a fresh crater. All three soldiers lie completely still in the mud around it, face down, helmets beside them, dark red stains on the mud. Nothing moves except drifting smoke. Cut to KAI's eyes above his mask, frozen. KAI whispers, in shock, to himself: "……嘘だろ。"
-20.0 to 26.0 s. Inside the dugout, amber light: the radio crackles and a tired male voice says, flat and quiet, on the radio: "……全員、戦死。" GORO on the RIGHT slowly takes off his helmet and holds it against his chest. REN on the LEFT, sitting, slowly lowers his mug. Long silence.
-26.0 to 34.0 s. The yellow quadcopter flies home, high over the smoking battlefield, as in <<<image_10>>>; the camera follows it from behind, the trench line and the dugout far ahead. KAI says, quietly, pleading, to the quadcopter: "……帰ってこい。"
-34.0 to 40.0 s. Close on KAI in the dugout: sweat on his forehead, his eyes fixed on the controller screen. Drone camera: the dugout entrance grows closer far below. Then a close shot of the yellow quadcopter from the side, big in the frame against the grey sky.
-40.0 to 43.0 s. The destruction, framed exactly like <<<image_9>>>: the yellow quadcopter is BIG in the centre of the frame, filling half of it; a blast bursts from right next to it with a white flash; the whole background turns into black-and-white photographic negative while the quadcopter pieces stay bright yellow; the yellow body cracks open into jagged shards, its four arms with their propellers fly off in four directions, wires spray out; the image tears into horizontal glitch lines with red and cyan fringes and fills with grey snowy static. KAI says, through his teeth, desperate: "くそっ……！"
+0.0 to 7.0 s. Quadcopter camera from high above, as in <<<image_6>>>: two soldiers crouch-run and drag a third, wounded soldier by his vest across the mud toward the trench on the RIGHT, leaving a dark red smear; earth fountains from explosions behind them. REN, holding the radio in the dugout, says, shouting, to the soldiers: "右だ、右へ行け！"
+7.0 to 10.0 s. A rising whistle. Extreme close-up, as in <<<image_7>>>: the dark nose of an artillery shell fills HALF the frame from the very first frame and plunges straight down toward the camera until it fills the whole frame. Never a small dot, never far away.
+10.0 to 17.0 s. THE BLAST, long and slow. 10.0 to 14.0 s: the frame freezes and turns flat blood red, as in <<<image_8>>>; the three soldiers hang in the air as black ink silhouettes among black clods and splashes of dark red; the camera creeps slowly closer through the frozen image; total silence except a high thin ringing in the ears. 14.0 to 17.0 s: a deafening roar breaks the silence, the colour returns, and in slow motion clods of earth fall back down and a huge column of smoke rolls and settles.
+17.0 to 22.0 s. Quadcopter camera, lower than before: the smoke thins over a fresh crater. Three bodies lie completely still on the mud around it, face down, helmets beside them, clearly readable as three people, dark red stains on the mud. Nothing moves except drifting smoke. Cut to KAI's eyes above his mask, frozen. KAI whispers, in shock, to himself: "……嘘だろ。"
+22.0 to 25.0 s. Inside the dugout, amber light: the radio crackles and a tired male voice says, flat and quiet, on the radio: "……全員、戦死。" GORO on the RIGHT, helmet on, clenches his jaw and says, cold and hard, to REN: "砲を潰せ。"
+25.0 to 33.0 s. REN, sitting on the LEFT, puts his mug down and pulls the black FPV goggles over his eyes. Hard cut to the FPV camera, as in <<<image_10>>>: the small black FPV drone screams off at full speed, very low over the mud, the ground blurring into streaks, speed lines streaming past, it dodges a broken tree and a crater rim, the shaking view rushes toward an enemy howitzer under camouflage netting at a treeline, the howitzer barrel grows huge, then the feed whites out. Hard cut to the quadcopter camera from high above: a bright fireball bursts on the howitzer, the netting burns, the barrel tips over, smoke rises. REN slowly pushes the goggles up, silent.
+33.0 to 37.0 s. The yellow quadcopter flies home, high over the smoking battlefield; the camera follows close behind it. KAI says, quietly, pleading, to the quadcopter: "……帰ってこい。"
+37.0 to 40.0 s. Close on KAI: sweat on his forehead, his eyes fixed on the controller screen. Then a close shot of the yellow quadcopter from the side, big in the frame against the grey sky.
+40.0 to 43.0 s. The destruction, framed exactly like <<<image_9>>>: the yellow quadcopter is BIG in the centre of the frame; a blast bursts right next to it with a white flash; the background turns into black-and-white photographic negative while the pieces stay bright yellow; the yellow body cracks open into jagged shards, its four arms with their propellers fly off in four directions, in slow motion for one second; then the image tears into horizontal glitch lines with red and cyan fringes and fills with grey snowy static. KAI says, through his teeth, desperate: "くそっ……！"
 43.0 to 45.0 s. Hard cut to pure solid black, no grey, no image at all. Total silence. The end.
 
 LIGHT
 Inside: one warm dim amber bulb, deep shadows, cold grey light from the doorway. Outside: flat cold overcast daylight, grey smoke, no sun. The blood-red freeze and the negative replace all light for their seconds.
 
 SOUND
-Explosions, gunfire crackle and shouting in the distance during the evacuation. A thin rising whistle of the shell, then two seconds of total silence, then a deafening blast. Radio static. Propeller buzz like an angry wasp on the flight home. A sharp crack and digital noise on the destruction, then total silence from 43 s to the end. Japanese voices, natural and close to the microphone. No music.
+Explosions, gunfire crackle and shouting in the distance during the evacuation. A thin rising whistle of the shell, then four seconds of total silence with a high ringing, then a deafening blast and slow falling earth. Radio static. The FPV drone screams like a racing motor at full throttle, rising in pitch, then cuts out; a heavy distant blast. Propeller buzz like an angry wasp on the flight home. A sharp crack and digital noise on the destruction, then total silence from 43 s to the end. Japanese voices, natural and close to the microphone. No music.
 
 LOCKS
-Exactly three main people: KAI, REN and GORO. Soldiers on the battlefield are strangers seen from above; their faces are never clear. After the shell blast the three soldiers on the field never move again.
-KAI: green mask, messy black hair. REN: knit cap, metal mug in his RIGHT hand, always sitting. GORO: beard, dark red scarf; helmet on his head until he takes it off at 20 s.
-The quadcopter body is bright yellow with four propellers, the same quadcopter in every shot; no other drones. After 43 s the screen is pure black and nothing more is shown.
+Exactly three main people: KAI, REN and GORO. Soldiers on the battlefield are strangers seen from above; their faces are never clear. After the shell blast the three soldiers on the field never move again. No enemy soldiers are shown.
+KAI: green mask, messy black hair. REN: knit cap, always sitting; mug in his RIGHT hand until he puts it down at 25 s. GORO: beard, dark red scarf, helmet on his head the whole film.
+The quadcopter body is bright yellow with four propellers, the same quadcopter in every shot. The FPV drone is small and black. No other drones. After 43 s the screen is pure black.
 Each line is said once, in Japanese, only by the person named. No speech bubbles, no text on screen, no subtitles, no numbers, no logos, no flags, no insignia.
 No change of costume or hair. 2D hand-drawn, not a 3D render, not a game cutscene.
