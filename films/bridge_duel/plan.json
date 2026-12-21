@@ -9,6 +9,30 @@
     "THORNE": "speed, electricity, kinetic energy: cold blue sparks, afterimages, smear frames, air distortion, instant moves; ultimate ZERO SECOND: the world nearly stops, colour drains, sound vanishes, glowing cracks on his body, eyes icy blue",
     "NOX": "gravity, space, eclipse: dark violet aura, gravitational lensing, floating debris, concentric waves, spatial rifts, small black holes; ultimate LAST ECLIPSE: a huge black moon disc with a violet corona behind him, golden eyes, space collapsing"
   },
-  "step2_uploads": {"sheet_blue":"a5f7e5cc-570b-49fe-88ad-abdf42af577b","sheet_violet":"0dadac44-24d7-4efa-b7ca-625d188153f7","bridge_a":"09af8820-b5b2-487d-a48d-e165aef35cbb","bridge_b":"9b14222c-b910-475c-9f4c-d4ff91670188"},
-  "step2_jobs": {"sheet_thorne":"b33182d3-c603-42dc-bc7a-5d095b1ca755","sheet_nox":"d9e83dfd-859e-4bf9-86cf-01c3e46395ba","place_bridge":"4fb7f3ba-7784-4bc7-9cba-e9bf19a95d9e","cost":1.5}
+  "step2_uploads": {
+    "sheet_blue": "a5f7e5cc-570b-49fe-88ad-abdf42af577b",
+    "sheet_violet": "0dadac44-24d7-4efa-b7ca-625d188153f7",
+    "bridge_a": "09af8820-b5b2-487d-a48d-e165aef35cbb",
+    "bridge_b": "9b14222c-b910-475c-9f4c-d4ff91670188"
+  },
+  "step2_jobs": {
+    "sheet_thorne": "b33182d3-c603-42dc-bc7a-5d095b1ca755",
+    "sheet_nox": "d9e83dfd-859e-4bf9-86cf-01c3e46395ba",
+    "place_bridge": "4fb7f3ba-7784-4bc7-9cba-e9bf19a95d9e",
+    "cost": 1.5
+  },
+  "step2_review": "THORNE and NOX sheets hold the user's designs; forehead mark, paw print and leaf locks removed; names replaced; two THORNE close-ups still show raindrops (prompt will say no rain). Bridge plate empty and clean.",
+  "step3_plan": {
+    "keyframes_from_user": [
+      "9b14222c-b910-475c-9f4c-d4ff91670188 (clash on the bridge)",
+      "09af8820-b5b2-487d-a48d-e165aef35cbb (explosion breaks the bridge)"
+    ],
+    "keyframes_to_make": [
+      "ZERO SECOND: grey frozen world, glowing cracks on THORNE, icy eyes",
+      "LAST ECLIPSE: wide, giant black moon disc with violet corona behind NOX, space bending",
+      "impact frame: inverted black-white with blue and violet",
+      "finale: THORNE pulled into a black hole, wide, small figures"
+    ],
+    "price": "4 x 0.5 = 2 credits"
+  }
 }
