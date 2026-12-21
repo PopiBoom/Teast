@@ -516,6 +516,16 @@
       "ref_d": {
         "job_id": "86512d51-9a5f-4c06-a134-e6bde6bc0844",
         "look": "very high, tiny ruined village, trench lines, many small fires and smoke plumes, darker bottom"
+      },
+      "video_v1": {
+        "job_id": "3211f097-7226-4063-95d5-f2e415427ab7",
+        "start_image": "ref_c 393538e3",
+        "duration": 5,
+        "res": "480p draft",
+        "cost": 5,
+        "status": "completed",
+        "ask": "explosions across the fields, slow forward drift, all tiny",
+        "review": "slow drift ok, all tiny and indistinct, haze; explosions too weak: only 3-4 tiny orange flashes, no visible dust columns. Typewriter caption without band reads well (out/intro_v1.mp4)."
       }
     }
   }
