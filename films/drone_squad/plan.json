@@ -297,6 +297,12 @@
         "price": 45,
         "changes": "v3 + FPV chase ref (drone visible) instead of FPV POV ref; chase shot then POV",
         "review": "best so far. good: shell now big and growing toward camera (reads a bit like a round ball); red freeze ~5 s with silhouettes; no helmet removal, Goro keeps helmet, Ren seated; Ren puts FPV goggles on; FPV drone big and clearly visible at speed with mud spray and speed lines, passes a tree; FPV POV rushes to howitzer under net; fireball from above; Ren lifts goggles; Mavic big, yellow shards on white negative, static; pure black from 43.5 s (measured). wrong: after blast only 1-2 bodies readable, not clearly three; Mavic home flight low over craters. not checked: sound, voices, motion."
+      },
+      "part2_v5": {
+        "job": "853f4e5f-5ceb-4441-a446-2afa67cdfab5",
+        "mode": "precision",
+        "price": 45,
+        "changes": "no Mavic flight home, no Mavic loss; 3 in dugout with goggles; FPV 26-36 s: chase, head-on at barrel, around the side, into the breech from behind; red shrapnel freeze on crew; ammo explosion; Ren lifts goggles"
       }
     }
   }
