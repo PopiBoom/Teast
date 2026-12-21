@@ -1,0 +1,12 @@
+{
+  "title": "Dasha vs Lera - rooftop",
+  "format": {"aspect_ratio": "16:9", "seconds": 45, "shape": "cuts, 9-16 shots"},
+  "consent": "user states both people gave consent",
+  "style_ref": "user clip: dark red-orange, 70% shadow, ice-blue eyes on power, rotating camera, hand and eye close-ups, fire, night city",
+  "media": {"photo_dasha": "eeaeea2c-df74-4ab9-8aa6-6f0276eae70e", "photo_lera": "dd5d66a3-1e04-447c-9c8b-38802f4fa532"},
+  "step2_jobs": {
+    "sheet_dasha": "d088f9a0-1439-4463-aed6-73f40b10a78b",
+    "sheet_lera": "6c9daff9-1ac1-4b52-828d-5e5a61e50ed8",
+    "place_rooftop": "84a497d0-d2f5-420c-a336-bac42d82d58d"
+  }
+}
