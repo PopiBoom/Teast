@@ -110,5 +110,26 @@
     "1 whole film grey with only the drone in colour",
     "4 warm finale"
   ],
-  "drone_colour": "yellow body (from user storyboard)"
+  "drone_colour": "yellow body (from user storyboard)",
+  "step3": {
+    "refs": [
+      "a4e1ef48-971e-4701-b5c4-1f6f3ca868e9",
+      "7158be4c-e498-4682-889a-1ce79813c3af",
+      "40104082-dec2-4048-a388-38fe4b6405fa",
+      "91aca1e4-0408-44d9-b8c6-619b90482511",
+      "2128ce52-b166-4e4d-a5de-65e6c56910cf",
+      "d6291de5-96a8-4e84-9a57-156e3681c289",
+      "e69866be-12f0-4875-a142-96e9fbd114fb",
+      "6aa54650-c358-4e06-aa05-2410dbc0b340",
+      "e523b0d7-3469-476d-afd2-6e17e1047c41",
+      "2955a31f-9c08-456d-ae17-35925dc07612"
+    ],
+    "keyframes": {
+      "drone_yellow_sheet": "91aca1e4-0408-44d9-b8c6-619b90482511",
+      "dugout": "2128ce52-b166-4e4d-a5de-65e6c56910cf",
+      "green_slam": "e523b0d7-3469-476d-afd2-6e17e1047c41",
+      "red_negative": "2955a31f-9c08-456d-ae17-35925dc07612"
+    },
+    "keyframes_price": 2
+  }
 }
