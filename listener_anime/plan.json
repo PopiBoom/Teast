@@ -61,8 +61,11 @@
       "job_id": "23e865fd-602d-4c0b-96c0-d784c57f36be",
       "prompt": "prompt.txt",
       "note": "softened wording after block",
-      "seconds": 45,
-      "credits": 45
+      "seconds": 43.9,
+      "credits": 45,
+      "file": "drafts/draft_1.mp4",
+      "strip": "drafts/strip_1.jpg",
+      "review": "strong: story order holds shot for shot, silhouette frame, sound rings, darkness, listening moment, white aura, b/w impact, core burst, army of lights, grin. Wrong: Listener not 3x taller in most shots; listener head in 9 s close-up has a faint face-like groove; ~2 s at 28-29 s on an empty wall."
     }
   ],
   "sheets_v1": [
