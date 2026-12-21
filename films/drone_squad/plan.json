@@ -255,6 +255,10 @@
       "p2_fpv_thirdperson_headon": {
         "id": "7dd60be6-99c3-40fd-809b-e5055b402ba8",
         "note": "chase cam behind FPV drone, howitzer ahead under net, barrel toward drone"
+      },
+      "p2_fpv_thirdperson_crew": {
+        "id": "da1fdea1-9e63-4c68-8272-55ad0501ed83",
+        "note": "same as 7dd60be6 plus crew at the gun (two clearly visible)"
       }
     },
     "keyframes_price": 1.5,
@@ -306,7 +310,7 @@
         "cd4ff671-0093-41f7-9318-b714438a2b59",
         "cfcf5886-b221-4658-94bb-e2948903a1ae",
         "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
-        "7dd60be6-99c3-40fd-809b-e5055b402ba8",
+        "da1fdea1-9e63-4c68-8272-55ad0501ed83",
         "964ef444-6aa8-4ad8-9019-658cc7817cdd",
         "18a78c18-fbbf-4121-8314-261dae052d49"
       ]
@@ -396,8 +400,9 @@
         "job_id": "18868274-9f22-4c1b-9288-9060e88892b9",
         "prompt": "prompt_part2.txt (same as v6)",
         "refs": "refs_plan.part2_v6",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "same issues as v6: shell flies in an arc; Mavic view shows only faint red smears, bodies barely readable; KAI stands with dark glasses; FPV mostly first-person; good: three people on stretcher evac, red freeze with 3 silhouettes, bodies thrown in the roar shot, head-on, rear with crew, red strike, explosion, REN lifts goggles. not checked: sound, voices, motion."
       }
     }
   }
