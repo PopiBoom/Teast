@@ -83,5 +83,10 @@
     "precision": "cbda395f-359d-4982-8dfa-01144c618f2c",
     "resolution": "480p",
     "price_each": 45
+  },
+  "step4_review": {
+    "director": "darker, strong eye close-up, good grey ZERO SECOND, white impact frame at ~32s; but many empty dark frames, figures tiny, odd blue triangle glyph ~15s, finale too dark/empty",
+    "precision": "follows manga order closely: dash+palm, afterimages, rift, black holes, eye, grey freeze, NOX gold eyes, eclipse disc, fist vs palm, ring explosion, cube debris, black hole pull, NOX alone. Issues: NOX stays in colour during freeze, black hole drawn as flat tilted ring, eclipse disc smallish",
+    "not_checked": "sound/music, motion"
   }
 }
