@@ -235,6 +235,14 @@
       "p2_mavic_view_clean": {
         "id": "39d3e26b-288e-4194-a96f-6b28ef562b41",
         "note": "harsh view without corner marks"
+      },
+      "p2_red_blast_brutal": {
+        "id": "d2a14880-6b89-4389-b703-6eb45410c973",
+        "note": "red freeze, three thrown mid-air, blood spray, snapped stretcher, rifle flying"
+      },
+      "p2_mavic_view_brutal": {
+        "id": "cfcf5886-b221-4658-94bb-e2948903a1ae",
+        "note": "still anchored on clean view: adds blood smears, stretcher, bandage; poses unchanged"
       }
     },
     "keyframes_price": 1.5,
