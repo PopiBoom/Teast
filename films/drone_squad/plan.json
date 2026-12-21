@@ -76,5 +76,17 @@
     ],
     "model": "nano_banana_3",
     "price": 3
-  }
+  },
+  "uploads": {
+    "soldiers_ref": "64e114c9-c6da-4990-8251-931efae5df89"
+  },
+  "step2_jobs": {
+    "KAI": "3adc08de-b053-4ac7-b2f0-9d58f0266139",
+    "REN": "a59c1222-8ca9-4ece-a2d5-bf911343a217",
+    "GORO": "5e610a4d-0f60-4f44-957c-c8b2829455d0",
+    "quadcopter": "57823665-e076-4178-801e-588dfe7e807e",
+    "dugout": "45fb68e7-dee2-439d-865f-c6626e0bc5d5",
+    "battlefield": "d6291de5-96a8-4e84-9a57-156e3681c289"
+  },
+  "step2_review": "all 6 clean; faces match the user's picture; style a bit too clean vs Chainsaw Man grit; damaged drone only lightly damaged"
 }
