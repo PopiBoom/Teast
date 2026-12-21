@@ -70,7 +70,7 @@
     }
   },
   "story": "v4: fight for a concert ticket, no crystal, no dialogue, more fights, strong perspective, manga pages as storyboard",
-  "refs_v4": {
+  "v4_refs_replaced": {
     "1_sheet_dasha": "b8562bf1-5393-4b6a-ad52-c2c16ae1b4b2",
     "2_sheet_lera": "ccd3e286-f60d-4620-9169-7416181a2972",
     "3_place_rooftops_stadium": "cf44c996-0984-444a-a863-253281ada1fa",
@@ -81,5 +81,22 @@
     "8_top_down_midair": "b89cf884-efab-473e-8cf1-3d7967085666",
     "9_hair_barrage_low": "88876abc-e15e-49fa-a972-05a75e010b59",
     "10_impact": "33507c1f-6c36-48a4-b5e3-695277932217"
+  },
+  "refs_v5_textured": {
+    "1_sheet_dasha": "81d19ed4-046f-4d1e-8f41-564b7d7fcab7",
+    "2_sheet_lera": "13cb89a9-f996-4018-8b34-25e7f2306307",
+    "3_place_wet_rooftops": "02009b99-452b-4f8e-9313-7fb856f3f6d2",
+    "4_manga_p1": "7257dba5-bcd6-4d4d-80ac-71f2e2bd6fec",
+    "5_manga_p2": "b7844ab9-005d-40cd-bbec-63f31b257ea0",
+    "6_manga_p3": "d112ee81-2e23-4953-9caf-a8d1e67e1d4f",
+    "7_kick_to_camera": "0357b06e-268b-4d09-8ba9-848a30627b00",
+    "8_top_down_midair": "e2455d79-b099-4c5b-9fb5-21e24d512f44",
+    "9_hair_barrage_floor": "6af51529-d78c-4e06-927b-e5e93909231e",
+    "10_impact": "9375ac9e-c2c0-4dda-8f95-14c215bff087"
+  },
+  "step4": {
+    "draft_2_job": "e6734b14-4e76-4367-9a8a-7907ac4e0109",
+    "params": "480p, draft, 45 s, 16:9, director, refs_v5_textured 1-10",
+    "price_credits": 45
   }
 }

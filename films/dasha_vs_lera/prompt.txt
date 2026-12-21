@@ -1,6 +1,6 @@
 REFERENCES
 <<<image_1>>> is the reference sheet of DASHA. <<<image_2>>> is the reference sheet of LERA.
-<<<image_3>>> is the place: night rooftops above a red city, a rusty water tower on the LEFT, a dark steel tower on the RIGHT, a deep gap to the next building, a narrow street far below, a stadium with concert lights far away.
+<<<image_3>>> is the place: wet night rooftops above a red city, a rusty water tower on the LEFT, a dark steel tower on the RIGHT, a deep gap to the next building, a narrow street far below, a stadium with concert lights far away.
 <<<image_4>>> is manga page 1 (the ticket, the jump, the landing). <<<image_5>>> is manga page 2 (the fight and the chase). <<<image_6>>> is manga page 3 (the silence, the clash, the torn ticket).
 <<<image_7>>> is the key frame of the flying kick toward the camera. <<<image_8>>> is the key frame of the mid-air fight seen from straight above.
 <<<image_9>>> is the key frame of the hair barrage seen from the floor. <<<image_10>>> is the impact frame of the final clash.
@@ -8,10 +8,10 @@ The sheets are design reference only. They are never shown in the film. People a
 The manga pages are the storyboard: follow their panels for framing, angle and perspective, but the film is in full colour and never shows manga panels, borders or screentone.
 
 LOOK
-Serious adult dark-fantasy anime film, seinen style, hand-drawn, first frame to last, drawn exactly like the reference sheets. Every shot is drawn by the same hand: a rough confident ink line with varied weight, matte muted colours, two hard shadow tones, realistic proportions and faces, paper grain. No glossy shine, no plastic look. About seventy percent of every frame is deep shadow. Light comes from the red city below and the stadium beams. The brightest thing in the frame is always the strike. Colours: 70 percent black, 20 percent blood red and ember orange, 10 percent power colour. Dasha's power is red rose light. Lera's power is violet lightning. Effects are flat cel shapes: flat white and orange light, black rubble in front, flat grey smoke, speed lines, one-frame smears. Eyes narrow, of ordinary size. Never a 3D or CG look.
+Prestige adult dark-fantasy anime film, seinen style, hand-drawn, first frame to last, drawn exactly like the reference sheets. Every shot is drawn by the same hand: a rough confident ink line with varied weight, painted skin with real texture (fine pores, uneven tone, cool shadows), worn fabric, matte colours, two hard shadow tones, realistic proportions and faces, paper grain. Cinematic colour grade: desaturated, deep teal-black shadows, red-orange glow from below. No glossy shine, no plastic look. About seventy percent of every frame is deep shadow. The brightest thing in the frame is always the strike. Dasha's power is red rose light. Lera's power is violet lightning. Effects are flat cel shapes: flat white and orange light, black rubble in front, flat grey smoke, speed lines, one-frame smears. Light drizzle. Eyes narrow, of ordinary size. Never a 3D or CG look, never a photo.
 
 PERSPECTIVE
-Every shot has a strong, different angle: worm's-eye from the floor, top-down from high above, extreme foreshortening with a fist or a boot coming at the lens, low angles that make the tower and the gap huge. The street below always looks deep and dizzying. Neighbour shots never share the same angle or size.
+Every shot has a strong, different angle: worm's-eye from the floor, top-down from high above, extreme foreshortening with a boot or a hair spear coming at the lens, low angles that make the tower and the gap huge. The street below always looks deep and dizzying. Neighbour shots never share the same angle or size.
 
 STORY RULES
 1. A fantasy street fight, family-friendly. No blood, no wounds. Nobody is humiliated. 2. Both want one small paper concert ticket: red, with a black star graphic, no words on it. 3. It ends in a draw: the ticket tears in two and each one keeps a half. 4. Nobody speaks. No words at all.
@@ -21,7 +21,7 @@ DASHA: short black bob, black t-shirt with a pale blue skeleton print, black car
 LERA: extremely long straight black hair with a centre part, black sweater, light blue wide jeans, black boots, studded choker, belt chains. Her power: her long hair fires like whips and spears wrapped in violet lightning; her eyeliner turns into floating crescent blades of violet light; violet chains fly from her hands. She fights with her hair, her blades and her chains, never with plain fists.
 
 STAGING
-DASHA starts on the LEFT, LERA on the RIGHT, and each keeps her side in every exchange. The camera never crosses the line between them.
+DASHA is always on the LEFT of frame, LERA always on the RIGHT, in every shot. The camera never crosses the line between them.
 Each strike: a clear wind-up, then the hit, then a new situation. What is hit is thrown and slides. What breaks stays broken.
 The camera flies close and low like a drone and never stands still: it pushes in with the attack, whips after the arm, drops with the fall, spins around the clash.
 Hold, burst, hold: the only quiet moment is right before the peak.
@@ -29,8 +29,8 @@ Hold, burst, hold: the only quiet moment is right before the peak.
 SHOTS (times are absolute, counted from the first frame)
 0.0 to 2.5 s. Worm's-eye view from the street far below: the small red ticket flutters down between two rooftops, the camera rockets up after it. Wind howling.
 2.5 to 4.5 s. DASHA sprints and leaps from the LEFT rooftop, LERA leaps from the RIGHT, extreme foreshortening, their hands slap into each other just under the ticket.
-4.5 to 7.5 s. High angle, they spin in mid-air above the gap: red rose whip against violet-lightning hair whip, sparks. Both land hard on the rooftop, the concrete cracks.
-7.5 to 10.5 s. Worm's-eye view from the floor, as in <<<image_9>>>: LERA's hair fires a barrage of lightning whips down at the lens; DASHA rolls and flips backward between them, chips of concrete flying at the camera.
+4.5 to 7.5 s. High angle, they spin in mid-air above the gap: red rose whip against violet-lightning hair whip, sparks. Both land hard on the rooftop, the wet concrete cracks and splashes.
+7.5 to 10.5 s. Worm's-eye view from the floor, as in <<<image_9>>>: LERA's hair fires a barrage of lightning whips down at the lens; DASHA rolls and flips backward between them, water and concrete chips flying at the camera.
 10.5 to 12.5 s. Extreme foreshortening, as in <<<image_7>>>: DASHA's flying kick comes straight at the lens, rose vines spiralling around her leg. Small impact frame at 12 s.
 12.5 to 15.0 s. Close: LERA blocks the kick with two crossed crescent blades of violet light, sparks spray, she slides back.
 15.0 to 18.0 s. Violet chains fly from LERA's hands and wrap DASHA's arm; DASHA uses the pull to swing around and drop-kicks LERA into the legs of the water tower; the tower buckles and water bursts out.
@@ -38,16 +38,16 @@ SHOTS (times are absolute, counted from the first frame)
 21.0 to 24.0 s. Top-down view, as in <<<image_8>>>: both leap across the gap and fight in mid-air, the street with tiny car lights far below, the ticket tumbling between them.
 24.0 to 27.0 s. They land on the next rooftop and trade a fast flurry: vine whip, hair spear, block, counter, the camera spinning around them. A small impact frame at 26 s.
 27.0 to 30.0 s. Silence. Very wide and still: both stand far apart, breathing hard, the ticket slowly falling between them, the stadium beams far behind.
-30.0 to 32.5 s. Power-up. At 30 s the whole scene turns black and ice blue at once. Extreme close-ups: DASHA's eyes glow ice blue and her tattoos blaze; LERA's eyes glow violet and her hair rises like black flame.
-32.5 to 34.5 s. The peak. Both rush in and clash in the centre: DASHA's knee in rose vines against LERA's hair twisted into one lightning spear. At 33.5 s the impact frame, as in <<<image_10>>>: black and white with red, alternating for 8 frames, then full colour.
+30.0 to 32.5 s. Power-up. At 30 s the whole scene turns black and ice blue at once. Extreme close-ups: DASHA's eyes glow red and her tattoos blaze; LERA's eyes glow violet and her hair rises like black flame.
+32.5 to 34.5 s. The peak. Both rush in and clash in the centre: DASHA's knee in rose vines against LERA's hair twisted into one lightning spear. At 33.5 s the impact frame, as in <<<image_10>>>: black and white with red and violet, alternating for 8 frames, then full colour.
 34.5 to 38.0 s. A white shock wave and smoke sweep the roof. At 36 s the scene turns back to red at once. Both hands grab the ticket at the same moment and it tears cleanly in two.
 38.0 to 45.0 s. Wide shot. DASHA on the LEFT and LERA on the RIGHT each hold one half of the ticket and stare at it. LERA's hair is tangled in DASHA's rose vines. They look at each other and both burst out laughing.
 
 LIGHT
-Red-orange glow from the city below, white and violet beams from the stadium, cold black sky. From 30 to 36 s everything is black and ice blue, then red again at once.
+Red-orange glow from the city below, white and violet beams from the stadium, cold black sky, drizzle. From 30 to 36 s everything is black and ice blue, then red again at once.
 
 SOUND
-Wind howling. Boots on concrete. Whips cracking like wet rope pulled tight. Electric crackle for the violet lightning. Metal groaning as the tower buckles, a splash. Total silence before the power-up. A huge boom on the clash, paper tearing, then wind and laughter. Music: one continuous fast dark electronic anime score with heavy drums, silent from 27 to 32.5 s. No speech. No words.
+Wind howling, drizzle. Boots on wet concrete. Whips cracking like wet rope pulled tight. Electric crackle for the violet lightning. Metal groaning as the tower buckles, a splash. Total silence before the power-up. A huge boom on the clash, paper tearing, then wind and laughter. Music: one continuous fast dark electronic anime score with heavy drums, silent from 27 to 32.5 s. No speech. No words.
 
 LOCKS
 Exactly two people in the whole take: DASHA and LERA. DASHA on the LEFT, LERA on the RIGHT.
