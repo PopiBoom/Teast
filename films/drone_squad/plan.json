@@ -227,6 +227,14 @@
       "p2_mavic_view_harsh": {
         "id": "cb4596ec-b4d4-46e7-81b4-b8aa3b443ade",
         "note": "harsher: helmets off, more blood, snapped rifle; poses still similar to v1"
+      },
+      "p2_shell_tracking_v3": {
+        "id": "28cc6cdb-e5e8-44b7-ba9e-47d38f16065e",
+        "note": "no gun; 3/4 rear view, shell flies right almost level, layout still from v2"
+      },
+      "p2_mavic_view_clean": {
+        "id": "39d3e26b-288e-4194-a96f-6b28ef562b41",
+        "note": "harsh view without corner marks"
       }
     },
     "keyframes_price": 1.5,
