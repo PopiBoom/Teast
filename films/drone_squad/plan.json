@@ -489,6 +489,25 @@
         "look": "diagonal, cracked white, purple lightning, burning orange; red speed-line burst, FPV drone",
         "review": "spelling correct; first letter С has a doubled outline"
       }
+    },
+    "intro": {
+      "idea": "5 s aerial battle shot at slight angle + typewriter caption at bottom, no black band",
+      "caption": [
+        "СУМСКОЕ НАПРАВЛЕНИЕ",
+        "ГРУППА «АИДА»",
+        "ВЗВОД КОЛОВРАТА"
+      ],
+      "ref_a": {
+        "job_id": "dde50e47-233a-431c-a1d0-f81893d3f859",
+        "look": "30 deg tilt, horizon, column of modern armor on a road, two burning, artillery bursts, tracers"
+      },
+      "ref_b": {
+        "job_id": "e263b903-a5f1-46d5-a30a-c86a8ed3d76d",
+        "look": "higher view, ruined village crossroads, tanks between craters, one tank exploding, trenches with tiny soldiers, darker bottom"
+      },
+      "style_ref": "39d3e26b-288e-4194-a96f-6b28ef562b41",
+      "cost": 1,
+      "old_demo": "out/intro_typewriter.mp4 from part1_v2 14-20 s (rejected: wants own shot, no black band)"
     }
   }
 }
