@@ -64,5 +64,18 @@
       "grainy print texture: risograph / screen-print feel, ink grain, washed-out red haze, embers",
       "matte, no gloss, heavy dread; figures loom over the frame"
     ]
-  }
+  },
+  "step2_v2_jobs": {
+    "style_uploads": [
+      "801b5668-dcc4-4ecb-85d1-d61d2c1adac2",
+      "0339aa1d-fd62-4b59-a252-22db8e881d6d"
+    ],
+    "sheet_white": "1e1d9109-29ef-459b-85ff-20d44ca734a6",
+    "sheet_black": "73dd164b-9064-4c78-abb8-1fc327350028",
+    "sheet_hands": "1c032af7-d8e9-4292-800b-b1c3b02d3341",
+    "place_board": "4770bd63-b566-4a9e-8d8d-4daef98cf2f9",
+    "place_park": "4d0b8cea-bd30-471b-8c67-03627fabed04",
+    "cost": 2.5
+  },
+  "step2_v2_review": "red palette works; hands, board, park good; creatures keep outlines but still read as a tidy catalogue, less dread and grain than the style pictures; black pawn still a bit shiny"
 }
