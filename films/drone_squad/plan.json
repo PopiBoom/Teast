@@ -419,6 +419,13 @@
         "status": "completed",
         "cost": 45,
         "review": "good: FPV flight is one continuous third-person take from trench to breech; crew modern (digital camo, modern helmets); crew visible at the gun on approach; gunners react; red strike; explosion; black last second works (3 at 44.3 s); KAI eyes no glasses. wrong (user): extra shot 14-16 s of bodies thrown and dropping is not wanted, keep v7 version; still no bodies after the blast (4th time); gunners leap abruptly without first noticing. also: red freeze silhouettes changed from ref. not checked: sound, voices, motion."
+      },
+      "part2_v9": {
+        "job_id": "b3d92eaf-c46c-4cc1-b9ae-1395688b2b69",
+        "prompt": "prompt_part2.txt",
+        "refs": "refs_plan.part2_v7",
+        "status": "submitted",
+        "cost": 45
       }
     }
   }
