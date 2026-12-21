@@ -19,7 +19,7 @@
   ],
   "step3": {
     "prompt_file": "prompt.txt",
-    "preflight": "PASS (warn: music on purpose)",
+    "preflight": "PASS, 15 timed lines (warn: music on purpose)",
     "draft_params": {
       "model": "kling_4_5_preview",
       "resolution": "480p",
@@ -49,22 +49,37 @@
       "kf4_block_v1_swords_rejected": "1cbe687b-e12b-4525-96df-b8b8ce3e366c"
     }
   },
-  "refs_v3_serious": {
-    "1_sheet_dasha": "3233dfa6-81a6-4933-8ac2-3a4657f2b05e",
-    "2_sheet_lera": "82ff6d76-79dc-45a3-9795-440dad4fcad6",
-    "3_place_rooftop_crystal": "9b46dd01-cc64-4b17-8158-3803f5066e8b",
-    "4_first_contact": "e29390e6-f88f-43e8-bf37-fc335474fecf",
-    "5_water_tower": "b78c09bc-f976-4fea-a41c-3971b5fbb26d",
-    "6_chains": "6c73b2dc-6614-41fc-8d17-fee1a25d240a",
-    "7_block_light_blades": "10dd222c-84b8-4a74-b665-57753c929aad",
-    "8_silence": "a863a207-1952-4fb5-9b49-6cffaa8c8ae7",
-    "9_god_mode_eyes": "2a6a1296-0cff-424f-9949-c34d7bb7e57d",
-    "10_impact": "0a1df0fb-b52e-4f98-a45f-404938d34340"
+  "v3_crystal_story_rejected": {
+    "refs": {
+      "1_sheet_dasha": "3233dfa6-81a6-4933-8ac2-3a4657f2b05e",
+      "2_sheet_lera": "82ff6d76-79dc-45a3-9795-440dad4fcad6",
+      "3_place_rooftop_crystal": "9b46dd01-cc64-4b17-8158-3803f5066e8b",
+      "4_first_contact": "e29390e6-f88f-43e8-bf37-fc335474fecf",
+      "5_water_tower": "b78c09bc-f976-4fea-a41c-3971b5fbb26d",
+      "6_chains": "6c73b2dc-6614-41fc-8d17-fee1a25d240a",
+      "7_block_light_blades": "10dd222c-84b8-4a74-b665-57753c929aad",
+      "8_silence": "a863a207-1952-4fb5-9b49-6cffaa8c8ae7",
+      "9_god_mode_eyes": "2a6a1296-0cff-424f-9949-c34d7bb7e57d",
+      "10_impact": "0a1df0fb-b52e-4f98-a45f-404938d34340"
+    },
+    "draft": {
+      "draft_1_job": "2256a7cf-74dd-47eb-8b17-159f7a4b4864",
+      "params": "480p, draft, 45 s, 16:9, director, refs_v3_serious 1-10",
+      "price_credits": 45,
+      "draft_1_status": "done, 44.5 s, 848x480, with audio; reviewed by frames only"
+    }
   },
-  "step4": {
-    "draft_1_job": "2256a7cf-74dd-47eb-8b17-159f7a4b4864",
-    "params": "480p, draft, 45 s, 16:9, director, refs_v3_serious 1-10",
-    "price_credits": 45,
-    "draft_1_status": "done, 44.5 s, 848x480, with audio; reviewed by frames only"
+  "story": "v4: fight for a concert ticket, no crystal, no dialogue, more fights, strong perspective, manga pages as storyboard",
+  "refs_v4": {
+    "1_sheet_dasha": "b8562bf1-5393-4b6a-ad52-c2c16ae1b4b2",
+    "2_sheet_lera": "ccd3e286-f60d-4620-9169-7416181a2972",
+    "3_place_rooftops_stadium": "cf44c996-0984-444a-a863-253281ada1fa",
+    "4_manga_p1_ticket": "f28a70fb-ba0f-4ae1-beb8-ed7b30ff2233",
+    "5_manga_p2_fight": "70da1796-b8e8-4541-b968-57f47b042fc4",
+    "6_manga_p3_climax": "6a7dbf82-e5d5-4276-8d4a-9a53deb4be74",
+    "7_kick_to_camera": "acc4cac5-9dd4-40ad-8568-91612a9a8468",
+    "8_top_down_midair": "b89cf884-efab-473e-8cf1-3d7967085666",
+    "9_hair_barrage_low": "88876abc-e15e-49fa-a972-05a75e010b59",
+    "10_impact": "33507c1f-6c36-48a4-b5e3-695277932217"
   }
 }
