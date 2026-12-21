@@ -458,8 +458,9 @@
         "job_id": "687dacc7-909d-4d35-9ded-700c532ceacb",
         "prompt": "prompt_part2.txt",
         "refs": "refs_plan.part2_v7",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "Weaker than v11b. 3 bodies visible at 17-19 s but small and scattered; evac stretcher small, carriers hard to read; commander far in the doorway; FPV speed lines faint, drone tumbles/hovers beside the gun around 31-33 s (loses speed); hits the breech from behind. Last second black. not chosen."
       },
       "part2_v11b": {
         "job_id": "aab31b9b-7ad4-48d2-9263-f2e88bd95131",
