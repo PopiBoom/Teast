@@ -174,9 +174,39 @@
       "p2_red_freeze": "113b7105-9b38-461d-abf1-29772dab0671",
       "p1_crater_v2": "8f856272-5e79-4a7c-8211-9ae47358c5ae",
       "p2_shell_flight": "6451f67d-b845-46b9-8208-0b8a669163c2",
-      "p2_red_freeze_v2": "cd4ff671-0093-41f7-9318-b714438a2b59"
+      "p2_red_freeze_v2": "cd4ff671-0093-41f7-9318-b714438a2b59",
+      "p1_crater_v3_topdown": "9b9c4b2f-6a70-4c48-a8a9-a7a689e26ca5",
+      "p1_horrors_village": "041ddcfd-7b02-4e55-b04f-b598454c7d0c",
+      "p2_final_dugout": "a0cc46f5-1e27-4dc5-b6aa-4fa495e94a9d"
     },
     "keyframes_price": 1.5,
-    "keyframes_v2_price": 1.5
+    "keyframes_v2_price": 1.5,
+    "keyframes_v3_price": 1.5,
+    "refs_plan": {
+      "part1": [
+        "KAI",
+        "REN",
+        "GORO",
+        "drone_yellow",
+        "dugout_key",
+        "storyboard_p1",
+        "green_slam",
+        "p1_crater_v3_topdown",
+        "p1_horrors_village",
+        "battlefield (optional)"
+      ],
+      "part2": [
+        "KAI",
+        "REN",
+        "GORO",
+        "drone_yellow",
+        "storyboard_p2",
+        "p2_evac_topdown",
+        "p2_shell_flight",
+        "p2_red_freeze_v2",
+        "p2_final_dugout",
+        "dugout_key"
+      ]
+    }
   }
 }
