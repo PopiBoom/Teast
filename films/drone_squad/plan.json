@@ -204,9 +204,10 @@
       "p2_dugout_three_goggles": "3582d93a-8f5d-48df-81ee-a0205301124f",
       "p2_howitzer_firing": "820cb247-2c52-484e-a282-f302932d3c07",
       "p2_howitzer_crew": "964ef444-6aa8-4ad8-9019-658cc7817cdd",
-      "p2_shrapnel_red": "f30abeda-aeac-4f0f-9489-539417698ed4",
+      "p2_shrapnel_red": "18a78c18-fbbf-4121-8314-261dae052d49",
       "p2_howitzer_firing_note": "820cb247 has no crew; replaced by 956e37c5",
-      "p2_howitzer_crew_wrong_front": "956e37c5-7ed5-4181-a10f-0fa5a22910f7"
+      "p2_howitzer_crew_wrong_front": "956e37c5-7ed5-4181-a10f-0fa5a22910f7",
+      "p2_shrapnel_red_side_old": "f30abeda-aeac-4f0f-9489-539417698ed4"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -229,7 +230,7 @@
         "REN",
         "GORO",
         "p2_dugout_three_goggles",
-        "p2_evac_three_soldiers",
+        "p2_fpv_strike (POV barrel at camera)",
         "p2_shell_flight",
         "p2_red_freeze_v2",
         "p2_fpv_chase",
