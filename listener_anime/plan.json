@@ -44,7 +44,18 @@
       "refs": 10
     }
   ],
-  "jobs": [],
+  "jobs": [
+    {
+      "name": "draft_1",
+      "job_id": "a8ca8cdb-9ef2-4965-a1a2-1228af5c81dd",
+      "prompt": "prompt.txt",
+      "seconds": 45,
+      "aspect": "16:9",
+      "resolution": "480p",
+      "prompt_mode": "director",
+      "credits": 45
+    }
+  ],
   "sheets_v1": [
     {
       "name": "kai",
