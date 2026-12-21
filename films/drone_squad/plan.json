@@ -304,6 +304,12 @@
         "price": 45,
         "changes": "no Mavic flight home, no Mavic loss; 3 in dugout with goggles; FPV 26-36 s: chase, head-on at barrel, around the side, into the breech from behind; red shrapnel freeze on crew; ammo explosion; Ren lifts goggles",
         "result": "FAILED at 16:49 ('Something went wrong'), 45 credits refunded. Likely filter on shrapnel killing the enemy crew wording/ref."
+      },
+      "part2_v5b": {
+        "job": "48796dfe-e821-4b60-aa9e-82e9d6c1ff72",
+        "mode": "precision",
+        "price": 45,
+        "changes": "v5 retry with softened wording: no 'kills', blast throws crew back, debris instead of shrapnel striking"
       }
     }
   }
