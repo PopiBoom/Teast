@@ -2,17 +2,55 @@
   "title": "The Listener",
   "story": "A lone miner KAI vs THE LISTENER, an original blind cave giant that hunts by sound, fires sound rings, kills light, bursts from the ground. Silence, defeat, rage, white aura, silent strike into the chest core, then dozens of heartbeats answer from the dark.",
   "note": "User asked for characters from an existing game; declined. Original characters only; reference used for style only.",
-  "defaults": {"seconds": 45, "aspect": "16:9"},
-  "user_reference": {"strip": "reference/user_ref_strip.jpg", "length_s": 49, "cuts": "~45",
-    "what_makes_it_good": ["modern TV anime, bold thick line, saturated colour, sunlit painted backgrounds",
+  "defaults": {
+    "seconds": 45,
+    "aspect": "16:9"
+  },
+  "user_reference": {
+    "strip": "reference/user_ref_strip.jpg",
+    "length_s": 49,
+    "cuts": "~45",
+    "what_makes_it_good": [
+      "modern TV anime, bold thick line, saturated colour, sunlit painted backgrounds",
       "rugged muscular scarred hero, bandaged hands, extreme close-ups of eye and gritted teeth",
       "ink-like shadow enemy dripping particles, glowing eyes",
       "impact frames: inverted black/white, silhouettes on flat colour, white burst frames",
       "location changes every few seconds",
-      "arc: beaten, weapon lost, rage with blood on teeth, white aura, glowing eyes, final strike, army on the horizon, grin"]},
+      "arc: beaten, weapon lost, rage with blood on teeth, white aura, glowing eyes, final strike, army on the horizon, grin"
+    ]
+  },
   "sheets": [
-    {"name": "kai", "job_id": "f17e64ab-64fd-4775-9f7b-46522ac91193"},
-    {"name": "listener", "job_id": "701affbe-ecde-4c2f-9abf-1f4d92dfde8e"},
-    {"name": "cave", "job_id": "312bbccb-f7fd-49bd-b821-fa6562bbdae9"}],
-  "prompts": [], "jobs": []
+    {
+      "name": "kai",
+      "file": "sheets/1_kai.png",
+      "job_id": "8922445e-09b1-4aa7-9ec8-1e9bfa9819fe"
+    },
+    {
+      "name": "listener",
+      "file": "sheets/2_listener.png",
+      "job_id": "a09b6eb1-4b5a-479a-b186-c8a2ef933ad5"
+    },
+    {
+      "name": "cave",
+      "file": "sheets/3_cave.png",
+      "job_id": "7d93bdd5-f68c-4076-a277-678439ab94aa"
+    }
+  ],
+  "prompts": [],
+  "jobs": [],
+  "sheets_v1": [
+    {
+      "name": "kai",
+      "job_id": "f17e64ab-64fd-4775-9f7b-46522ac91193"
+    },
+    {
+      "name": "listener",
+      "job_id": "701affbe-ecde-4c2f-9abf-1f4d92dfde8e"
+    },
+    {
+      "name": "cave",
+      "job_id": "312bbccb-f7fd-49bd-b821-fa6562bbdae9"
+    }
+  ],
+  "credits_images": 4.5
 }
