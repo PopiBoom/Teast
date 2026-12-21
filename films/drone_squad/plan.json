@@ -424,8 +424,9 @@
         "job_id": "b3d92eaf-c46c-4cc1-b9ae-1395688b2b69",
         "prompt": "prompt_part2.txt",
         "refs": "refs_plan.part2_v7",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "best so far. good: evac of 3 close; shell falls vertically; no bodies-falling shot, roar with smoke; Mavic view of a huge smoke cloud with fire and a red stain, nothing visible inside; KAI eyes; dugout all three, REN boxy headset; FPV one continuous third-person take: trench, wire, head-on, gun fires ring flash, wide arc out across the field, turn and long run-up from behind, crew at the gun, one leaps aside, dive into breech; red strike with silhouettes mid-leap; explosion; REN lifts headset; black last second works. wrong: red freeze 9-14 s drawn as blobby splatter, not like ref; at ~31 s the drone passes close to one soldier at the netting before the arc; the 'notice' beat is short, mostly they just leap; KAI sits on the floor. not checked: sound, voices, motion."
       }
     }
   }
