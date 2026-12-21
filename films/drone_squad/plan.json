@@ -251,6 +251,10 @@
       "p2_dugout_fpv_headset": {
         "id": "ca5bb837-c199-4fe0-b98e-c87a5546337a",
         "note": "REN pulls on boxy FPV headset, KAI without glasses, GORO in doorway"
+      },
+      "p2_fpv_thirdperson_headon": {
+        "id": "7dd60be6-99c3-40fd-809b-e5055b402ba8",
+        "note": "chase cam behind FPV drone, howitzer ahead under net, barrel toward drone"
       }
     },
     "keyframes_price": 1.5,
@@ -302,7 +306,7 @@
         "cd4ff671-0093-41f7-9318-b714438a2b59",
         "cfcf5886-b221-4658-94bb-e2948903a1ae",
         "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
-        "62674783-b765-417a-846a-1918989239a1",
+        "7dd60be6-99c3-40fd-809b-e5055b402ba8",
         "964ef444-6aa8-4ad8-9019-658cc7817cdd",
         "18a78c18-fbbf-4121-8314-261dae052d49"
       ]
