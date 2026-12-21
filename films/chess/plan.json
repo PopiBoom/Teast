@@ -77,5 +77,19 @@
     "place_park": "4d0b8cea-bd30-471b-8c67-03627fabed04",
     "cost": 2.5
   },
-  "step2_v2_review": "red palette works; hands, board, park good; creatures keep outlines but still read as a tidy catalogue, less dread and grain than the style pictures; black pawn still a bit shiny"
+  "step2_v2_review": "red palette works; hands, board, park good; creatures keep outlines but still read as a tidy catalogue, less dread and grain than the style pictures; black pawn still a bit shiny",
+  "step2_v3_jobs": {
+    "sheet_white": "cf27b61a-eb11-4d44-a635-93f6347cb396",
+    "sheet_black": "e09cf4d7-072b-4705-8f1a-c27d60fff204",
+    "failed_retried": "90981df1-7255-4547-ba2b-44652a298029",
+    "cost": 1
+  },
+  "step2_v3_review": "more teeth, drips, darker; still a tidy sheet layout by nature; dread to come from key frames in step 3 (low angles, looming masses, red-silhouette cuts)",
+  "final_refs_so_far": {
+    "white": "cf27b61a-eb11-4d44-a635-93f6347cb396",
+    "black": "e09cf4d7-072b-4705-8f1a-c27d60fff204",
+    "hands": "1c032af7-d8e9-4292-800b-b1c3b02d3341",
+    "board": "4770bd63-b566-4a9e-8d8d-4daef98cf2f9",
+    "park": "4d0b8cea-bd30-471b-8c67-03627fabed04"
+  }
 }
