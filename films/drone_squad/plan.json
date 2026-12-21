@@ -142,5 +142,18 @@
     "director": "close-ups match storyboard well; 2 green slams with yellow drone; negative frame + static screen + black; finale scratched drone. Issues: drone looks flat on ground in panorama and missing 20-23 s; explosion orange not red slam; returning drone looks undamaged; Kai tense not relieved.",
     "precision": "red-orange slam at 31 s with yellow drone; drone visibly scorched after the blast; green slam with tank silhouette; Kai holds the battered drone in finale. Issues: odd shot at 9 s with the drone held up to Ren's face; drone missing 20-23 s; no negative frame, no static on the screen; returning drone tiny in doorway.",
     "not_checked": "sound, Japanese voices, motion"
+  },
+  "step4_draft2": {
+    "job": "f1346759-81f5-4530-8c90-0f7c0a5d1285",
+    "mode": "precision",
+    "price": 45,
+    "changes": [
+      "drone never near Ren's face",
+      "drone flying in frame through the whole panorama",
+      "more combat 15-31 s",
+      "negative frames and static on the controller screen",
+      "bigger damaged drone on return",
+      "Kai smiles in relief"
+    ]
   }
 }
