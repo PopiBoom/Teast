@@ -1,0 +1,18 @@
+{
+  "title": "chess (working title)",
+  "step1": {
+    "theme": "connected to chess",
+    "style_reference": "user clip, 49 s, 1080x608 (not stored in repo)",
+    "style_notes": [
+      "cinematic TV-anime fight, clean thin line, realistic proportions, calm cold faces",
+      "two colour acts: warm golden-orange autumn (red gates, falling leaves, sun haze) then deep navy-blue stormy night",
+      "painterly smoky backgrounds, big dust and debris clouds, soft volumetric light",
+      "one glowing power colour per side: golden chains and light beams vs cyan lightning",
+      "sparks and light streaks, high-contrast impact frame: cyan burst on black",
+      "camera: extreme close-ups of eyes and hands, then huge wide shots with tiny figures; fast whips and smears",
+      "rhythm: calm face, sudden explosion, silence, bigger explosion"
+    ],
+    "not_to_copy": "characters and designs from the clip belong to an existing anime; only the look is used",
+    "defaults": "30 s, 16:9, one take unless the user says otherwise"
+  }
+}
