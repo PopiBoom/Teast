@@ -41,5 +41,16 @@
       "IRIS sheet"
     ],
     "price": "nano_banana_3, 6 pictures x 0.5 = 3 credits"
-  }
+  },
+  "step2_jobs": {
+    "sheet_white": "249235a2-d759-4c54-a6ef-81b830a7418f",
+    "sheet_black": "59fb47c0-3c26-44af-a66e-00ee1c1fce18",
+    "place_board": "79c795af-8585-4da8-be4d-afe33326a70a",
+    "place_park": "2f872d96-faa9-414a-b51e-ac02467c5b4f",
+    "sheet_ren": "59c912b8-d137-4692-a851-0ce63bd699d1",
+    "sheet_iris": "f221df23-f29e-4020-903c-b8601450665b",
+    "cost": 3
+  },
+  "step2_review": "species sheets strong, silhouettes read as chess pieces; board good; park good; REN and IRIS sheets cleaner and flatter than the reference look",
+  "step3_wishes": "blood splashes (stylized, on creatures); cuts where the background turns flat red and figures become black silhouettes; very high-budget look"
 }
