@@ -219,6 +219,14 @@
       "p2_fpv_fast": {
         "id": "67e4927b-4e72-4b14-8422-d7f0b6f8b3c9",
         "note": "X-frame FPV chase, speed lines, mud spray, howitzer under net ahead"
+      },
+      "p2_shell_tracking_v2": {
+        "id": "493c0d1a-d904-452e-9c54-a455659bedc2",
+        "note": "shell flies away from the gun, trail leads back to the muzzle flash"
+      },
+      "p2_mavic_view_harsh": {
+        "id": "cb4596ec-b4d4-46e7-81b4-b8aa3b443ade",
+        "note": "harsher: helmets off, more blood, snapped rifle; poses still similar to v1"
       }
     },
     "keyframes_price": 1.5,
