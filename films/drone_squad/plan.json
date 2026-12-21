@@ -432,24 +432,27 @@
         "job_id": "ae79b350-5e96-43a8-92bb-9a874413ba79",
         "prompt": "prompt_part2.txt",
         "refs": "refs_plan.part2_v7",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "chosen take. good: wounded on stretcher with red legs; shell vertical; red freeze 3 silhouettes; blast cloud; dugout all three; FPV starts already flying, white speed lines, one take, wide arc high and back, run-up from rear, crew at breech; red strike; explosion; REN lifts headset; black end. wrong: drone appears to fly into the breech hole as if tiny; red freeze not like ref. cut: bodies insert spliced at 16-19 s -> out/part2_v10_cut.mp4. not checked: sound, voices, motion."
       },
       "part2_bodies_insert": {
         "job_id": "db924152-80df-44b9-83cf-bfed4f072fb3",
         "prompt": "prompt_part2_bodies_insert.txt",
         "start_image": "cfcf5886-b221-4658-94bb-e2948903a1ae",
         "seconds": 4,
-        "status": "submitted",
+        "status": "completed",
         "cost": 4,
-        "use": "replace 16-19 s in the edit"
+        "use": "replace 16-19 s in the edit",
+        "review": "3 still bodies in blood as in ref, smoke moves; spliced into v10 at 16-19 s."
       },
       "part2_v10b": {
         "job_id": "e14e3a80-dbd2-4ff1-94c6-c9f5b179640b",
         "prompt": "prompt_part2.txt (same as v10)",
         "refs": "refs_plan.part2_v7",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "wounded clearer; but drone passes close by the wheel and crew, no wide arc; red strike muddy. not chosen."
       }
     }
   }
