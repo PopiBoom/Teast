@@ -186,9 +186,15 @@
         "v2_sky_5_props": "779662f1-3c3b-426f-8e11-922fbf13d43e",
         "v3_edit_4_props": "a41113f7-9dcc-4b3f-8c66-9efaaa66fb0a"
       },
-      "p1_wound_green_slam": "36c3aefb-0a83-4451-a9f1-77c8eef236ba",
+      "p1_wound_green_slam": "d169229a-a06d-427a-aebd-195c2c809b2c",
       "p1_crater_v4_strict_topdown": "4aacef9c-9b50-4e10-9917-8509cccc5cab",
-      "p2_evac_three_soldiers": "77bed74b-1535-411d-977b-728cc724458d"
+      "p2_evac_three_soldiers": "a470ef2c-a257-422f-8e76-296be892f352",
+      "p1_crater_v5_dark_topdown": "aa2841cd-fc4b-4156-831a-81394f74b1f7",
+      "obsolete_clean_style": {
+        "wound": "36c3aefb-0a83-4451-a9f1-77c8eef236ba",
+        "crater_v4": "4aacef9c-9b50-4e10-9917-8509cccc5cab",
+        "evac": "77bed74b-1535-411d-977b-728cc724458d"
+      }
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -202,7 +208,7 @@
         "dugout_key",
         "storyboard_p1",
         "p1_wound_green_slam",
-        "p1_crater_v4_strict_topdown",
+        "p1_crater_v5_dark_topdown",
         "p1_horrors_village",
         "battlefield"
       ],
@@ -233,6 +239,6 @@
       "blood red": "death (shell freeze)",
       "black-and-white negative": "drone destruction"
     },
-    "notes_v4": "crater v4 wounded looks like GORO (beard, red scarf) - prompt must say the wounded is an unknown soldier, not GORO; red negative 2955a31f not used"
+    "notes_v4": "v5 frames drawn with only dark style refs (village 041ddcfd + red freeze cd4ff671), no character sheets: one camera per frame, people seen from the same angle; wounded is young, no beard, not GORO"
   }
 }
