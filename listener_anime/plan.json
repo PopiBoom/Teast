@@ -123,5 +123,20 @@
       "job_id": "aaa05473-816a-4f4e-aa27-d0fa7931ea26",
       "note": "redrawn with a featureless egg head; old eb5acf46 in 10_listening_old.png not used"
     }
-  ]
+  ],
+  "manga_pages": [
+    {
+      "file": "manga/page_1.png",
+      "job_id": "59d25f12-abe4-4b7c-aee9-04a344ace94f"
+    },
+    {
+      "file": "manga/page_2.png",
+      "job_id": "a65ae093-a063-42c1-b0f5-c493a14f674c"
+    },
+    {
+      "file": "manga/page_3.png",
+      "job_id": "228049a9-b9b3-406b-b821-f4d14719ab70"
+    }
+  ],
+  "manga_note": "gpt_image_2_6, 3 credits, user's 2nd reference (manga to anime promo) for format only"
 }
