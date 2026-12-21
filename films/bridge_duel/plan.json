@@ -77,5 +77,11 @@
     ],
     "preflight": "PASS",
     "draft_price": 45
+  },
+  "step4_drafts": {
+    "director": "f3f13494-c9ab-489f-886d-a119fb9f5db8",
+    "precision": "cbda395f-359d-4982-8dfa-01144c618f2c",
+    "resolution": "480p",
+    "price_each": 45
   }
 }
