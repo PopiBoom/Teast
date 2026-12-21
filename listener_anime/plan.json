@@ -36,7 +36,14 @@
       "job_id": "7d93bdd5-f68c-4076-a277-678439ab94aa"
     }
   ],
-  "prompts": [],
+  "prompts": [
+    {
+      "name": "v1",
+      "file": "prompt.txt",
+      "seconds": 45,
+      "refs": 7
+    }
+  ],
   "jobs": [],
   "sheets_v1": [
     {
@@ -52,5 +59,28 @@
       "job_id": "312bbccb-f7fd-49bd-b821-fa6562bbdae9"
     }
   ],
-  "credits_images": 4.5
+  "credits_images": 7.5,
+  "keyframes": [
+    {
+      "name": "impact_bw",
+      "file": "keyframes/4_impact_bw.png",
+      "job_id": "13909862-0cde-4512-a661-d53bb394beea"
+    },
+    {
+      "name": "silhouette",
+      "file": "keyframes/5_silhouette.png",
+      "job_id": "c514cf5f-c9c4-4e15-bbeb-39b24eb68334"
+    },
+    {
+      "name": "powerup",
+      "file": "keyframes/6_powerup.png",
+      "job_id": "82290f4f-4cfd-417c-908f-1d4201823d5b",
+      "note": "first try 42d0a3b0 failed"
+    },
+    {
+      "name": "army",
+      "file": "keyframes/7_army.png",
+      "job_id": "2fbdf8fa-e567-46c6-98c1-e8a6117b3051"
+    }
+  ]
 }
