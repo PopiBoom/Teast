@@ -1,0 +1,12 @@
+{
+  "title": "Meadow - three-way duel",
+  "format": {"aspect_ratio": "16:9", "seconds": 45, "shape": "cuts, many short shots"},
+  "story": "Three rivals fight each other on a green meadow, epic detailed fights, no winner decided by the user yet",
+  "characters": {
+    "BRAMBLE": "magenta spiky hair, glasses, freckles, burgundy jacket, olive scarf, cargo pants, boots; power: neon-pink crystal needles",
+    "KESTREL": "teal swept hair, blue hooded jacket, black tee, navy cargo pants, sneakers; power: super speed, teal afterimages and wind trails",
+    "VERSE": "lavender curly hair, long plum coat, lilac turtleneck, boots; a poet; power: a quill that writes glowing ink lines in the air that become blades, chains and walls (never readable letters)"
+  },
+  "style_ref": "user sheet: ink with hatching, low angle, tall lean figures, sharp freckled faces, muted burgundy/navy/plum with one neon power colour, dotted paper with grain",
+  "user_ref_file": "uploaded sheet image (not committed)"
+}
