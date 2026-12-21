@@ -97,6 +97,8 @@
   "step4": {
     "draft_2_job": "e6734b14-4e76-4367-9a8a-7907ac4e0109",
     "params": "480p, draft, 45 s, 16:9, director, refs_v5_textured 1-10",
-    "price_credits": 45
+    "price_credits": 45,
+    "draft_2_status": "done, 44.4 s, 848x480, with audio; reviewed by frames only",
+    "final_1080p_price": null
   }
 }
