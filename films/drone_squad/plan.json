@@ -266,13 +266,15 @@
         "job": "42d3750a-b3c7-4527-ab4d-0ec2d16adbcd",
         "mode": "precision",
         "price": 45,
-        "changes": "no tarp bodies, huge tank in village + tank shot, more firefight with hits, modern gear, drone high, bigger crater wounded"
+        "changes": "no tarp bodies, huge tank in village + tank shot, more firefight with hits, modern gear, drone high, bigger crater wounded",
+        "review": "good: no tarp bodies, modern firefight with muzzle flashes and bullet holes, green slam hit with silhouettes, drag and medic, drone high (dot in sky), dugout and Ren seated. wrong: village shows 3 small tanks from above, not one huge; 20 s tank looks WWII and that shot is glossy sepia, out of style; crater wounded still small. not checked: sound, voices, motion."
       },
       "part2_v2": {
         "job": "c4c1a2d2-4a3c-4bbb-b3fc-75266376f023",
         "mode": "precision",
         "price": 45,
-        "changes": "shell close-up, all three dead and still, radio 全員、戦死, big destruction framed like blast ref, pure black end"
+        "changes": "shell close-up, all three dead and still, radio 全員、戦死, big destruction framed like blast ref, pure black end",
+        "review": "good: evac from above, Ren shouts seated, blood-red freeze with silhouettes, Kai eyes, radio close-up, Goro takes helmet off, Kai sweating, dugout entrance, drone big in frame then negative, yellow shards, glitch, static, pure black 42-45 s (measured). wrong: 8-10 s shell still a tiny dot in empty sky; 14-16 s three bodies not readable, only red stains in a crater; 26-29 s drone flies low over craters; destruction lasts about 1 s. not checked: sound, voices, motion."
       }
     }
   }
