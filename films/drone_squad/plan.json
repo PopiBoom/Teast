@@ -179,7 +179,8 @@
       "p2_red_freeze_v2": "cd4ff671-0093-41f7-9318-b714438a2b59",
       "p1_crater_v3_topdown": "9b9c4b2f-6a70-4c48-a8a9-a7a689e26ca5",
       "p1_horrors_village": "041ddcfd-7b02-4e55-b04f-b598454c7d0c",
-      "p2_final_dugout": "a0cc46f5-1e27-4dc5-b6aa-4fa495e94a9d"
+      "p2_final_dugout": "a0cc46f5-1e27-4dc5-b6aa-4fa495e94a9d",
+      "p2_drone_blast": "c5cd57e9-f0a9-49f3-a89d-6ac7290dfdad"
     },
     "keyframes_price": 1.5,
     "keyframes_v2_price": 1.5,
@@ -206,9 +207,15 @@
         "p2_evac_topdown",
         "p2_shell_flight",
         "p2_red_freeze_v2",
-        "p2_final_dugout",
+        "p2_drone_blast",
         "dugout_key"
       ]
-    }
+    },
+    "keyframes_obsolete": [
+      "p1_crater_topdown",
+      "p2_red_freeze",
+      "p1_crater_v2",
+      "p2_final_dugout (drone does not return)"
+    ]
   }
 }
