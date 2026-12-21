@@ -465,8 +465,9 @@
         "job_id": "aab31b9b-7ad4-48d2-9263-f2e88bd95131",
         "prompt": "prompt_part2.txt (same as v11)",
         "refs": "refs_plan.part2_v7",
-        "status": "submitted",
-        "cost": 45
+        "status": "completed",
+        "cost": 45,
+        "review": "BEST so far. 3 evac + wounded with bloody legs; vertical shell; old red freeze; at 16.5-19 s smoke clears to THREE bodies lying in blood (top-down) inside the main video; dugout all three; FPV one continuous third-person take, starts at speed, under camo net, run-up from behind, hits the breech between the crew, no slow-mo, no leap; red strike, fire, headset lift, last second black (3.3). Minus: speed lines look grey/dark on the light sky rather than clearly white; the gun fires with a big flash at ~29 s."
       }
     }
   }
