@@ -617,6 +617,42 @@
           "changes": "shell shock through GORO's eyes, REN keeps headset, enemy close in smoke, jet from behind high and very fast"
         }
       }
+    },
+    "part4": {
+      "title": "Ястреб",
+      "rules": [
+        "everything in motion: no negative, no freeze frames, no silence pauses",
+        "enemy black, ours green only in the trench",
+        "cannon run is seen through the pilot's eyes from the cockpit",
+        "jet is damaged but goes in once more"
+      ],
+      "shots": [
+        "0-2 GORO throws his head up, shouts into the radio: やれ！",
+        "2-5 KAI marks the column on the quadcopter screen: 座標、送る！",
+        "5-7 cockpit, pilot: 目標、捕捉！",
+        "7-12 guided missile, one chase shot into the lead vehicle",
+        "12-14 camera flies through the fireball",
+        "14-18 dozens of bombs fall past the camera",
+        "18-23 wall of explosions across the field",
+        "23-28 missile launched at the jet, barrel roll, flares, near hit on the wing",
+        "28-30 trench: enemies climb to the sandbags, KAI: まだ来る！",
+        "30-34 damaged smoking jet rolls into a dive, camera flies into the cockpit, pilot: 伏せろ！",
+        "34-43 pilot's eyes: ring sight, nose cannon, line of blasts along the parapet",
+        "43-45 pull up over the trench, cut at full speed"
+      ],
+      "keyframes": {
+        "1_radio": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1",
+        "2_screen": "f332d9c2-5082-46bf-8084-13e7b37e6b1d",
+        "3_missile": "48c98067-1f34-4fa2-866e-57639b9bf3c6",
+        "4_fireball": "3b609ffa-0247-4d4e-9923-4a3fd0c81a25",
+        "5_bombs": "4303040b-9f4d-4a1c-82d5-4cb750ddacfb",
+        "6_wall": "28e6f87d-27dc-4f27-aa1f-0eac7e9b2913",
+        "7_flares": "6204ba77-adbf-4cfc-aefb-85984cdc2ca1",
+        "8_pilot": "3be669ad-c7e5-45ca-8a47-2cc9cc58e308",
+        "9_cockpit_gun": "6b58954c-5276-4edb-a649-ab0127871b7e",
+        "10_damaged_dive": "0d4f57ea-dd8a-41de-af57-a12562a34b1f"
+      },
+      "keyframes_cost": 5.0
     }
   }
 }
