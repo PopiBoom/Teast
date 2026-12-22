@@ -538,7 +538,8 @@
         "enemy only in front, not a circle; wider shot",
         "AK-74 for the squad",
         "REN (Бледный) sits in the FPV headset",
-        "frame 1 more believable: sparse enemy, some prone, some wounded"
+        "frame 1 more believable: sparse enemy, some prone, some wounded",
+        "enemy in dark charcoal grey uniforms and vehicles, squad stays in green camouflage"
       ],
       "effects": [
         "split screen eyes",
@@ -547,7 +548,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 8.5,
+      "keyframes_cost": 10.0,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -563,13 +564,17 @@
       "keyframes": {
         "2_eyes": "905ce0de-e068-41c8-859c-983bd81feea1",
         "3_trench": "3d614178-7e47-4e79-ba97-1cbdfbd2048d",
-        "4_fpv": "a32d9f21-06c2-4178-a5e2-c78adca327f9",
-        "5_ink": "d7f76655-fd0b-460a-a6c0-046e85e6ed3a",
+        "4_fpv": "d5df6913-c7d7-4f5a-adc3-62bd8c548911",
+        "5_ink": "75e225b3-9b00-4d59-b4e3-5d7aac388179",
         "6_sketch": "ab6dcfd3-3978-4fee-8a85-beaa037710a7",
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
         "8_laststand": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
         "9_jet": "53f1a5af-e2bf-446c-a4ef-56553c08f45b",
-        "1_front": "8f95c341-5d94-45d5-b91d-63720eb35ba6"
+        "1_front": {
+          "local": "out/p3_1_front_v5.png",
+          "base_job": "561201cc-677f-401b-9bc6-f42ab7cee1ed",
+          "note": "infantry recoloured locally; MUST be uploaded (media_upload) before use as a Kling ref"
+        }
       },
       "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest",
       "keyframe_1_history": {
