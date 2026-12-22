@@ -606,6 +606,15 @@
           "cost": 45,
           "status": "completed",
           "review": "strong first take. good: enemy black, facing us, nobody of ours on the field; split-screen eyes; trench fight, REN in headset; FPV one take, white lines; ink strike; turret flies up spinning; sketch frame; burning eyes; radio with GORO's head down; ends on jet postcard, no black. wrong: REN has NO headset 28-34 s; approaching enemy silhouettes at 30-34 s barely visible; postcard has a paper border; jet arrives small and only fills the frame at 43 s."
+        },
+        "part3_v2": {
+          "job_id": "6a7b5522-56d7-4a4b-b8aa-176eb1d5496c",
+          "prompt": "prompt_part3.txt",
+          "mode": "precision",
+          "res": "480p draft",
+          "cost": 45,
+          "status": "submitted",
+          "changes": "shell shock through GORO's eyes, REN keeps headset, enemy close in smoke, jet from behind high and very fast"
         }
       }
     }
