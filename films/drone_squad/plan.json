@@ -646,7 +646,8 @@
             "good": "first shot only enemies in black facing us, empty parapet; real blast at once, turret flies up; KAI's mask clean; rifle taken in first person; REN pushes the headset up; black AK furniture; enemy far away; jet level and intact over empty ground",
             "wrong": "21.0-21.1 s black blink; enemies stand in a row at the right edge 32-34 s; REN's strip at 4-7 s shows the headset, not eyes; jet small by the end",
             "not_checked": "sound, voices, smoothness of motion"
-          }
+          },
+          "edit": "out/part3_v3_noblink.mp4: 20.99-21.13 s cut (black blink)"
         }
       }
     },
@@ -685,7 +686,8 @@
         "old_9_cockpit_gun": "6b58954c-5276-4edb-a649-ab0127871b7e",
         "old_2_screen": "f332d9c2-5082-46bf-8084-13e7b37e6b1d",
         "2_trench": "5ce8ae25-5c26-4f9d-918b-f4f153fe01e5",
-        "old_1_radio_close": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1"
+        "old_1_radio_close": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1",
+        "4_jet": "134f4c0f-b7ba-41fa-af82-4c51c27ef290"
       },
       "keyframes_cost": 6.0,
       "prompt": "prompt_part4.txt",
@@ -693,7 +695,7 @@
         "1_radio",
         "2_trench",
         "3_missile",
-        "4_fireball",
+        "4_jet",
         "5_bombs",
         "6_wall",
         "7_flares",
@@ -721,6 +723,15 @@
             "wrong": "about 9 s the missile turns its nose to the camera for about 0.4 s; jet is another model than in part 3 (straight tails, two seats); red lamp sits on the pilot's helmet; enemies in a row 28-30 s; riveted canopy frame, tiny letters by the ring; 42.5-43 s the nose almost hits the trench; last second only sky",
             "not_checked": "sound, voices, smoothness of motion"
           }
+        },
+        "part4_v2": {
+          "job_id": "6c6b8c32-6212-4521-9ee7-9fa4b0274f6b",
+          "prompt": "prompt_part4.txt",
+          "mode": "precision",
+          "res": "480p draft",
+          "cost": 45,
+          "status": "submitted",
+          "changes": "same jet as part 3 (ref 4 replaced), missile always seen from behind, lamp on the dashboard, higher pass over the trench with ground in view to the end, enemy scattered"
         }
       }
     }
