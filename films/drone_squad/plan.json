@@ -580,6 +580,28 @@
         "v2_too_dense": "ff998be2-19ff-4ea9-a668-ccc5cb172d49",
         "v5_local_recolour": "out/p3_1_front_v5.png - rejected: some men face away from the trench, read as ours",
         "v6": "3dba57f8-1d06-4a10-b9c1-81b503f2f026 - same poses, green again"
+      },
+      "refs_order": [
+        "1_front",
+        "2_eyes",
+        "3_trench",
+        "4_fpv",
+        "5_ink",
+        "5b_turret_blast",
+        "6_sketch",
+        "7_burning_eyes",
+        "8_laststand",
+        "9_jet"
+      ],
+      "drafts": {
+        "part3_v1": {
+          "job_id": "d20ff2a0-5b63-4c9f-8a07-09b37bd5afa0",
+          "prompt": "prompt_part3.txt",
+          "mode": "precision",
+          "res": "480p draft",
+          "cost": 45,
+          "status": "submitted"
+        }
       }
     }
   }
