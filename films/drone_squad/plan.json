@@ -539,7 +539,9 @@
         "AK-74 for the squad",
         "REN (Бледный) sits in the FPV headset",
         "frame 1 more believable: sparse enemy, some prone, some wounded",
-        "enemy in dark charcoal grey uniforms and vehicles, squad stays in green camouflage"
+        "enemy in dark charcoal grey uniforms and vehicles, squad stays in green camouflage",
+        "nobody of ours on the field; enemy faces the trench",
+        "vehicle hit: a real explosion and the turret flies up"
       ],
       "effects": [
         "split screen eyes",
@@ -548,7 +550,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 10.0,
+      "keyframes_cost": 12.0,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -565,20 +567,19 @@
         "2_eyes": "905ce0de-e068-41c8-859c-983bd81feea1",
         "3_trench": "3d614178-7e47-4e79-ba97-1cbdfbd2048d",
         "4_fpv": "d5df6913-c7d7-4f5a-adc3-62bd8c548911",
-        "5_ink": "75e225b3-9b00-4d59-b4e3-5d7aac388179",
+        "5_ink": "4627a312-f4de-4890-a45b-598109807481",
         "6_sketch": "ab6dcfd3-3978-4fee-8a85-beaa037710a7",
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
         "8_laststand": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
         "9_jet": "53f1a5af-e2bf-446c-a4ef-56553c08f45b",
-        "1_front": {
-          "local": "out/p3_1_front_v5.png",
-          "base_job": "561201cc-677f-401b-9bc6-f42ab7cee1ed",
-          "note": "infantry recoloured locally; MUST be uploaded (media_upload) before use as a Kling ref"
-        }
+        "1_front": "661237dc-9704-4513-8aa5-22e06b9a389f",
+        "5b_turret_blast": "60d837d8-1250-4ebb-ac03-eb3d5e0ed942"
       },
       "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest",
       "keyframe_1_history": {
-        "v2_too_dense": "ff998be2-19ff-4ea9-a668-ccc5cb172d49"
+        "v2_too_dense": "ff998be2-19ff-4ea9-a668-ccc5cb172d49",
+        "v5_local_recolour": "out/p3_1_front_v5.png - rejected: some men face away from the trench, read as ours",
+        "v6": "3dba57f8-1d06-4a10-b9c1-81b503f2f026 - same poses, green again"
       }
     }
   }
