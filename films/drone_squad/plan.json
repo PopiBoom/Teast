@@ -528,6 +528,34 @@
         "review": "slow drift ok, all tiny and indistinct, haze; explosions too weak: only 3-4 tiny orange flashes, no visible dust columns. Typewriter caption without band reads well (out/intro_v1.mp4).",
         "edit": "no fades; synthesized typewriter clicks mixed over Kling audio; tools/typewriter_text.py + tools/typewriter_clicks.py"
       }
+    },
+    "part3": {
+      "title": "Окружение",
+      "story": "encircled, not a step back, ammo runs out, radio: Kolovrat, I am Yastreb, ready to work the target; fighter jet appears; part 4 = the strike",
+      "user_changes": [
+        "no black screen at the end",
+        "Kolovrat does not raise his head at the radio call"
+      ],
+      "effects": [
+        "split screen eyes",
+        "living sumi ink blast",
+        "pencil sketch impact",
+        "burning eyes with light trails",
+        "painted postcard freeze on the jet"
+      ],
+      "keyframes": {
+        "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
+        "2_eyes": "905ce0de-e068-41c8-859c-983bd81feea1",
+        "3_trench": "c704aec5-79ff-4981-87ed-75b3852bc631",
+        "4_fpv": "8abf8024-4186-450e-b939-9dbb726073a5",
+        "5_ink": "e38d5b3a-cba5-4b06-b9a5-f0e65d319356",
+        "6_sketch": "04f4cbe6-7ab3-45a5-a126-f6dec1ef63a6",
+        "7_burning_eyes": "bb7889d8-019b-467a-8745-5f2dba557a6b",
+        "8_laststand": "e09eb18f-3a19-4b55-9281-4096f5302590",
+        "9_jet": "53f1a5af-e2bf-446c-a4ef-56553c08f45b"
+      },
+      "keyframes_cost": 4.5,
+      "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8"
     }
   }
 }
