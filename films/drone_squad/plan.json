@@ -735,9 +735,10 @@
           "file": "out/part4_v2.mp4",
           "review": {
             "good": "same jet as part 3 in all outside shots; missile always from behind; lamp on the dashboard, only reflected in the visor; enemy scattered 28-30 s; burning field in view to the last frame; barrel roll intact; bombs and wall of blasts strong; nobody green on the field; no black or frozen frames",
-            "wrong": "31.5-32.5 s torn wing and hull look folded close up; enemies in a line in the cannon run 35-41 s; the pilot's hand vanishes from the stick at 37.5 s; the pass over the trench at 43.5 s is still low; the ring sight became a plain green glass; lead vehicle is a car, not an armoured one",
+            "wrong": "31.5-32.5 s torn wing and hull look folded close up; enemies in a line in the cannon run 35-41 s; the pilot's hand vanishes from the stick at 37.5 s; the pass over the trench at 43.5 s is still low; the ring sight became a plain green glass; lead vehicle is a car, not an armoured one; 43.8-44.1 s a flash at our own trench reads as a crash; 31.2-31.9 s the nose shrinks",
             "not_checked": "sound, voices, smoothness of motion"
-          }
+          },
+          "edit": "out/part4_v2_cut.mp4: cut 31.10-31.95 and 43.60-44.15 s; the same cuts fit a 1080p final"
         }
       }
     }
