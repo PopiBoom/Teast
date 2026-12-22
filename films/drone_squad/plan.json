@@ -550,7 +550,8 @@
         "KAI's mask always hides his mouth",
         "jet: no vehicles or people below, no steep roll (picture broke)",
         "first shot: nobody of ours, only the enemy facing us",
-        "enemy approaches far away, not close"
+        "enemy approaches far away, not close",
+        "REN pushes the headset up when he says the birds are finished: ……鳥も、もう終わりだ。"
       ],
       "effects": [
         "split screen eyes",
@@ -559,7 +560,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 15.5,
+      "keyframes_cost": 16.0,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -578,7 +579,7 @@
         "4_fpv": "d5df6913-c7d7-4f5a-adc3-62bd8c548911",
         "5_ink": "4627a312-f4de-4890-a45b-598109807481",
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
-        "8_laststand": "7e2347ec-8ecc-4a86-b760-3f2251c57974",
+        "8_laststand": "5ce8ae25-5c26-4f9d-918b-f4f153fe01e5",
         "9_jet": "134f4c0f-b7ba-41fa-af82-4c51c27ef290",
         "1_front": "0c61934f-5e93-46a5-907d-0f1f3d06221d",
         "5b_turret_blast": "60d837d8-1250-4ebb-ac03-eb3d5e0ed942",
@@ -587,7 +588,8 @@
         "old_1_front_with_ours": "661237dc-9704-4513-8aa5-22e06b9a389f",
         "old_8_laststand_close": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
         "old_9_jet_v3": "84d7c3b3-d273-4ba5-91bb-c5f466323527",
-        "5_pov_rifle": "584e3d66-b9a7-4d45-883f-a6de88b1255d"
+        "5_pov_rifle": "584e3d66-b9a7-4d45-883f-a6de88b1255d",
+        "old_8_laststand_goggles": "7e2347ec-8ecc-4a86-b760-3f2251c57974"
       },
       "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest",
       "keyframe_1_history": {
@@ -631,6 +633,14 @@
             "wrong": "2-4 s soldiers in green stand on the field and shoot, prone enemies in a row; 22-23.5 s a mouth is drawn on KAI's mask; silhouettes stand with rifles down; rifles have wood furniture",
             "not_checked": "sound, voices, smoothness of motion"
           }
+        },
+        "part3_v3": {
+          "job_id": "5b696b52-c758-4da0-b210-99f4ae202fa2",
+          "prompt": "prompt_part3.txt",
+          "mode": "precision",
+          "res": "480p draft",
+          "cost": 45,
+          "status": "submitted"
         }
       }
     },
@@ -668,7 +678,7 @@
         "10_damaged_dive": "0d4f57ea-dd8a-41de-af57-a12562a34b1f",
         "old_9_cockpit_gun": "6b58954c-5276-4edb-a649-ab0127871b7e",
         "old_2_screen": "f332d9c2-5082-46bf-8084-13e7b37e6b1d",
-        "2_trench": "3d614178-7e47-4e79-ba97-1cbdfbd2048d",
+        "2_trench": "5ce8ae25-5c26-4f9d-918b-f4f153fe01e5",
         "old_1_radio_close": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1"
       },
       "keyframes_cost": 6.0,
@@ -684,7 +694,17 @@
         "8_pilot",
         "9_cockpit_gun",
         "10_damaged_dive"
-      ]
+      ],
+      "drafts": {
+        "part4_v1": {
+          "job_id": "c5fa2c4b-2fda-4ac0-99a6-6d2c46a8d962",
+          "prompt": "prompt_part4.txt",
+          "mode": "precision",
+          "res": "480p draft",
+          "cost": 45,
+          "status": "submitted"
+        }
+      }
     }
   }
 }

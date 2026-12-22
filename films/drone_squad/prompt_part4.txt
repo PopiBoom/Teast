@@ -1,6 +1,6 @@
 REFERENCES
 <<<image_1>>> is GORO shouting into the radio in the trench, the enemy on the RIGHT, small and far away across the field.
-<<<image_2>>> is the design reference for our three men in the trench: GORO in front, KAI behind him, REN sitting in his FPV headset.
+<<<image_2>>> is the design reference for our three men in the trench: REN sitting on the left with the FPV headset pushed up on his forehead, GORO in the middle, KAI beside him.
 <<<image_3>>> is the guided missile just launched from under the jet's wing, seen from behind.
 <<<image_4>>> is the camera flying straight through the fireball, enemy vehicles flung aside.
 <<<image_5>>> is the jet dropping dozens of bombs, seen from below.
@@ -28,7 +28,7 @@ STORY RULES
 STATE NOW
 GORO: full brown beard, modern camouflage helmet, dark red scarf, green camouflage, plate carrier, small cut on his temple, a radio with a red light, a combat knife in his right hand. No rifle.
 KAI: young, messy black hair, no helmet, bare eyes, olive-green mask over nose and mouth, green camouflage, his empty AK-74 with black furniture in his hands.
-REN: camouflage knit cap, green jacket, stubble, the boxy black FPV headset over his eyes in every shot. He sits on the trench floor against the back wall on the LEFT. No rifle.
+REN: camouflage knit cap, green jacket, stubble, the boxy black FPV headset pushed up on his forehead in every shot, bare eyes. He sits on the trench floor against the back wall on the LEFT. No rifle.
 YASTREB: plain dark helmet, black visor down, black oxygen mask. His face is never seen. In his own view only his dark gloves and the cockpit are seen.
 JET: dark grey, twin engines, two tail fins, clean plain wings with no marks and no dots.
 
@@ -59,6 +59,6 @@ LOCKS
 Exactly three men in green, GORO, KAI and REN, always inside the trench. No green uniforms on the field. The enemy is always in black.
 One jet only. One torn wing from 28 s to the end. No quadcopter, no drone, no controller screen in this film.
 The cannon is seen only from inside the cockpit, never from outside; only its flash and tracers are visible, no gun barrel. A modern smooth canopy, no rivets, no round dials.
-KAI's mask always hides his mouth, no mouth is ever drawn on the cloth, also when he shouts. REN always sits and always wears the FPV headset, except when he lies flat at the end. GORO keeps his helmet on.
+KAI's mask always hides his mouth, no mouth is ever drawn on the cloth, also when he shouts. REN always sits, the FPV headset always up on his forehead; he lies flat only at the end. GORO keeps his helmet on.
 Each line is said once, in Japanese, only by the person named. No speech bubbles, no text on screen, no subtitles, no numbers, no logos, no flags, no insignia, no patches, no roundels.
 No freeze frames, no negative colours, no white frames, no black frames, no fade, no slow motion, no frame or border around the picture. No change of costume. 2D hand-drawn, not a 3D render, not a game cutscene.
