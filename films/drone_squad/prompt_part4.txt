@@ -1,0 +1,64 @@
+REFERENCES
+<<<image_1>>> is GORO shouting into the radio in the trench, the enemy already at the sandbags on the RIGHT.
+<<<image_2>>> is the design reference for our three men in the trench: GORO in front, KAI behind him, REN sitting in his FPV headset.
+<<<image_3>>> is the guided missile just launched from under the jet's wing, seen from behind.
+<<<image_4>>> is the camera flying straight through the fireball, enemy vehicles flung aside.
+<<<image_5>>> is the jet dropping dozens of bombs, seen from below.
+<<<image_6>>> is the wall of explosions racing across the field, our trench at a safe distance.
+<<<image_7>>> is the jet in a barrel roll throwing out flares, an enemy missile exploding at its wing.
+<<<image_8>>> is the pilot, YASTREB, in his cockpit: dark helmet, black visor, oxygen mask.
+<<<image_9>>> is the cannon run through the pilot's own eyes, from inside the cockpit.
+<<<image_10>>> is the damaged jet, one wing torn and smoking, rolling into a dive.
+The men, the jet, the enemy and the vehicles look exactly like these pictures.
+
+LOOK
+Dark gritty seinen anime, exactly the drawing of <<<image_1>>> and <<<image_7>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, halftone dots and film grain. Stay 2D hand-drawn, never a 3D or CG look.
+COLOUR CODE: mud brown and ash grey for the war; orange and white-hot yellow only for fire, engines, flares and tracers; red only for the warning lamp in the cockpit. Flat grey sky.
+CAMERA: always moving fast, always in motion, shaking with every blast. Every shot starts in the middle of the action and pushes into the next one. No freeze frames, no slow motion, no still pictures, no pauses anywhere.
+
+STORY RULES
+1. The squad is out of ammunition. GORO gives the pilot the grid square by radio, the pilot YASTREB strikes it: first a guided missile, then bombs, then the cannon close to the trench.
+2. TWO SIDES, never mixed. GREEN camouflage is ours: only GORO, KAI and REN, only inside the trench, always. BLACK uniforms, black helmets and black masks are the enemy, only they are on the open field. The enemy vehicles are dark charcoal grey.
+3. The jet is ours and is the only aircraft. Every bomb and every shell of it hits only the enemy field, never the trench.
+4. An enemy missile damages one wing of the jet. From that moment to the end that wing is torn and trails black smoke. The jet does not fall and does not explode: it goes in once more.
+5. GORO, KAI, REN and the pilot all survive. No close view of the dead: the enemy vanishes in earth and smoke.
+6. Everything is modern, today's war.
+7. Only GORO, KAI and the pilot speak, short lines in Japanese. The enemy never speaks.
+
+STATE NOW
+GORO: full brown beard, modern camouflage helmet, dark red scarf, green camouflage, plate carrier, small cut on his temple, a radio with a red light, a combat knife in his right hand. No rifle.
+KAI: young, messy black hair, no helmet, bare eyes, olive-green mask over nose and mouth, green camouflage, his empty AK-74 with black furniture in his hands.
+REN: camouflage knit cap, green jacket, stubble, the boxy black FPV headset over his eyes in every shot. He sits on the trench floor against the back wall on the LEFT. No rifle.
+YASTREB: plain dark helmet, black visor down, black oxygen mask. His face is never seen. In his own view only his dark gloves and the cockpit are seen.
+JET: dark grey, twin engines, two tail fins, clean plain wings with no marks and no dots.
+
+STAGING
+In the trench the enemy field is always on the RIGHT. In views from the air the trench is a thin zig-zag line, our three men are inside it, the enemy is on the open mud in front of it.
+
+SHOTS (times are absolute, counted from the first frame)
+0.0 to 5.0 s. As in <<<image_1>>>: the camera rushes in along the trench at GORO as he snaps his head up and shouts into the radio; bullets tear the sandbags, dirt flies, his scarf whips; behind the sandbags on the RIGHT the black silhouettes of the enemy run closer out of the smoke. The camera circles tight around his face. GORO, shouting over the battle, by radio to the pilot: "ズィマー、五の六！この区画を叩け！"
+5.0 to 7.0 s. Hard cut into the cockpit, as in <<<image_8>>>, the red lamp still off: the pilot throws the jet into a hard bank, the horizon spins in his black visor, his thumb slams a button on the stick. The pilot, sharp, by radio to GORO: "了解！目標、捕捉！"
+7.0 to 12.0 s. ONE CONTINUOUS SHOT, no cuts, as in <<<image_3>>>: the guided missile drops from under the wing, its motor ignites with a blinding flash, the chase camera flies right behind it. It twists between pillars of black smoke, corrects its course with sharp turns, dives faster and faster at the first dark grey vehicle of the column, which grows huge until it fills the frame. White speed lines.
+12.0 to 14.0 s. Without stopping the camera follows it straight INTO the explosion and bursts THROUGH it, as in <<<image_4>>>: a tunnel of roaring fire, vehicles flung aside to the left and right, wheels and armour plates fly past the lens. The camera shoots out of the fire, up into the grey sky.
+14.0 to 18.0 s. The camera races up at the jet, as in <<<image_5>>>: it roars overhead, dozens of bombs pour out from under it and fall toward us, past the lens, the sky is full of them; the camera flips over and falls down together with the bombs toward the field.
+18.0 to 23.0 s. As in <<<image_6>>>, high aerial view moving fast sideways along the blasts: explosions race across the field one after another in one continuous wall, orange fire and towers of black earth, shock rings run over the mud and collide, dark grey vehicles are tossed like toys. The last shock wave hits the camera and shakes the picture.
+23.0 to 28.0 s. Up in the air beside the jet, as in <<<image_7>>>: a white smoke trail shoots up from the smoking field, an enemy missile chases the jet; the jet throws itself into a full barrel roll and a fan of burning flares sprays out on both sides; the missile swerves into the flares and explodes at the wing, shrapnel rips the wing open, black smoke and sparks pour out. The camera rolls together with the jet.
+28.0 to 30.0 s. The trench, handheld, everything shaking: earth rains down on GORO, KAI and REN; on the RIGHT the last enemy soldiers in black run out of the smoke straight at the sandbags. KAI, shouting to GORO: "まだ来る！"
+30.0 to 34.0 s. As in <<<image_10>>>: the damaged jet rolls over its smoking wing and tips into a steep dive, engines at full fire; the camera catches up with it from the side and flies through the canopy glass into the cockpit, turning to look forward. Now the red warning lamp flashes. The pilot, shouting by radio to GORO: "伏せろ！"
+34.0 to 37.0 s. ONE CONTINUOUS SHOT to the end of the film, no cuts, through the pilot's own eyes, as in <<<image_9>>>: two gloved hands, the green ring on the glass, the red lamp, everything rattles; the ground rushes up at us, the thin line of the trench grows, our three men in green throw themselves flat inside it, the soldiers in black run on the open mud in front of it.
+37.0 to 43.0 s. Same shot: his finger pulls the trigger. The whole cockpit shakes hard, orange muzzle flashes flicker from below the nose, a dense stream of glowing tracers flies forward and meets inside the green ring; a line of earth fountains runs fast across the mud from left to right along the front of the trench, the enemy disappears in earth and smoke, the sandbags and our men stay untouched. The ground comes closer and closer, faster and faster, the gun does not stop.
+43.0 to 45.0 s. Same shot: he rips the stick back. The trench with our three men flashes by right under the nose, smoke whips over the glass, the horizon drops away and the grey sky rushes in. The film ends in full motion on the last frame.
+
+LIGHT
+Flat cold overcast daylight, grey and black smoke, orange fire light flickering on faces, metal and glass. The red lamp in the cockpit from 30 s. No sun, no golden light.
+
+SOUND
+Battle from the first frame, GORO's shout through it, radio clicks and static. The missile motor's crack and scream, a huge explosion, the rising whistle of many bombs, a rolling chain of deep blasts, the pop of flares, the warning tone in the cockpit, the pilot's breathing in the mask. From 37 s the ripping roar of the cannon like tearing metal, then engines at full power to the last frame. No silence anywhere. Japanese voices, natural. No music.
+
+LOCKS
+Exactly three men in green, GORO, KAI and REN, always inside the trench. No green uniforms on the field. The enemy is always in black.
+One jet only. One torn wing from 28 s to the end. No quadcopter, no drone, no controller screen in this film.
+The cannon is seen only from inside the cockpit, never from outside; only its flash and tracers are visible, no gun barrel. A modern smooth canopy, no rivets, no round dials.
+KAI's mask always hides his mouth, no mouth is ever drawn on the cloth, also when he shouts. REN always sits and always wears the FPV headset, except when he lies flat at the end. GORO keeps his helmet on.
+Each line is said once, in Japanese, only by the person named. No speech bubbles, no text on screen, no subtitles, no numbers, no logos, no flags, no insignia, no patches, no roundels.
+No freeze frames, no negative colours, no white frames, no black frames, no fade, no slow motion, no frame or border around the picture. No change of costume. 2D hand-drawn, not a 3D render, not a game cutscene.
