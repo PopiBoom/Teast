@@ -689,7 +689,8 @@
         "old_1_radio_close": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1",
         "4_jet": "134f4c0f-b7ba-41fa-af82-4c51c27ef290",
         "9b_cockpit_high_too_big_people": "fd939a4f-91f9-470d-9911-541863ca3d5e",
-        "9c_cockpit_high": "2ada0bd7-1784-4961-840d-5af995ce4271"
+        "9c_cockpit_high": "2ada0bd7-1784-4961-840d-5af995ce4271",
+        "9d_cockpit_no_trench": "369249c0-23aa-4668-b647-17b90a4a624f"
       },
       "keyframes_cost": 6.0,
       "prompt": "prompt_part4.txt",
@@ -778,7 +779,16 @@
           "file": "out/p4_ins_cannon_v1.mp4",
           "review": "hands, ring and lamp hold for the whole shot, but the blasts hit our own sandbag line, no enemy is visible, and at 8.4 s it is low over the trench again"
         },
-        "cannon_v2_idea": "no trench in the run at all: only open mud, scattered enemy and vehicles, then climb; waits for the user's yes, 11.5 credits with a keyframe"
+        "cannon_v2": {
+          "job": "84dc63b9-b6d0-49cb-910c-03f7a03bc9ca",
+          "seconds": 11,
+          "status": "submitted",
+          "prompt": "prompt_part4_cannon.txt",
+          "refs_order": [
+            "369249c0-23aa-4668-b647-17b90a4a624f"
+          ],
+          "splice": "after part4_v2 frame 815 (34.0 s)"
+        }
       }
     }
   }
