@@ -541,7 +541,8 @@
         "frame 1 more believable: sparse enemy, some prone, some wounded",
         "enemy in dark charcoal grey uniforms and vehicles, squad stays in green camouflage",
         "nobody of ours on the field; enemy faces the trench",
-        "vehicle hit: a real explosion and the turret flies up"
+        "vehicle hit: a real explosion and the turret flies up",
+        "ending: no clouds or golden light, no freeze; jet from behind, already flying, insane speed"
       ],
       "effects": [
         "split screen eyes",
@@ -550,7 +551,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 12.0,
+      "keyframes_cost": 12.5,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -571,7 +572,7 @@
         "6_sketch": "ab6dcfd3-3978-4fee-8a85-beaa037710a7",
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
         "8_laststand": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
-        "9_jet": "53f1a5af-e2bf-446c-a4ef-56553c08f45b",
+        "9_jet": "36bbb66e-eb5e-436d-a307-a0a76641f67b",
         "1_front": "661237dc-9704-4513-8aa5-22e06b9a389f",
         "5b_turret_blast": "60d837d8-1250-4ebb-ac03-eb3d5e0ed942"
       },

@@ -8,13 +8,13 @@ REFERENCES
 <<<image_7>>> is the pencil-sketch impact frame: GORO thrown back by the blast.
 <<<image_8>>> is GORO rising from the smoke with burning eyes.
 <<<image_9>>> is the last stand in the trench: REN sitting, GORO with his head lowered, a knife in his hand and a radio on his chest, KAI beside him; the enemy only on the RIGHT.
-<<<image_10>>> is the final frame: a dark grey fighter jet bursting out of the clouds, painted like a gouache postcard.
+<<<image_10>>> is the final shot: a dark grey fighter jet seen from BEHIND, racing away from us extremely low over the battlefield at insane speed.
 KAI, REN, GORO, the enemy and the vehicles look exactly like these pictures.
 
 LOOK
 Dark gritty seinen anime, exactly the drawing of <<<image_3>>> and <<<image_9>>>: rough heavy ink line, scratchy cross-hatching, deep black shadows, halftone dots and film grain, worn paper texture. Stay 2D hand-drawn, never a 3D or CG look.
-COLOUR CODE: mud brown and ash grey for the war; orange only for fire, muzzle flashes and GORO's burning eyes; black ink on off-white paper only for the ink frame and the sketch frame; gold light only for the jet at the end.
-CAMERA: handheld and shaking inside the trench. The FPV flight is one unbroken third-person chase shot.
+COLOUR CODE: mud brown and ash grey for the war; orange only for fire, muzzle flashes and GORO's burning eyes; black ink on off-white paper only for the ink frame and the sketch frame; blue-white and orange afterburner flame only for the jet. No golden light anywhere.
+CAMERA: handheld and shaking inside the trench. The FPV flight is one unbroken third-person chase shot. The jet is one unbroken chase shot from behind.
 
 STORY RULES
 1. A last stand. The enemy attacks from ONE side only, from the field in front of the trench. The squad holds, runs out of ammunition, and at the last moment a friendly pilot calls on the radio.
@@ -22,13 +22,13 @@ STORY RULES
 3. Every enemy on the field faces the trench and moves or shoots toward it. None of them shows his back, none aims at the horizon.
 4. KAI, REN and GORO all survive. GORO only gets a small cut on his temple.
 5. The enemy armored vehicles are dark charcoal grey. One is destroyed by REN's drone; its turret flies up into the air.
-6. The jet only arrives. It does not shoot, drop or hit anything in this film.
+6. The jet only flies in, toward the enemy. It does not shoot, drop or hit anything in this film.
 7. Everything is modern, today's war. Our rifles are always AK-74 with black polymer furniture and curved magazines.
 8. Only KAI, REN, GORO and one pilot's voice on the radio speak, short lines in Japanese. The enemy never speaks.
 
 STATE NOW
 KAI: young, messy black hair, no helmet, bare eyes, olive-green mask over nose and mouth, green camouflage, plate carrier, AK-74.
-REN: camouflage knit cap, green jacket and hood, stubble, no rifle. He SITS on the trench floor against the wall in every shot. From 7 s to the end he wears the boxy black FPV headset over his eyes and holds a two-stick controller; only in the eyes frame at 4 to 7 s his eyes are bare.
+REN: camouflage knit cap, green jacket and hood, stubble, no rifle. He SITS on the trench floor against the wall in every shot. From 7 s to the end he wears the boxy black FPV headset over his eyes and NEVER takes it off, also when his drones are gone and he talks to GORO, and holds a two-stick controller; only in the eyes frame at 4 to 7 s his eyes are bare.
 GORO: full brown beard, modern camouflage helmet on the whole time, dark red scarf, green camouflage, plate carrier, a small radio with a short antenna and a red light on his chest, AK-74, a combat knife in a sheath on his belt.
 
 STAGING
@@ -43,20 +43,20 @@ SHOTS (times are absolute, counted from the first frame)
 18.0 to 20.5 s. The colour slams back with a colossal roar, as in <<<image_6>>>: a real explosion, a tall column of orange fire bursts out of the open turret ring, the whole turret with its gun flies high UP into the air, spinning, trailing smoke, hangs for a moment near the top of the frame and starts to fall; the hull burns below without a turret; debris and a dust ring fly outward.
 20.5 to 24.0 s. In the trench: a shell from another vehicle bursts in the field just in front of the sandbags. On the flash the picture turns into a rough pencil sketch on white paper, as in <<<image_7>>>: GORO is thrown backward, arms out, the rifle flying from his hand, jagged pencil lines trembling from frame to frame. All sound is gone except a high thin ringing.
 24.0 to 27.5 s. Colour returns, dark, thick black smoke in the trench. GORO's hand closes on his AK-74 lying in the mud. He rises out of the smoke, as in <<<image_8>>>: face in shadow, eyes burning orange, thin light trails behind them, a little blood on his temple. He turns to the RIGHT and fires one long burst; the muzzle flash lights the smoke.
-27.5 to 30.0 s. The burst stops with a dry metal click. The glow in his eyes fades to normal. He pulls out the empty magazine and lets it fall. GORO, hoarse, to REN: "弾は？" REN, sitting, shakes his head slowly. REN, quiet, to GORO: "……もうない。"
-30.0 to 34.0 s. As in <<<image_9>>>: GORO leans his useless rifle against the sandbags, lowers his head and slowly draws the combat knife; KAI stands beside him gripping his empty rifle; REN sits against the wall on the LEFT, the controller in his lap. On the RIGHT, beyond the parapet, dark silhouettes of enemy soldiers walk closer through the smoke. Only breathing, slow footsteps in mud, a crackle of fire. Nobody speaks.
+27.5 to 30.0 s. The burst stops with a dry metal click. The glow in his eyes fades to normal. He pulls out the empty magazine and lets it fall. GORO, hoarse, to REN: "弾は？" REN, sitting, the boxy black FPV headset still over his eyes, shakes his head slowly. REN, quiet, to GORO: "……もうない。"
+30.0 to 34.0 s. As in <<<image_9>>>: GORO leans his useless rifle against the sandbags, lowers his head and slowly draws the combat knife; KAI stands beside him gripping his empty rifle; REN sits against the wall on the LEFT, the boxy black FPV headset over his eyes, the controller in his lap. On the RIGHT, only a few steps beyond the sandbags, BIG black silhouettes of enemy soldiers with rifles come out of the smoke, as tall in the frame as GORO, closer with every step. Only breathing, slow footsteps in mud, a crackle of fire. Nobody speaks.
 34.0 to 40.0 s. Slow push in on the radio on GORO's chest: its red light blinks, static hisses. GORO does not raise his head, does not look up and does not move; only his grip on the knife tightens. A calm male pilot's voice, on the radio, through static and cockpit noise, to GORO: "コロヴラート、コロヴラート、こちらヤストレブ。攻撃準備よし。" Under the voice a far jet roar begins to grow.
-40.0 to 45.0 s. Hard cut to the sky over the battlefield: torn storm clouds split open, gold light breaks through, and the dark grey fighter jet of <<<image_10>>> bursts out and flies low straight at the camera, vapour streaming from its wings, the roar shaking the picture. At 43 s, when the jet fills the frame, the movement freezes and the picture turns into a painted gouache postcard with thick brush strokes, exactly <<<image_10>>>, and holds until the last frame. It never fades and never goes black.
+40.0 to 45.0 s. ONE CONTINUOUS SHOT, no cuts, as in <<<image_10>>>: hard cut, the dark grey fighter jet is ALREADY flying at full supersonic speed, big in the frame, seen from BEHIND by a chase camera just behind its tail. It never comes out of clouds and never flies toward us. It tears extremely low over the battlefield away from the camera, two long blinding afterburner flames pointing at us, a white vapour cone around the body, the shock wave ripping walls of mud and dust off the ground on both sides. The ground, trenches and burnt trees are smeared into streaks, dense WHITE speed lines, the camera shakes violently and can hardly keep up. It banks hard once around a column of black smoke, levels out and accelerates even more toward the dark enemy vehicles on the horizon, pulling away from the camera. Insanely fast, the fastest shot in the whole film, faster than the FPV drone. No slow motion, no freeze. The film ends in full motion at top speed on the last frame.
 
 LIGHT
-Flat cold overcast daylight, grey and black smoke, orange muzzle flashes and fire. White paper light in the ink frame and the sketch frame. Dark smoke with orange embers when GORO rises. Gold light through the clouds at the end.
+Flat cold overcast daylight, grey and black smoke, orange muzzle flashes and fire. White paper light in the ink frame and the sketch frame. Dark smoke with orange embers when GORO rises. The jet flies under the same flat grey sky, no sun, no golden light.
 
 SOUND
-Artillery and gunfire from the first second, AK-74 bursts close to the microphone, bullets hitting sandbags. The FPV drone screams like a racing motor. Silence on the ink frame, then a colossal explosion. High ringing on the sketch frame, then muffled battle fading back. A dry click of the empty rifle. Near silence at 30 to 34 s. Radio static, a click of the radio before and after the pilot's voice. A fighter jet roar rising to its loudest at 43 s, then its echo over the frozen picture. Japanese voices, natural. No music.
+Artillery and gunfire from the first second, AK-74 bursts close to the microphone, bullets hitting sandbags. The FPV drone screams like a racing motor. Silence on the ink frame, then a colossal explosion. High ringing on the sketch frame, then muffled battle fading back. A dry click of the empty rifle. Near silence at 30 to 34 s. Radio static, a click of the radio before and after the pilot's voice. From 40 s the deafening roar of jet engines at full afterburner and a sonic boom, cut off only by the end of the film. Japanese voices, natural. No music.
 
 LOCKS
 Exactly three main people: KAI, REN and GORO, always in green, always inside the trench. No green uniforms on the field in any shot. The enemy is always in black and always comes from one side.
-REN always sits and never holds a rifle. GORO keeps his helmet on and keeps his head down from 30 s to 40 s. KAI never wears a helmet or glasses.
+REN always sits, never holds a rifle and wears the FPV headset in every shot after 7 s. GORO keeps his helmet on and keeps his head down from 30 s to 40 s. KAI never wears a helmet or glasses.
 One FPV drone, small and black. No other drones. One jet. Only one turret flies off.
 Each line is said once, in Japanese, only by the person named. No speech bubbles, no text on screen, no subtitles, no numbers, no logos, no flags, no insignia, no patches.
-No black frames anywhere, no fade to black, the last frame is the jet. No change of costume. 2D hand-drawn, not a 3D render, not a game cutscene.
+No black frames anywhere, no fade to black, no painting, no paper frame or border around the picture; the last frame is the jet in flight. No change of costume. 2D hand-drawn, not a 3D render, not a game cutscene.
