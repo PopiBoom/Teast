@@ -687,7 +687,9 @@
         "old_2_screen": "f332d9c2-5082-46bf-8084-13e7b37e6b1d",
         "2_trench": "5ce8ae25-5c26-4f9d-918b-f4f153fe01e5",
         "old_1_radio_close": "3c7488dc-c8d3-4bd6-bcc2-a04a4ee071f1",
-        "4_jet": "134f4c0f-b7ba-41fa-af82-4c51c27ef290"
+        "4_jet": "134f4c0f-b7ba-41fa-af82-4c51c27ef290",
+        "9b_cockpit_high_too_big_people": "fd939a4f-91f9-470d-9911-541863ca3d5e",
+        "9c_cockpit_high": "2ada0bd7-1784-4961-840d-5af995ce4271"
       },
       "keyframes_cost": 6.0,
       "prompt": "prompt_part4.txt",
@@ -739,6 +741,25 @@
             "not_checked": "sound, voices, smoothness of motion"
           },
           "edit": "out/part4_v2_cut.mp4: cut 31.10-31.95 and 43.60-44.15 s; the same cuts fit a 1080p final"
+        }
+      },
+      "inserts": {
+        "missile_v1": {
+          "job": "047ebb69-52b2-4798-903d-04d37eda070a",
+          "seconds": 7,
+          "status": "submitted",
+          "refs_order": [
+            "48c98067-1f34-4fa2-866e-57639b9bf3c6",
+            "60d837d8-1250-4ebb-ac03-eb3d5e0ed942",
+            "3b609ffa-0247-4d4e-9923-4a3fd0c81a25"
+          ],
+          "replaces": "6.96-13.8 s of part4_v2, armoured vehicle instead of a car"
+        },
+        "cannon_v1": {
+          "status": "waiting for keyframe 9c",
+          "seconds": 11,
+          "prompt": "prompt_part4_cannon.txt",
+          "replaces": "34.0-45 s of part4_v2, high pass, scattered enemy, hands stay"
         }
       }
     }
