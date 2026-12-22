@@ -542,7 +542,9 @@
         "enemy in dark charcoal grey uniforms and vehicles, squad stays in green camouflage",
         "nobody of ours on the field; enemy faces the trench",
         "vehicle hit: a real explosion and the turret flies up",
-        "ending: no clouds or golden light, no freeze; jet from behind, already flying, insane speed"
+        "ending: no clouds or golden light, no freeze; jet from behind, already flying, insane speed",
+        "no white sketch after the tank blast; concussion shown differently (GORO's own eyes, dark)",
+        "jet higher, not near the ground"
       ],
       "effects": [
         "split screen eyes",
@@ -551,7 +553,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 12.5,
+      "keyframes_cost": 13.5,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -569,12 +571,13 @@
         "3_trench": "3d614178-7e47-4e79-ba97-1cbdfbd2048d",
         "4_fpv": "d5df6913-c7d7-4f5a-adc3-62bd8c548911",
         "5_ink": "4627a312-f4de-4890-a45b-598109807481",
-        "6_sketch": "ab6dcfd3-3978-4fee-8a85-beaa037710a7",
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
         "8_laststand": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
-        "9_jet": "36bbb66e-eb5e-436d-a307-a0a76641f67b",
+        "9_jet": "84d7c3b3-d273-4ba5-91bb-c5f466323527",
         "1_front": "661237dc-9704-4513-8aa5-22e06b9a389f",
-        "5b_turret_blast": "60d837d8-1250-4ebb-ac03-eb3d5e0ed942"
+        "5b_turret_blast": "60d837d8-1250-4ebb-ac03-eb3d5e0ed942",
+        "6_shellshock": "c0ebb043-04ca-43e0-9ebf-dcc0d7a1c54b",
+        "old_6_sketch": "ab6dcfd3-3978-4fee-8a85-beaa037710a7"
       },
       "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest",
       "keyframe_1_history": {
@@ -589,7 +592,7 @@
         "4_fpv",
         "5_ink",
         "5b_turret_blast",
-        "6_sketch",
+        "6_shellshock",
         "7_burning_eyes",
         "8_laststand",
         "9_jet"
