@@ -730,8 +730,14 @@
           "mode": "precision",
           "res": "480p draft",
           "cost": 45,
-          "status": "submitted",
-          "changes": "same jet as part 3 (ref 4 replaced), missile always seen from behind, lamp on the dashboard, higher pass over the trench with ground in view to the end, enemy scattered"
+          "status": "completed",
+          "changes": "same jet as part 3 (ref 4 replaced), missile always seen from behind, lamp on the dashboard, higher pass over the trench with ground in view to the end, enemy scattered",
+          "file": "out/part4_v2.mp4",
+          "review": {
+            "good": "same jet as part 3 in all outside shots; missile always from behind; lamp on the dashboard, only reflected in the visor; enemy scattered 28-30 s; burning field in view to the last frame; barrel roll intact; bombs and wall of blasts strong; nobody green on the field; no black or frozen frames",
+            "wrong": "31.5-32.5 s torn wing and hull look folded close up; enemies in a line in the cannon run 35-41 s; the pilot's hand vanishes from the stick at 37.5 s; the pass over the trench at 43.5 s is still low; the ring sight became a plain green glass; lead vehicle is a car, not an armoured one",
+            "not_checked": "sound, voices, smoothness of motion"
+          }
         }
       }
     }
