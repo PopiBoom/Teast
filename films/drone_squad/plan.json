@@ -537,7 +537,8 @@
         "Kolovrat does not raise his head at the radio call",
         "enemy only in front, not a circle; wider shot",
         "AK-74 for the squad",
-        "REN (Бледный) sits in the FPV headset"
+        "REN (Бледный) sits in the FPV headset",
+        "frame 1 more believable: sparse enemy, some prone, some wounded"
       ],
       "effects": [
         "split screen eyes",
@@ -546,7 +547,7 @@
         "burning eyes with light trails",
         "painted postcard freeze on the jet"
       ],
-      "keyframes_cost": 8.0,
+      "keyframes_cost": 8.5,
       "review": "5_ink: old-style tank, does not match the IFV hit in 4_fpv; 3_trench and 4_fpv: shoulder patches; 6_sketch: different rifle than in 3/7/8",
       "keyframes_v1": {
         "1_ring": "a32b32f6-55d2-4025-92e9-89cc97b3204d",
@@ -568,9 +569,12 @@
         "7_burning_eyes": "8d064f6a-ac6b-4275-9e30-06d7183fc371",
         "8_laststand": "b69b7386-252c-4bcb-9fe8-5d90666b0027",
         "9_jet": "53f1a5af-e2bf-446c-a4ef-56553c08f45b",
-        "1_front": "ff998be2-19ff-4ea9-a668-ccc5cb172d49"
+        "1_front": "8f95c341-5d94-45d5-b91d-63720eb35ba6"
       },
-      "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest"
+      "review_v2": "all requested changes in; flags gone; ink blast now the same IFV. Minor: 8 KAI's rifle still has a magazine, round blank patch on GORO's chest",
+      "keyframe_1_history": {
+        "v2_too_dense": "ff998be2-19ff-4ea9-a668-ccc5cb172d49"
+      }
     }
   }
 }
