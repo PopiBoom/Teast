@@ -748,6 +748,13 @@
           "seconds": 43.92,
           "made_of": "24 fps frames: part4_v2 0-167; missile insert 0-174; part4_v2 335-745, 767-1045, 1060-end",
           "review": "joins look clean, no black or frozen frames; cannon run is still the one from v2; sound not checked"
+        },
+        "part4_v4_edit": {
+          "file": "out/part4_v4_edit.mp4",
+          "seconds": 44.0,
+          "made_of": "24 fps frames: part4_v2 0-167; missile insert 0-174; part4_v2 335-745, 767-815; cannon_v2 from 36",
+          "review": "joins clean, no black or frozen frames; recommended",
+          "final_note": "1080p needs three finals: part4_v2 45 s, missile 7 s, cannon 11 s"
         }
       },
       "inserts": {
@@ -782,12 +789,14 @@
         "cannon_v2": {
           "job": "84dc63b9-b6d0-49cb-910c-03f7a03bc9ca",
           "seconds": 11,
-          "status": "submitted",
+          "status": "completed, used",
           "prompt": "prompt_part4_cannon.txt",
           "refs_order": [
             "369249c0-23aa-4668-b647-17b90a4a624f"
           ],
-          "splice": "after part4_v2 frame 815 (34.0 s)"
+          "splice": "after part4_v2 frame 815 (34.0 s)",
+          "file": "out/p4_ins_cannon_v2.mp4",
+          "review": "hands, ring and lamp hold; enemy scattered; tracers go into them; three vehicles blow up; no trench; climbs over the burning field. Enemy hard to see in the first 2-3 s; flies low over the field; cockpit drawn a little differently from the pilot shots; sound not checked"
         }
       }
     }
