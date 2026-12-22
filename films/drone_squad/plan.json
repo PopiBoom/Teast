@@ -640,7 +640,13 @@
           "mode": "precision",
           "res": "480p draft",
           "cost": 45,
-          "status": "submitted"
+          "status": "completed",
+          "file": "out/part3_v3.mp4",
+          "review": {
+            "good": "first shot only enemies in black facing us, empty parapet; real blast at once, turret flies up; KAI's mask clean; rifle taken in first person; REN pushes the headset up; black AK furniture; enemy far away; jet level and intact over empty ground",
+            "wrong": "21.0-21.1 s black blink; enemies stand in a row at the right edge 32-34 s; REN's strip at 4-7 s shows the headset, not eyes; jet small by the end",
+            "not_checked": "sound, voices, smoothness of motion"
+          }
         }
       }
     },
@@ -702,13 +708,19 @@
           "mode": "precision",
           "res": "480p draft",
           "cost": 45,
-          "status": "submitted",
+          "status": "completed",
           "failed_jobs": [
             {
               "job_id": "c5fa2c4b-2fda-4ac0-99a6-6d2c46a8d962",
               "error": "generic, 45 credits refunded"
             }
-          ]
+          ],
+          "file": "out/part4_v1.mp4",
+          "review": {
+            "good": "radio shout with a circling camera, enemy far; missile chase; fire tunnel; bombs, camera falls with them; wall of blasts; barrel roll with flares keeps the shape; wing hit and smoke; cannon from the cockpit, blasts run along the parapet, our three untouched; no freeze or black frames",
+            "wrong": "about 9 s the missile turns its nose to the camera for about 0.4 s; jet is another model than in part 3 (straight tails, two seats); red lamp sits on the pilot's helmet; enemies in a row 28-30 s; riveted canopy frame, tiny letters by the ring; 42.5-43 s the nose almost hits the trench; last second only sky",
+            "not_checked": "sound, voices, smoothness of motion"
+          }
         }
       }
     }
