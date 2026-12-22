@@ -1,6 +1,6 @@
 REFERENCES
 <<<image_1>>> is the view through the pilot's own eyes: the cockpit, both gloved hands, the green ring, the red lamp, and the height above the field. Keep this cockpit in every frame.
-<<<image_2>>> is only for the drawing style, the colours and the fires of the battlefield. Take no people and no camera angle from it.
+<<<image_2>>> is only for the drawing style, the colours and the smoke and fires of the battlefield. Do not show its missile.
 
 LOOK
 Dark gritty seinen anime, rough heavy ink line, cross-hatching, deep black shadows, film grain, 2D hand-drawn, never a 3D or CG look. Mud brown and ash grey, orange only for fire. Flat cold grey sky. Dense WHITE speed lines streaking past the glass.
@@ -15,4 +15,4 @@ SOUND
 Engines screaming in the dive, rattling cockpit, breathing in the oxygen mask, a warning tone. From 3.0 s the ripping roar of the cannon like tearing metal until 8.0 s, a chain of impacts, then engines at full power to the last frame. No voices. No music.
 
 LOCKS
-The jet never comes close to the ground: people are always tiny specks, their faces and gear are never readable, the trench never fills the picture. No explosion, no flash and no fire at the trench. Both hands never leave the controls and never disappear. One plain green ring, no letters or numbers around it. Nobody in green on the open field. Enemies never stand in a row or an arc. No gun barrel visible. No slow motion, no freeze, no white or black frames, no fade. No text, no numbers, no logos, no flags, no insignia.
+The jet never comes close to the ground: people are always tiny specks, their faces and gear are never readable, the trench never fills the picture. No explosion, no flash and no fire at the trench. Both hands never leave the controls and never disappear. One plain green ring, no letters or numbers around it. Nobody in green on the open field. Enemies never stand in a row or an arc. No gun barrel visible, no missile. No slow motion, no freeze, no white or black frames, no fade. No text, no numbers, no logos, no flags, no insignia.

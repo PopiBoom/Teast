@@ -747,19 +747,28 @@
         "missile_v1": {
           "job": "047ebb69-52b2-4798-903d-04d37eda070a",
           "seconds": 7,
-          "status": "submitted",
+          "status": "completed",
           "refs_order": [
             "48c98067-1f34-4fa2-866e-57639b9bf3c6",
             "60d837d8-1250-4ebb-ac03-eb3d5e0ed942",
             "3b609ffa-0247-4d4e-9923-4a3fd0c81a25"
           ],
-          "replaces": "6.96-13.8 s of part4_v2, armoured vehicle instead of a car"
+          "replaces": "6.96-13.8 s of part4_v2, armoured vehicle instead of a car",
+          "file": "out/p4_ins_missile_v1.mp4",
+          "review": "tracked vehicle with a turret, always from behind, fire tunnel, two vehicles thrown aside; ends on grey sky; file runs 8.04 s; sound not checked",
+          "splice": "part4_v2 0-6.983, then insert, then part4_v2 from 13.925"
         },
         "cannon_v1": {
-          "status": "waiting for keyframe 9c",
+          "status": "submitted",
           "seconds": 11,
           "prompt": "prompt_part4_cannon.txt",
-          "replaces": "34.0-45 s of part4_v2, high pass, scattered enemy, hands stay"
+          "replaces": "34.0-45 s of part4_v2, high pass, scattered enemy, hands stay",
+          "job": "4a481367-17df-4c21-a09f-a96a335c2ecc",
+          "refs_order": [
+            "2ada0bd7-1784-4961-840d-5af995ce4271",
+            "48c98067-1f34-4fa2-866e-57639b9bf3c6"
+          ],
+          "splice": "part4_v2 up to the cut into the cockpit view at about 34.0, then insert to the end"
         }
       }
     }
