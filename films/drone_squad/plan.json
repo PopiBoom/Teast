@@ -741,6 +741,12 @@
             "not_checked": "sound, voices, smoothness of motion"
           },
           "edit": "out/part4_v2_cut.mp4: cut 31.10-31.95 and 43.60-44.15 s; the same cuts fit a 1080p final"
+        },
+        "part4_v3_edit": {
+          "file": "out/part4_v3_edit.mp4",
+          "seconds": 43.92,
+          "made_of": "24 fps frames: part4_v2 0-167; missile insert 0-174; part4_v2 335-745, 767-1045, 1060-end",
+          "review": "joins look clean, no black or frozen frames; cannon run is still the one from v2; sound not checked"
         }
       },
       "inserts": {
@@ -756,10 +762,10 @@
           "replaces": "6.96-13.8 s of part4_v2, armoured vehicle instead of a car",
           "file": "out/p4_ins_missile_v1.mp4",
           "review": "tracked vehicle with a turret, always from behind, fire tunnel, two vehicles thrown aside; ends on grey sky; file runs 8.04 s; sound not checked",
-          "splice": "part4_v2 0-6.983, then insert, then part4_v2 from 13.925"
+          "splice": "used in part4_v3_edit"
         },
         "cannon_v1": {
-          "status": "submitted",
+          "status": "completed, rejected",
           "seconds": 11,
           "prompt": "prompt_part4_cannon.txt",
           "replaces": "34.0-45 s of part4_v2, high pass, scattered enemy, hands stay",
@@ -768,8 +774,11 @@
             "2ada0bd7-1784-4961-840d-5af995ce4271",
             "48c98067-1f34-4fa2-866e-57639b9bf3c6"
           ],
-          "splice": "part4_v2 up to the cut into the cockpit view at about 34.0, then insert to the end"
-        }
+          "splice": "part4_v2 up to the cut into the cockpit view at about 34.0, then insert to the end",
+          "file": "out/p4_ins_cannon_v1.mp4",
+          "review": "hands, ring and lamp hold for the whole shot, but the blasts hit our own sandbag line, no enemy is visible, and at 8.4 s it is low over the trench again"
+        },
+        "cannon_v2_idea": "no trench in the run at all: only open mud, scattered enemy and vehicles, then climb; waits for the user's yes, 11.5 credits with a keyframe"
       }
     }
   }
