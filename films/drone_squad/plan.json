@@ -697,12 +697,18 @@
       ],
       "drafts": {
         "part4_v1": {
-          "job_id": "c5fa2c4b-2fda-4ac0-99a6-6d2c46a8d962",
+          "job_id": "d3c34929-9ee7-42c0-a604-6c3d5681d3bf",
           "prompt": "prompt_part4.txt",
           "mode": "precision",
           "res": "480p draft",
           "cost": 45,
-          "status": "submitted"
+          "status": "submitted",
+          "failed_jobs": [
+            {
+              "job_id": "c5fa2c4b-2fda-4ac0-99a6-6d2c46a8d962",
+              "error": "generic, 45 credits refunded"
+            }
+          ]
         }
       }
     }
