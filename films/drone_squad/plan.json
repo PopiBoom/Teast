@@ -756,6 +756,11 @@
           "made_of": "24 fps frames: part4_v2 0-167; missile insert 0-174; part4_v2 335-745, 767-815; cannon_v2 from 36",
           "review": "joins clean, no black or frozen frames; recommended",
           "final_note": "1080p needs three finals: part4_v2 45 s, missile 7 s, cannon 11 s"
+        },
+        "part4_v5_edit": {
+          "file": "out/part4_v5_edit.mp4",
+          "seconds": 44.92,
+          "made_of": "24 fps frames: part4_v2 0-167; missile_v1 0-174; part4_v2 335-551; chase_v1 0-141; part4_v2 672-745, 767-815; cannon_v2 from 36"
         }
       },
       "inserts": {
@@ -802,16 +807,24 @@
         "chase_v1": {
           "job": "6c2e48c2-416e-47ea-963a-0851a98e3417",
           "seconds": 6,
-          "status": "submitted",
+          "status": "completed, used",
           "prompt": "prompt_part4_chase.txt",
           "refs_order": [
             "d68b0b72-f1d1-4d74-9d16-f2ab02251f37",
             "134f4c0f-b7ba-41fa-af82-4c51c27ef290"
           ],
           "why": "user asked to redo the missile flying at the jet: it was a tiny dot and no threat",
-          "splice": "replaces part4_v2 frames 552-671"
+          "splice": "replaces part4_v2 frames 552-671",
+          "file": "out/p4_ins_chase_v1.mp4",
+          "review": "missile close behind the jet, clean barrel roll, flares, blast at the left wing, camera through the fire, jet damaged but flying; jet is small in the first second; engine nozzles look bluish after the blast; sound not checked"
         }
       }
+    },
+    "joined_3_4": {
+      "file": "out/part3_4_joined.mp4",
+      "seconds": 89.83,
+      "made_of": "part3_v3_noblink + part4_v5_edit, part 4 sound +2 dB",
+      "review": "seam and inserts clean, no black frames; one 0.2 s still moment at 30.7 s in part 3; sound not checked"
     }
   }
 }
