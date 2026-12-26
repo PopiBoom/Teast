@@ -73,7 +73,28 @@
       "resolution": "480p",
       "seconds": 45,
       "credits": 45,
-      "status": "submitted, same prompt"
+      "status": "done",
+      "file": "out/draft_v1.mp4",
+      "seconds_real": 44.6,
+      "review": {
+        "good": [
+          "ФСБ letters, flag and commander stable in the sampled frames",
+          "no black screens, no freezes detected",
+          "knife fight, trap, blast and ending readable"
+        ],
+        "wrong": [
+          "about 9.5-11 s and 18-19.5 s: blood is black like ink, later it is red",
+          "12.6 s: the operator keeps his hands on the charge while it explodes",
+          "27.7-29.7 s: camera looks from behind the woman, the cameraman himself is seen in the doorway",
+          "36 s area: grenade falls out of her hand",
+          "end: several gunmen instead of one",
+          "more cuts than planned"
+        ],
+        "not_checked": [
+          "sound, voices",
+          "motion at full speed"
+        ]
+      }
     }
   }
 }
