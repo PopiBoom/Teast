@@ -6,7 +6,7 @@ REFERENCES
 <<<image_5>>> is the corridor and the knife fight.
 <<<image_6>>> is the last room: the WOMAN tied to the chair.
 <<<image_7>>> is the trap: the same woman with the grenade.
-<<<image_8>>> is the end: the wounded cameraman on the floor and the gunman in jeans.
+<<<image_8>>> is the end: the wounded cameraman on the floor and the last gunman, a different man: black leather jacket, dirty jeans, brown boots.
 
 LOOK
 Dark gritty adult seinen anime, rough heavy ink line, cross-hatching, deep black shadows, film grain, 2D hand-drawn, never a 3D or CG look. Realistic proportions, gear and weight. Cold blue-grey night, peeling green stairwell paint, dirty yellow bulbs, orange only for fire and muzzle flashes, dark red blood. White speed lines only, never black ones.
@@ -20,7 +20,7 @@ STATE NOW
 Night, heavy rain, late autumn, a nine-floor Soviet panel block. Five men of the squad in black. Gunmen in dirty civilian clothes hold a flat on the third floor.
 
 STAGING
-Our men always move AWAY from the camera, we see their backs, except when they turn or fall. The gunmen face us. The commander wears the white band on his LEFT arm.
+Our men always move AWAY from the camera, we see their backs, except when they turn or fall. They never point a rifle at each other, all barrels look forward at the enemy. The gunmen face us. The commander wears the white band on his LEFT arm.
 
 SHOTS
 0.0 to 5.0 s. As in <<<image_1>>>: the minibus rocks and brakes, rain on the windows, street light slides over the helmets, everybody breathes hard, TIKHIY's gloves rack the rifle. The commander looks at every man, then roars: "突入！" The side doors fly open, rain and cold light burst in, the men jump out.
@@ -30,8 +30,8 @@ SHOTS
 20.0 to 28.0 s. As in <<<image_5>>>: a long dark corridor. A white flash and a bang, bullets punch through the wallpaper in a line toward us, splinters, blood sprays on the wall. One operator drops and is dragged back by his vest, leaving a red trail. A shaven gunman in a grey hoodie jumps out of a side door with a knife, slams the young operator into the wall and stabs under the vest; TIKHIY fires, the gunman crashes through a cupboard. TIKHIY's gloves are red now, he runs on, breathing hoarsely.
 28.0 to 34.0 s. As in <<<image_6>>>: the commander kicks the last door open. Under a swinging bulb the woman sits tied to a chair, crying. She whispers to the commander: "助けて……" His face softens, he lowers the rifle on its strap and hurries to her with an open hand. TIKHIY comes in behind him, the camera keeps swaying.
 34.0 to 37.0 s. As in <<<image_7>>>: her crying stops, a cold thin smile, the ropes slide off, she rises; a grenade in her fist, the ring falls and rings on the floor. The commander spins round to TIKHIY, pushes him away and screams: "罠だ！逃げろ！"
-37.0 to 39.0 s. The blast: a wall of orange fire and dust, the camera is thrown backward through the doorway, tumbles over the floor, plaster and glass rain down.
-39.0 to 45.0 s. As in <<<image_8>>>: camera at floor level, tilted, blood drops on the glass. TIKHIY's red gloves claw forward toward the radio, past the still bodies of the squad. Out of the smoke worn boots and dirty jeans walk up to him step by step. The radio, a distorted voice of the dispatcher, more and more desperate: "応答しろ！誰か、応答しろ！" The gunman stops and raises a pistol, one shot, the camera drops hard on its side. Rain, smoke, drifting ash and blue flashing light keep moving in the picture, the red light of the radio blinks, the voice still calls to the last frame.
+37.0 to 39.0 s. The blast: a wall of orange fire and dust, the camera is thrown backward against the wall of the same room, tumbles over the concrete floor, plaster and glass rain down.
+39.0 to 45.0 s. As in <<<image_8>>>: the same wrecked room, camera at floor level, tilted, blood drops on the glass. TIKHIY's red gloves claw forward toward the radio, past the still bodies of the squad. Out of the smoke worn brown boots, dirty jeans and the hem of a black leather jacket walk up to him step by step. The radio, a distorted voice of the dispatcher, more and more desperate: "応答しろ！誰か、応答しろ！" The gunman stops and raises a pistol, one shot, the camera drops hard on its side. Rain, smoke, drifting ash and blue flashing light keep moving in the picture, the red light of the radio blinks, the voice still calls to the last frame.
 
 LIGHT
 Night rain and one orange street lamp; flashlight beams in dust; muzzle flashes; one swinging yellow bulb; fire and blue flashing light at the end.
@@ -40,4 +40,4 @@ SOUND
 Rain, engine, heavy breathing inside the helmet from the first to the last second, boots, shouting, deafening shots in a tight stairwell, the door charge, ringing in the ears after the grenade, then the radio voice through static. Japanese voices, natural and harsh. No music.
 
 LOCKS
-All rifles are Kalashnikov type with curved magazines. The gunmen and the woman wear plain dirty civilian clothes. The squad enters the flat, nobody of them runs out toward us. One woman, an adult. Blood is visible, but no torn bodies and no open wounds in close-up. The same faces from start to end. No slow motion, no freeze frame, no negative image, no white or black frames, no fade. The only text in the film is "ФСБ" on the vests and the shield, always the same three letters, never mirrored, never changing. The only flag is the small white-blue-red patch on the sleeve. No other text, no numbers, no subtitles, no signs, no emblems, no logos.
+All rifles are Kalashnikov type with curved magazines. The gunmen and the woman wear plain dirty civilian clothes. The squad enters the flat, nobody of them runs out toward us. One woman, an adult. TIKHIY always wears black fingerless gloves and a dark blue-black sleeve. Blood is visible, but no torn bodies and no open wounds in close-up. The same faces from start to end. No slow motion, no freeze frame, no negative image, no white or black frames, no fade. The only text in the film is "ФСБ" on the vests and the shield, always the same three letters, never mirrored, never changing. The only flag is the small white-blue-red patch on the sleeve. No other text, no numbers, no subtitles, no signs, no emblems, no logos.

@@ -24,14 +24,14 @@
     "39-45 crawling cameraman, stranger's boots, radio 応答しろ！誰か、応答しろ！, shot, camera falls on its side, radio keeps calling"
   ],
   "keyframes": {
-    "1_van": "d534bc88-45cd-43d7-b254-cad7f883afea",
-    "2_yard": "9a43e836-1911-434f-ba51-890dc846503d",
-    "3_stairs": "e8d35b1d-28ec-4fad-abac-0851facddd4b",
-    "4_door": "3f7ade99-9ccb-4d3f-97fa-c86f4f6cc897",
-    "5_corridor": "51f37156-ad68-40b7-93c0-140df4113809",
+    "1_van": "e28da540-4d20-4d0b-b1c4-b497060189f6",
+    "2_yard": "bea41875-5af8-46c7-a984-85244f543b50",
+    "3_stairs": "0c87ca5e-b960-4b05-8400-cdeb5c212165",
+    "4_door": "83a809ca-ae5f-439b-9dde-6e5dcf2ed91e",
+    "5_corridor": "a80a711b-3e0b-455a-93dd-48179569085b",
     "6_hostage": "0cc0e4f8-783f-47c9-864b-3349774c70c2",
     "7_trap": "50be033f-9432-45c1-8a91-9f8dbe0a9197",
-    "8_end": "94a80bce-dffd-4173-8a9d-fbeea73fc169"
+    "8_end": "77290460-3bf4-461f-84f2-7821999d333f"
   },
   "keyframes_old": {
     "old_1_van_wrong_rifle": "c72cf3f3-dda1-4cc6-ac79-0f983a8adcac",
@@ -45,14 +45,15 @@
     "8_end": "b598b961-d3a9-49b3-aba5-f1bdbd952494"
   },
   "refs_order": [
-    "d534bc88-45cd-43d7-b254-cad7f883afea",
-    "9a43e836-1911-434f-ba51-890dc846503d",
-    "e8d35b1d-28ec-4fad-abac-0851facddd4b",
-    "3f7ade99-9ccb-4d3f-97fa-c86f4f6cc897",
-    "51f37156-ad68-40b7-93c0-140df4113809",
+    "e28da540-4d20-4d0b-b1c4-b497060189f6",
+    "bea41875-5af8-46c7-a984-85244f543b50",
+    "0c87ca5e-b960-4b05-8400-cdeb5c212165",
+    "83a809ca-ae5f-439b-9dde-6e5dcf2ed91e",
+    "a80a711b-3e0b-455a-93dd-48179569085b",
     "0cc0e4f8-783f-47c9-864b-3349774c70c2",
     "50be033f-9432-45c1-8a91-9f8dbe0a9197",
-    "94a80bce-dffd-4173-8a9d-fbeea73fc169"
+    "77290460-3bf4-461f-84f2-7821999d333f"
   ],
-  "prompt": "prompt.txt"
+  "prompt": "prompt.txt",
+  "keyframe_notes": "4_door was still rendering when recorded, not reviewed yet; 2_yard: white band still on the commander's right arm"
 }
