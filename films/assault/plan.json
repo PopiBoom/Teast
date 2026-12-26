@@ -1,0 +1,36 @@
+{
+  "title": "Штурм",
+  "seconds": 45,
+  "aspect": "16:9",
+  "style": "dark adult seinen anime, realistic gear, helmet camera, almost no cuts",
+  "language": "Japanese lines, Russian subtitles in editing",
+  "user_rules": [
+    "plain assault, no fantasy, no moral",
+    "bad ending",
+    "visible blood",
+    "Japanese lines",
+    "from earlier films: everything in motion, no negative, no freeze frames, no black frames, white speed lines not black, Kalashnikovs"
+  ],
+  "safety": "fiction, original characters, no insignia or lettering; the user was told to label it as staged",
+  "shots": [
+    "0-5 van, 突入！",
+    "5-10 run across the yard behind the shield, silhouette in a third-floor window",
+    "10-15 stairs, shield man falls, 一人やられた！",
+    "15-20 door blast, FSBだ！伏せろ！",
+    "20-28 corridor, shooting through walls, knife fight, blood trail",
+    "28-34 last room, tied woman, 助けて…",
+    "34-39 grenade, 罠だ！逃げろ！, blast",
+    "39-45 crawling cameraman, stranger's boots, radio 応答しろ！誰か、応答しろ！, shot, camera falls on its side, radio keeps calling"
+  ],
+  "keyframes": {
+    "old_1_van_wrong_rifle": "c72cf3f3-dda1-4cc6-ac79-0f983a8adcac",
+    "1_van": "5e286cc4-144f-4456-a65b-0df087106963",
+    "2_yard": "1aa0ab70-294f-406a-9003-2cf11f6673a9",
+    "3_stairs": "74272e32-dbb1-44e8-9ce7-ff3f4d3bf8b4",
+    "4_door": "5badde67-1a91-4b41-9a9e-2d475130a82b",
+    "5_corridor": "00e3a975-95a2-4ec7-8602-6d7b76764872",
+    "6_hostage": "ddc6322c-d517-4eaa-8f7d-1b89fde8bc67",
+    "7_trap": "40a465c3-8cc4-48f6-8433-08d12e4a364b",
+    "8_end": "b598b961-d3a9-49b3-aba5-f1bdbd952494"
+  }
+}
