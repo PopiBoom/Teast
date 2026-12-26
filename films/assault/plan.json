@@ -64,7 +64,16 @@
       "resolution": "480p",
       "seconds": 45,
       "credits": 45,
-      "status": "submitted"
+      "status": "failed, generic error, 45 credits refunded"
+    },
+    "v1_retry": {
+      "job": "2e0f9310-de3f-498e-8d8f-1a6cb1615e40",
+      "model": "kling_4_5_preview",
+      "mode": "director",
+      "resolution": "480p",
+      "seconds": 45,
+      "credits": 45,
+      "status": "submitted, same prompt"
     }
   }
 }
