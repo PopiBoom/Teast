@@ -55,5 +55,16 @@
     "77290460-3bf4-461f-84f2-7821999d333f"
   ],
   "prompt": "prompt.txt",
-  "keyframe_notes": "all eight reviewed at full size; 2_yard: white band still on the commander's right arm"
+  "keyframe_notes": "all eight reviewed at full size; 2_yard: white band still on the commander's right arm",
+  "drafts": {
+    "v1": {
+      "job": "4c892bb0-aa34-47b3-b017-2be413ef7458",
+      "model": "kling_4_5_preview",
+      "mode": "director",
+      "resolution": "480p",
+      "seconds": 45,
+      "credits": 45,
+      "status": "submitted"
+    }
+  }
 }
