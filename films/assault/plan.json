@@ -9,9 +9,10 @@
     "bad ending",
     "visible blood",
     "Japanese lines",
-    "from earlier films: everything in motion, no negative, no freeze frames, no black frames, white speed lines not black, Kalashnikovs"
+    "from earlier films: everything in motion, no negative, no freeze frames, no black frames, white speed lines not black, Kalashnikovs",
+    "ФСБ lettering and a small Russian flag patch on the uniforms"
   ],
-  "safety": "fiction, original characters, no insignia or lettering; the user was told to label it as staged",
+  "safety": "fiction, original characters, drawn anime; ФСБ letters and the flag patch at the user's request, no official emblem; the user was told to label it as staged",
   "shots": [
     "0-5 van, 突入！",
     "5-10 run across the yard behind the shield, silhouette in a third-floor window",
@@ -23,6 +24,16 @@
     "39-45 crawling cameraman, stranger's boots, radio 応答しろ！誰か、応答しろ！, shot, camera falls on its side, radio keeps calling"
   ],
   "keyframes": {
+    "1_van": "d534bc88-45cd-43d7-b254-cad7f883afea",
+    "2_yard": "9a43e836-1911-434f-ba51-890dc846503d",
+    "3_stairs": "e8d35b1d-28ec-4fad-abac-0851facddd4b",
+    "4_door": "3f7ade99-9ccb-4d3f-97fa-c86f4f6cc897",
+    "5_corridor": "51f37156-ad68-40b7-93c0-140df4113809",
+    "6_hostage": "0cc0e4f8-783f-47c9-864b-3349774c70c2",
+    "7_trap": "50be033f-9432-45c1-8a91-9f8dbe0a9197",
+    "8_end": "94a80bce-dffd-4173-8a9d-fbeea73fc169"
+  },
+  "keyframes_old": {
     "old_1_van_wrong_rifle": "c72cf3f3-dda1-4cc6-ac79-0f983a8adcac",
     "1_van": "5e286cc4-144f-4456-a65b-0df087106963",
     "2_yard": "1aa0ab70-294f-406a-9003-2cf11f6673a9",
@@ -32,5 +43,16 @@
     "6_hostage": "ddc6322c-d517-4eaa-8f7d-1b89fde8bc67",
     "7_trap": "40a465c3-8cc4-48f6-8433-08d12e4a364b",
     "8_end": "b598b961-d3a9-49b3-aba5-f1bdbd952494"
-  }
+  },
+  "refs_order": [
+    "d534bc88-45cd-43d7-b254-cad7f883afea",
+    "9a43e836-1911-434f-ba51-890dc846503d",
+    "e8d35b1d-28ec-4fad-abac-0851facddd4b",
+    "3f7ade99-9ccb-4d3f-97fa-c86f4f6cc897",
+    "51f37156-ad68-40b7-93c0-140df4113809",
+    "0cc0e4f8-783f-47c9-864b-3349774c70c2",
+    "50be033f-9432-45c1-8a91-9f8dbe0a9197",
+    "94a80bce-dffd-4173-8a9d-fbeea73fc169"
+  ],
+  "prompt": "prompt.txt"
 }
